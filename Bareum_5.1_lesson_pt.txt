@@ -1,0 +1,33 @@
+﻿Bareum 5.1 · Uma aula sobre dados com um só computador
+
+Bareum Adcom  /  Recursos gratuitos para escolas e professores
+
+Aula de 10 minutos  ·  Empréstimos na biblioteca
+
+Exemplo fictício de empréstimos de livros ao longo de três dias de aulas.
+
+Dia  |  Livros emprestados
+Segunda-feira  |  12
+Terça-feira  |  18
+Quarta-feira  |  15
+
+Copie a tabela para o quadro ou para uma folha de cálculo. Peça à turma que calcule o total, identifique o dia com mais empréstimos e o compare, numa frase, com o dia com menos empréstimos.
+
+Resposta para docentes
+Foram emprestados 45 livros. Na terça-feira, foram 18 livros, seis a mais do que na segunda-feira.
+
+Em computadores partilhados, evite incluir nomes ou números de identificação de alunos. Verifique o ficheiro guardado antes de passar o computador a outra pessoa.
+
+O Bareum 5.1 é gratuito para escolas e professores. Prepare uma aula curta para passar da leitura de uma tabela à escrita de um pequeno relatório. Os ficheiros ficam guardados no seu dispositivo.
+
+Quando a ligação à Internet é instável
+Com acesso à Internet, descarregue a versão portátil para o computador da escola e descompacte os ficheiros. Antes da aula, teste como guardar e reabrir um ficheiro sem Internet. Escolha uma pasta local ou uma memória USB autorizada pela escola.
+
+O editor está disponível em coreano e inglês. Este guia existe em oito línguas.
+
+É permitido utilizar e partilhar o programa gratuitamente. É proibido vender ou revender o programa. O vendedor é responsável por qualquer violação destas condições. Consulte e aceite as condições na página oficial para descarregar o programa gratuitamente.
+
+Consultar as condições de transferência
+https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb
+
+https://bareum-adcom-market-news.pirstpark.chatgpt.site/pt/schools/

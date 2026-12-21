@@ -2,7 +2,7 @@
 const q=s=>document.querySelector(s), arg=new URLSearchParams(location.search).get('lang')
 const ko=arg==='ko'||(arg!=='en'&&navigator.language.startsWith('ko')),lang=ko?'ko':'en',t=(a,b)=>ko?a:b
 document.documentElement.lang=lang
-document.title=t('바름글 5.0 | 무료 문서 편집과 로컬 저장','Bareum 5.0 | Free document editor for schools')
+document.title=t('바름글 5.1 | 무료 문서 편집과 로컬 저장','Bareum 5.1 | Free document editor for schools')
 document.querySelectorAll('[data-ko]').forEach(n=>{if(ko)n.textContent=n.dataset.ko;const lines=n.textContent.split('|');if(lines.length>1)n.replaceChildren(lines[0],document.createElement('br'),lines[1])})
 q('#switch').textContent=t('English','한국어')
 q('#switch').onclick=()=>location.search='?lang='+t('en','ko')
@@ -16,7 +16,7 @@ function promptDownload(key){
  if(busy||dialog.open)return
  const item=RELEASE[key]
  selected=key
- q('#platform').textContent='BAREUM 5.0 · '+item.platform+' · '+item.arch
+ q('#platform').textContent='BAREUM 5.1 · '+item.platform+' · '+item.arch
  const [allowed,sale,choice,note]=TERMS[lang]
  q('#allowed').textContent=allowed;q('#prohibited').textContent=sale;q('#acceptance').textContent=choice;q('#exception').textContent=note
  dialog.showModal()
@@ -60,7 +60,7 @@ async function download(platform){
  info.textContent=t('다운로드 준비 중','Preparing download')
  bar.hidden=false;bar.value=0
  try{
-  const r=await fetch('/_release/'+platform,{method:'POST',headers:{'X-Bareum-Agreement':'5.0-20261221'},credentials:'omit',cache:'no-store'})
+  const r=await fetch('/_release/'+platform,{method:'POST',headers:{'X-Bareum-Agreement':'5.1-20261221'},credentials:'omit',cache:'no-store'})
   if(!r.ok)throw Error('HTTP '+r.status)
   const manifest=await r.json()
   if(manifest.sha!==item.sha||!Array.isArray(manifest.parts)||!manifest.parts.every(k=>/^[a-f0-9]{28}\.(gzpart|bin)$/.test(k)))throw Error('version')

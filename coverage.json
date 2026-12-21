@@ -1,0 +1,1585 @@
+{
+ "version": "5.1",
+ "editor": "fa9b5dee67fa8a4cf836c6fa8c6afdab1178d8515dfb5b135ef539eaa8b870a9",
+ "scope": "Chromium on Linux x64. Activation checks, including dialogs and documented preconditions. Multiple menu entries may share a command.",
+ "commandSearch": [
+  [
+   "excel/sum",
+   "자동합계"
+  ],
+  [
+   "excel/avg",
+   "자동평균"
+  ],
+  [
+   "excel/filter",
+   "필터 적용"
+  ],
+  [
+   "excel/merge",
+   "셀 합치기"
+  ],
+  [
+   "excel/split",
+   "병합 풀기"
+  ],
+  [
+   "excel/header",
+   "제목 셀 꾸미기"
+  ],
+  [
+   "excel/freeze",
+   "첫 행 고정"
+  ],
+  [
+   "excel/thaw",
+   "틀 고정 해제"
+  ],
+  [
+   "excel/row",
+   "아래 행 추가"
+  ],
+  [
+   "excel/col",
+   "오른쪽 열 추가"
+  ],
+  [
+   "excel/above",
+   "위에 행 추가"
+  ],
+  [
+   "excel/beforecol",
+   "왼쪽 열 추가"
+  ],
+  [
+   "excel/font",
+   "전체글꼴바꾸기"
+  ],
+  [
+   "excel/size",
+   "전체크기바꾸기"
+  ],
+  [
+   "excel/black",
+   "전체 글자 검정"
+  ],
+  [
+   "excel/comma",
+   "천 단위 쉼표"
+  ],
+  [
+   "excel/won",
+   "원화 표시"
+  ],
+  [
+   "excel/border",
+   "모든 테두리"
+  ],
+  [
+   "excel/wrap",
+   "자동 줄바꿈"
+  ],
+  [
+   "excel/center",
+   "가운데 정렬"
+  ],
+  [
+   "excel/sheet",
+   "시트 추가"
+  ],
+  [
+   "excel/percent",
+   "백분율"
+  ],
+  [
+   "excel/decimalUp",
+   "소수점 늘리기"
+  ],
+  [
+   "excel/decimalDown",
+   "소수점 줄이기"
+  ],
+  [
+   "excel/dateFormat",
+   "날짜로 표시"
+  ],
+  [
+   "excel/yellow",
+   "노란 배경"
+  ],
+  [
+   "excel/outer",
+   "바깥 테두리"
+  ],
+  [
+   "excel/nowrap",
+   "줄바꿈 해제"
+  ],
+  [
+   "excel/left",
+   "왼쪽 정렬"
+  ],
+  [
+   "excel/right",
+   "오른쪽 정렬"
+  ],
+  [
+   "excel/bold",
+   "굵게"
+  ],
+  [
+   "excel/undo",
+   "되돌리기"
+  ],
+  [
+   "excel/redo",
+   "다시실행"
+  ],
+  [
+   "excel/preview",
+   "미리보기"
+  ],
+  [
+   "word/today",
+   "오늘 날짜"
+  ],
+  [
+   "word/center",
+   "문단 가운데"
+  ],
+  [
+   "word/page",
+   "쪽 나누기"
+  ],
+  [
+   "word/table",
+   "3×4 표 넣기"
+  ],
+  [
+   "word/row",
+   "아래 줄 추가"
+  ],
+  [
+   "word/col",
+   "오른쪽 칸 추가"
+  ],
+  [
+   "word/above",
+   "위에 줄 추가"
+  ],
+  [
+   "word/beforecol",
+   "왼쪽 칸 추가"
+  ],
+  [
+   "word/merge",
+   "셀 합치기"
+  ],
+  [
+   "word/split",
+   "두 칸 나누기"
+  ],
+  [
+   "word/grid5",
+   "5×5 표 넣기"
+  ],
+  [
+   "word/font",
+   "전체글꼴바꾸기"
+  ],
+  [
+   "word/size",
+   "전체크기바꾸기"
+  ],
+  [
+   "word/black",
+   "전체 글자 검정"
+  ],
+  [
+   "word/space",
+   "전체 줄간격 160%"
+  ],
+  [
+   "word/tables",
+   "표 글자 가운데"
+  ],
+  [
+   "word/title",
+   "제목 1로"
+  ],
+  [
+   "word/normal",
+   "본문으로"
+  ],
+  [
+   "word/left",
+   "문단 왼쪽"
+  ],
+  [
+   "word/right",
+   "문단 오른쪽"
+  ],
+  [
+   "word/justify",
+   "양쪽 정렬"
+  ],
+  [
+   "word/bullet",
+   "글머리표"
+  ],
+  [
+   "word/undo",
+   "되돌리기"
+  ],
+  [
+   "word/redo",
+   "다시실행"
+  ],
+  [
+   "word/preview",
+   "미리보기"
+  ],
+  [
+   "ppt/sample",
+   "보고 예시"
+  ],
+  [
+   "ppt/addSlide",
+   "새 슬라이드"
+  ],
+  [
+   "ppt/text",
+   "글상자"
+  ],
+  [
+   "ppt/box",
+   "강조 상자"
+  ],
+  [
+   "ppt/image",
+   "사진 넣기"
+  ],
+  [
+   "ppt/table",
+   "표 넣기"
+  ],
+  [
+   "ppt/duplicate",
+   "장 복제"
+  ],
+  [
+   "ppt/prev",
+   "이전 장"
+  ],
+  [
+   "ppt/next",
+   "다음 장"
+  ],
+  [
+   "ppt/refresh",
+   "통합셀 값 새로고침"
+  ],
+  [
+   "ppt/remove",
+   "개체 삭제"
+  ],
+  [
+   "ppt/show",
+   "발표 시작"
+  ],
+  [
+   "ppt/undo",
+   "되돌리기"
+  ],
+  [
+   "ppt/redo",
+   "다시실행"
+  ],
+  [
+   "ppt/preview",
+   "미리보기"
+  ],
+  [
+   "hwp/today",
+   "오늘 날짜"
+  ],
+  [
+   "hwp/center",
+   "문단 가운데"
+  ],
+  [
+   "hwp/page",
+   "쪽 나누기"
+  ],
+  [
+   "hwp/table",
+   "3×4 표 넣기"
+  ],
+  [
+   "hwp/row",
+   "아래 줄 추가"
+  ],
+  [
+   "hwp/col",
+   "오른쪽 칸 추가"
+  ],
+  [
+   "hwp/above",
+   "위에 줄 추가"
+  ],
+  [
+   "hwp/beforecol",
+   "왼쪽 칸 추가"
+  ],
+  [
+   "hwp/table:cell-width-equal",
+   "칸 너비 맞춤"
+  ],
+  [
+   "hwp/table:cell-height-equal",
+   "줄 높이 맞춤"
+  ],
+  [
+   "hwp/table:block-sum",
+   "표 합계"
+  ],
+  [
+   "hwp/table:block-avg",
+   "표 평균"
+  ],
+  [
+   "hwp/table:thousand-sep",
+   "천 단위 쉼표"
+  ],
+  [
+   "hwp/merge",
+   "셀 합치기"
+  ],
+  [
+   "hwp/split",
+   "두 칸 나누기"
+  ],
+  [
+   "hwp/grid5",
+   "5×5 표 넣기"
+  ],
+  [
+   "hwp/font",
+   "전체글꼴바꾸기"
+  ],
+  [
+   "hwp/size",
+   "전체크기바꾸기"
+  ],
+  [
+   "hwp/black",
+   "전체 글자 검정"
+  ],
+  [
+   "hwp/space",
+   "전체 줄간격 160%"
+  ],
+  [
+   "hwp/tables",
+   "표 글자 가운데"
+  ],
+  [
+   "hwp/left",
+   "문단 왼쪽"
+  ],
+  [
+   "hwp/right",
+   "문단 오른쪽"
+  ],
+  [
+   "hwp/justify",
+   "양쪽 정렬"
+  ],
+  [
+   "hwp/bullet",
+   "글머리표"
+  ],
+  [
+   "hwp/format:toggle-numbering",
+   "문단 번호"
+  ],
+  [
+   "hwp/format:font-size-increase",
+   "글자 키우기"
+  ],
+  [
+   "hwp/format:font-size-decrease",
+   "글자 줄이기"
+  ],
+  [
+   "hwp/format:char-spacing-decrease",
+   "자간 좁히기"
+  ],
+  [
+   "hwp/format:char-spacing-increase",
+   "자간 넓히기"
+  ],
+  [
+   "hwp/format:bold",
+   "굵게"
+  ],
+  [
+   "hwp/format:underline",
+   "밑줄"
+  ],
+  [
+   "hwp/undo",
+   "되돌리기"
+  ],
+  [
+   "hwp/redo",
+   "다시실행"
+  ],
+  [
+   "hwp/preview",
+   "미리보기"
+  ],
+  [
+   "photo/auto",
+   "자동 보정"
+  ],
+  [
+   "photo/crop",
+   "잘라내기"
+  ],
+  [
+   "photo/rotate",
+   "90도 회전"
+  ],
+  [
+   "photo/flip",
+   "좌우 반전"
+  ],
+  [
+   "photo/resize",
+   "크기 바꾸기"
+  ],
+  [
+   "photo/mosaic",
+   "모자이크"
+  ],
+  [
+   "photo/gray",
+   "흑백"
+  ],
+  [
+   "photo/combine",
+   "이어 붙이기"
+  ],
+  [
+   "photo/frame",
+   "테두리"
+  ],
+  [
+   "photo/ocr",
+   "글자 인식"
+  ],
+  [
+   "photo/undo",
+   "되돌리기"
+  ],
+  [
+   "photo/redo",
+   "다시실행"
+  ],
+  [
+   "photo/preview",
+   "미리보기"
+  ],
+  [
+   "paint/pen",
+   "펜"
+  ],
+  [
+   "paint/marker",
+   "형광펜"
+  ],
+  [
+   "paint/erase",
+   "지우개"
+  ],
+  [
+   "paint/line",
+   "직선"
+  ],
+  [
+   "paint/rect",
+   "사각형"
+  ],
+  [
+   "paint/ellipse",
+   "원"
+  ],
+  [
+   "paint/arrow",
+   "화살표"
+  ],
+  [
+   "paint/write",
+   "글자 넣기"
+  ],
+  [
+   "paint/fill",
+   "색 채우기"
+  ],
+  [
+   "paint/mosaic",
+   "모자이크"
+  ],
+  [
+   "paint/crop",
+   "잘라내기"
+  ],
+  [
+   "paint/addlayer",
+   "새 레이어"
+  ],
+  [
+   "paint/undo",
+   "되돌리기"
+  ],
+  [
+   "paint/redo",
+   "다시실행"
+  ],
+  [
+   "paint/preview",
+   "미리보기"
+  ],
+  [
+   "capture/snap",
+   "화면 캡처"
+  ],
+  [
+   "capture/crop",
+   "영역 자르기"
+  ],
+  [
+   "capture/ocr",
+   "글자 인식"
+  ],
+  [
+   "capture/record",
+   "녹화 시작"
+  ],
+  [
+   "capture/pause",
+   "일시 정지 / 계속"
+  ],
+  [
+   "capture/pause",
+   "일시 정지 / 계속"
+  ],
+  [
+   "capture/stop",
+   "녹화 종료"
+  ],
+  [
+   "capture/savevideo",
+   "영상 저장"
+  ],
+  [
+   "capture/framegrab",
+   "영상 한 장 추출"
+  ],
+  [
+   "capture/undo",
+   "되돌리기"
+  ],
+  [
+   "capture/redo",
+   "다시실행"
+  ],
+  [
+   "capture/preview",
+   "미리보기"
+  ],
+  [
+   "pdf/read",
+   "본문 읽기"
+  ],
+  [
+   "pdf/append",
+   "PDF 합치기"
+  ],
+  [
+   "pdf/nextPage",
+   "뒤로 옮기기"
+  ],
+  [
+   "pdf/prevPage",
+   "앞으로 옮기기"
+  ],
+  [
+   "pdf/rotate",
+   "쪽 회전"
+  ],
+  [
+   "pdf/extract",
+   "현재 쪽 추출"
+  ],
+  [
+   "pdf/savepng",
+   "PNG 추출"
+  ],
+  [
+   "pdf/ocr",
+   "글자 인식"
+  ],
+  [
+   "pdf/annotate",
+   "그림판에서 주석"
+  ],
+  [
+   "pdf/deletePage",
+   "쪽 삭제"
+  ],
+  [
+   "pdf/undo",
+   "되돌리기"
+  ],
+  [
+   "pdf/redo",
+   "다시실행"
+  ],
+  [
+   "pdf/preview",
+   "미리보기"
+  ]
+ ],
+ "documentMenus": [
+  [
+   "file/file:new-doc",
+   "새로 만들기"
+  ],
+  [
+   "file/file:open",
+   "열기"
+  ],
+  [
+   "file/file:save",
+   "저장"
+  ],
+  [
+   "file/file:save-as",
+   "다른 이름으로 저장(A)..."
+  ],
+  [
+   "file/file:print-to-pdf",
+   "PDF로 저장…"
+  ],
+  [
+   "file/file:save-as-hwp",
+   "HWP 형식으로 저장..."
+  ],
+  [
+   "file/file:save-as-hwpx",
+   "HWPX 형식으로 저장..."
+  ],
+  [
+   "file/file:export-html",
+   "HTML로 내보내기"
+  ],
+  [
+   "file/file:export-doc",
+   "문서(.doc)로 내보내기"
+  ],
+  [
+   "file/file:page-setup",
+   "편집 용지"
+  ],
+  [
+   "file/file:print",
+   "인쇄"
+  ],
+  [
+   "file/file:about",
+   "제품 정보"
+  ],
+  [
+   "edit/edit:undo",
+   "되돌리기"
+  ],
+  [
+   "edit/edit:paste",
+   "붙이기"
+  ],
+  [
+   "edit/edit:format-copy",
+   "모양 복사"
+  ],
+  [
+   "edit/edit:select-all",
+   "모두 선택"
+  ],
+  [
+   "edit/edit:find",
+   "찾기(F)"
+  ],
+  [
+   "edit/edit:compare-documents",
+   "문서 비교"
+  ],
+  [
+   "edit/edit:document-history",
+   "문서 이력 관리"
+  ],
+  [
+   "edit/edit:find-replace",
+   "찾아 바꾸기(E)"
+  ],
+  [
+   "edit/edit:find-again",
+   "다시 찾기(X)"
+  ],
+  [
+   "edit/edit:goto",
+   "찾아가기(G)"
+  ],
+  [
+   "view/view:zoom-in",
+   "확대"
+  ],
+  [
+   "view/view:zoom-out",
+   "축소"
+  ],
+  [
+   "view/view:zoom-dialog",
+   "화면 확대/축소..."
+  ],
+  [
+   "view/view:zoom-fit-page",
+   "쪽 맞춤"
+  ],
+  [
+   "view/view:zoom-fit-width",
+   "폭 맞춤"
+  ],
+  [
+   "view/view:zoom-50",
+   "50%"
+  ],
+  [
+   "view/view:zoom-75",
+   "75%"
+  ],
+  [
+   "view/view:zoom-100",
+   "100%"
+  ],
+  [
+   "view/view:zoom-125",
+   "125%"
+  ],
+  [
+   "view/view:zoom-150",
+   "150%"
+  ],
+  [
+   "view/view:zoom-200",
+   "200%"
+  ],
+  [
+   "view/view:zoom-300",
+   "300%"
+  ],
+  [
+   "view/view:zoom-500",
+   "500%"
+  ],
+  [
+   "view/view:theme-system",
+   "시스템 설정"
+  ],
+  [
+   "view/view:theme-light",
+   "밝게"
+  ],
+  [
+   "view/view:theme-dark",
+   "어둡게"
+  ],
+  [
+   "view/view:skin-oldschool",
+   "올드스쿨"
+  ],
+  [
+   "view/view:skin-default",
+   "클래식"
+  ],
+  [
+   "view/view:skin-flat",
+   "모던"
+  ],
+  [
+   "view/view:ctrl-mark",
+   "조판 부호"
+  ],
+  [
+   "view/view:para-mark",
+   "문단 부호"
+  ],
+  [
+   "view/view:border-transparent",
+   "투명 선"
+  ],
+  [
+   "view/view:toggle-clip",
+   "잘림 보기"
+  ],
+  [
+   "view/view:memo-visibility",
+   ""
+  ],
+  [
+   "view/view:memo-guides",
+   ""
+  ],
+  [
+   "view/view:memo-list",
+   ""
+  ],
+  [
+   "view/view:toggle-grid",
+   "격자 보기"
+  ],
+  [
+   "view/view:grid-settings",
+   "격자 설정"
+  ],
+  [
+   "view/view:toolbox-basic",
+   "기본"
+  ],
+  [
+   "view/view:toolbox-format",
+   "서식"
+  ],
+  [
+   "insert/insert:shape",
+   "도형"
+  ],
+  [
+   "insert/insert:image",
+   "그림"
+  ],
+  [
+   "insert/insert:textbox",
+   "글상자"
+  ],
+  [
+   "insert/insert:equation",
+   "수식"
+  ],
+  [
+   "insert/insert:field",
+   "필드 입력"
+  ],
+  [
+   "insert/insert:para-band",
+   "문단 띠"
+  ],
+  [
+   "insert/insert:memo-here",
+   "메모 넣기"
+  ],
+  [
+   "insert/insert:comment",
+   "메모 내용 보기"
+  ],
+  [
+   "insert/insert:footnote",
+   "각주"
+  ],
+  [
+   "insert/insert:endnote",
+   "미주"
+  ],
+  [
+   "insert/insert:endnote-shape",
+   "미주 모양"
+  ],
+  [
+   "insert/insert:symbols",
+   "문자표"
+  ],
+  [
+   "insert/insert:hyperlink",
+   "하이퍼링크"
+  ],
+  [
+   "insert/insert:bookmark",
+   "책갈피"
+  ],
+  [
+   "format/format:bold",
+   "진하게"
+  ],
+  [
+   "format/format:italic",
+   "기울임"
+  ],
+  [
+   "format/format:underline",
+   "밑줄"
+  ],
+  [
+   "format/format:char-shape",
+   "글자 모양"
+  ],
+  [
+   "format/format:para-shape",
+   "문단 모양"
+  ],
+  [
+   "format/format:para-num-shape",
+   "문단 번호 모양"
+  ],
+  [
+   "format/format:bullet-shape",
+   "글머리표 모양"
+  ],
+  [
+   "format/format:level-increase",
+   "한 수준 증가"
+  ],
+  [
+   "format/format:level-decrease",
+   "한 수준 감소"
+  ],
+  [
+   "format/format:font-size-increase",
+   "글자 크기 크게"
+  ],
+  [
+   "format/format:font-size-decrease",
+   "글자 크기 작게"
+  ],
+  [
+   "format/format:align-left",
+   "왼쪽 정렬"
+  ],
+  [
+   "format/format:align-center",
+   "가운데 정렬"
+  ],
+  [
+   "format/format:align-right",
+   "오른쪽 정렬"
+  ],
+  [
+   "format/format:align-justify",
+   "양쪽 정렬"
+  ],
+  [
+   "format/format:align-distribute",
+   "배분 정렬"
+  ],
+  [
+   "format/format:line-spacing-increase",
+   "줄 간격 늘림"
+  ],
+  [
+   "format/format:line-spacing-decrease",
+   "줄 간격 줄임"
+  ],
+  [
+   "format/format:style-dialog",
+   "스타일"
+  ],
+  [
+   "page/page:setup",
+   "편집 용지"
+  ],
+  [
+   "page/page:page-border",
+   "쪽 테두리/배경"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 머리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 머리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 머리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:header-create",
+   "머리말 편집..."
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 꼬리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 꼬리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "빈 꼬리말"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "왼쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "가운데 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "오른쪽 쪽 번호"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "쪽 번호 + 파일 이름"
+  ],
+  [
+   "page/page:apply-hf-template",
+   "파일 이름 + 쪽 번호"
+  ],
+  [
+   "page/page:footer-create",
+   "꼬리말 편집..."
+  ],
+  [
+   "page/page:new-page-num",
+   "새 번호로 시작"
+  ],
+  [
+   "page/page:hide-current",
+   "현재 쪽만 감추기"
+  ],
+  [
+   "page/page:break",
+   "쪽 나누기"
+  ],
+  [
+   "page/page:column-break",
+   "단 나누기"
+  ],
+  [
+   "page/page:col-1",
+   "하나"
+  ],
+  [
+   "page/page:col-2",
+   "둘"
+  ],
+  [
+   "page/page:col-3",
+   "셋"
+  ],
+  [
+   "page/page:col-left",
+   "왼쪽"
+  ],
+  [
+   "page/page:col-right",
+   "오른쪽"
+  ],
+  [
+   "page/page:col-settings",
+   "다단 설정"
+  ],
+  [
+   "page/page:section-settings",
+   "구역 설정"
+  ],
+  [
+   "table/table:create",
+   "표 만들기"
+  ],
+  [
+   "table/table:cell-props",
+   "표/셀 속성"
+  ],
+  [
+   "table/table:border-each",
+   "각 셀마다 적용"
+  ],
+  [
+   "table/table:insert-row-col",
+   "줄/칸 추가하기(I)..."
+  ],
+  [
+   "tool/tool:options",
+   "환경 설정"
+  ]
+ ],
+ "documentMenusWithSelection": {
+  "file": [],
+  "edit": [
+   "edit:redo",
+   "edit:format-paste",
+   "edit:cut",
+   "edit:copy",
+   "edit:delete"
+  ],
+  "view": [],
+  "insert": [
+   "insert:caption-top",
+   "insert:caption-lt",
+   "insert:caption-lm",
+   "insert:caption-lb",
+   "insert:caption-rt",
+   "insert:caption-rm",
+   "insert:caption-rb",
+   "insert:caption-bottom",
+   "insert:caption-none",
+   "insert:rotate-cw",
+   "insert:rotate-ccw",
+   "insert:flip-horz",
+   "insert:flip-vert",
+   "insert:picture-props",
+   "insert:picture-delete"
+  ],
+  "format": [
+   "format:object-properties"
+  ],
+  "page": [],
+  "table": [
+   "table:transpose-paste",
+   "table:border-one",
+   "table:delete-row-col",
+   "table:cell-split",
+   "table:cell-merge",
+   "table:cell-height-equal",
+   "table:cell-width-equal",
+   "table:transpose-copy",
+   "table:block-formula",
+   "table:block-sum",
+   "table:block-avg",
+   "table:block-product",
+   "table:thousand-sep",
+   "table:decimal-add",
+   "table:decimal-remove"
+  ],
+  "tool": []
+ },
+ "additionalActions": [
+  [
+   "ppt/copySlide",
+   2
+  ],
+  [
+   "ppt/pasteSlide",
+   3
+  ],
+  [
+   "ppt/up",
+   3
+  ],
+  [
+   "ppt/down",
+   3
+  ],
+  [
+   "ppt/duplicate",
+   4
+  ],
+  [
+   "ppt/addSlide",
+   5
+  ],
+  [
+   "ppt/deleteSlide",
+   5
+  ],
+  [
+   "ppt/bold",
+   "panel"
+  ],
+  [
+   "ppt/front",
+   "panel"
+  ],
+  [
+   "ppt/remove",
+   "panel"
+  ],
+  [
+   "ppt/addSlide",
+   "panel"
+  ],
+  [
+   "ppt/duplicate",
+   "panel"
+  ],
+  [
+   "ppt/up",
+   "panel"
+  ],
+  [
+   "ppt/down",
+   "panel"
+  ],
+  [
+   "ppt/prev",
+   "panel"
+  ],
+  [
+   "ppt/next",
+   "panel"
+  ],
+  [
+   "ppt/deleteSlide",
+   "panel"
+  ],
+  [
+   "ppt/show",
+   "panel"
+  ],
+  [
+   "photo/apply",
+   "panel"
+  ],
+  [
+   "photo/clear",
+   "panel"
+  ],
+  [
+   "photo/sepia",
+   "panel"
+  ],
+  [
+   "photo/cool",
+   "panel"
+  ],
+  [
+   "photo/sharpen",
+   "panel"
+  ],
+  [
+   "photo/invert",
+   "panel"
+  ],
+  [
+   "photo/vertical",
+   "panel"
+  ],
+  [
+   "photo/jpg",
+   "panel"
+  ],
+  [
+   "photo/webp",
+   "panel"
+  ],
+  [
+   "paint/addlayer",
+   "panel"
+  ],
+  [
+   "paint/trashlayer",
+   "panel"
+  ],
+  [
+   "paint/addlayer",
+   "panel"
+  ],
+  [
+   "paint/empty",
+   "panel"
+  ],
+  [
+   "paint/flatten",
+   "panel"
+  ],
+  [
+   "paint/rotate",
+   "panel"
+  ],
+  [
+   "pdf/forth",
+   "panel"
+  ],
+  [
+   "pdf/back",
+   "panel"
+  ],
+  [
+   "pdf/print",
+   "panel"
+  ],
+  [
+   "team5",
+   "shell"
+  ],
+  [
+   "usb-save",
+   "shell"
+  ],
+  [
+   "ba-prefs",
+   "shell"
+  ],
+  [
+   "ba-find",
+   "shell"
+  ],
+  [
+   "b4-new",
+   "shell"
+  ],
+  [
+   "b4-design",
+   "shell"
+  ],
+  [
+   "b4-music",
+   "shell"
+  ],
+  [
+   "b4-film",
+   "shell"
+  ],
+  [
+   "b4-tools",
+   "shell"
+  ],
+  [
+   "b4-out",
+   "shell"
+  ],
+  [
+   "b4-bank",
+   "shell"
+  ],
+  [
+   "b4-bag",
+   "shell"
+  ]
+ ]
+}

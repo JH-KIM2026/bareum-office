@@ -1,7 +1,7 @@
-Bareum 5.0 Free Use Terms
+Bareum 5.1 Free Use Terms
 21 December 2026 · Bareum Adcom
 
-Everyone may use Bareum 5.0 free of charge, including schools and educational institutions. You may share the complete, unchanged distribution at no charge with these terms and the original notices included.
+Everyone may use Bareum 5.1 free of charge, including schools and educational institutions. You may share the complete, unchanged distribution at no charge with these terms and the original notices included.
 
 Commercial sale of Bareum itself, including resale for a fee, is prohibited. Any seller who violates this restriction bears sole responsibility for all consequences arising from that sale.
 
