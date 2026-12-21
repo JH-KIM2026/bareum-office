@@ -1,0 +1,9 @@
+#local-vault{width:min(500px,calc(100vw - 28px));max-height:84vh;overflow:auto;box-sizing:border-box;padding:24px 26px;color:#153734;background:#fcfffd;border:1px solid #c7dcd4;border-radius:16px;font:15px/1.6 system-ui,sans-serif;box-shadow:0 14px 48px #143e362a;word-break:keep-all;overflow-wrap:anywhere}
+#local-vault::backdrop{background:#0b27245e}#local-vault h2{font-size:21px;max-width:88%;margin:0}
+#local-vault button{cursor:pointer;font:600 14px/1.5 system-ui;background:#e6f3ee;color:#075747;border:1px solid #badcd1;border-radius:8px;padding:8px 11px}
+#local-vault button[hidden],#local-vault [hidden]{display:none}#local-vault button:disabled{opacity:.65}
+#local-vault button:hover{border-color:#075747}#local-vault .dismiss{float:right;padding:0 9px;font-size:20px}
+#local-vault #local-file,#local-vault [aria-pressed=true]{background:#09604f;color:white}#local-vault .local-row{display:flex;flex-wrap:wrap;gap:7px}
+#local-vault #local-history{display:grid;gap:5px;max-height:180px;overflow:auto}#local-vault #local-history button{text-align:left}
+#local-vault #local-status{color:#854320}#local-vault #local-path{font-size:14px;color:#3d655c}
+
