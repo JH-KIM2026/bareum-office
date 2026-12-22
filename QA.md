@@ -1,9 +1,14 @@
-# 바름글 5.2.0 검사 기록
+# 바름글 5.2.1 검사 기록
 
 2026년 12월 22일 · [자동 검사](https://github.com/JH-KIM2026/bareum-office/actions) · [검사 목록](coverage.json) · [배포 파일 검증값](SHA256SUMS.txt)
 
 | 검사 | 관찰 결과 |
 |---|---|
+| 재검사 | 첫 PDF 검사에서 새 선택 창을 처리하지 못해 본문 읽기 호출이 지연되었습니다. 검사 코드에서 문서 열기를 선택한 뒤 PDF 메뉴 13종 모두를 다시 실행했습니다. |
+| 파일 이동 | 사진 편집에서 HWP 열기, 서식툴·PRESEN·바름셀·바름글·PDF로 파일 이동, 열기와 PDF 작업 선택을 확인했습니다. |
+| PDF 작업 | 새 PDF, 끝에 추가, 지정 위치 삽입, 한 쪽 교체, 취소와 손상된 파일 거부를 확인했습니다. XLSX 예제의 표시된 두 시트만 넣고 기존 PDF 앞뒤 페이지 및 바름셀 파일을 대조했습니다. 변환 결과의 세부 서식은 다를 수 있습니다. |
+| 태블릿 | 820×1180, 1280×800 터치 환경에서 입력·파일 선택·화면 전환·PDF 생성을 검사했습니다. Chromium 모의 검사이며 실제 iPad Safari 및 안드로이드 패드 검증은 남아 있습니다. 휴대폰 전용 기능은 제외했습니다. |
+| 얼굴 배경 제거 | Linux Chromium에서 사진 2장으로 얼굴 윤곽, 잔머리, 가장자리를 3차에 걸쳐 검토했습니다. 빈 화면, 중단, 원본 비교, 배경 전환, 복원·지우기·취소, 투명 PNG, 여백 처리, 적용·되돌리기·다시 실행, PDF 전달, 영어 표시와 빠른 저장을 검사했습니다. 이 검사에서 외부 요청은 관찰되지 않았습니다. |
 | 브라우저 | 4개 AI와 홈, 보조 창의 명령을 확인했습니다. 한글 검색어, 공식 사이트, 금융·공공 서비스 바로가기는 외부 요청을 가로채 목적지만 확인했습니다. |
 | 화면과 탭 | 1366·565·390px에서 화면 너비와 헤더 높이를 검사했습니다. 새 탭·닫기·전환, 뒤로·앞으로·새로고침, 고정, 임시 창, 호환 창과 언어 전환은 모의 브리지로 검사했습니다. |
 | 로그인 유지 | Linux Chromium을 다시 시작한 뒤 가상 사이트의 시험용 지속 쿠키가 같은 프로필에만 남는지 확인했습니다. 개인 계정 로그인, 은행 거래, 정부기관 인증 및 전자서명은 미검증입니다. |
@@ -24,7 +29,7 @@
 
 메뉴와 알림창 검사는 리눅스 x64와 Chromium에서 진행했습니다. 자동 업데이트 시험에서는 네트워크와 이전 버전 응답을 제어했습니다. 배포된 5.1.2 자체에는 업데이트 기능이 없습니다. 처음에는 새 실행 파일을 직접 받아야 합니다. 물리적인 전원 차단, 모든 장치에서의 실행과 원본 프로그램과의 서식 일치는 보장하지 않습니다.
 
-The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.2.0 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
+The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.2.1 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
 
 
 실사용 계정, 과금 API, 사이트의 로그인 지속 시간과 파일 저장 위치, 실제 Windows 자격 증명의 재시작 후 유지는 이번 자동 검사 범위에 포함되지 않습니다.
@@ -33,3 +38,5 @@ The new AI checks cover four mocked providers, explicit paste and import, eight 
 
 
 See [Actions](https://github.com/JH-KIM2026/bareum-office/actions) for the Windows run. TestNavigatorWindows uses WebView2 with a local fixture, toolbar clicks and tab switches. Desktop and hosted routes are separate. No certification for online banking or government services is implied. Machine-specific authentication and security modules must be checked on a supported device.
+
+Face Cut was checked with two local portraits in Chromium on Linux x64. The photos are excluded from the release. Difficult hair and similar background colors can require manual edits. Tested file routing and four PDF actions including a two-sheet import with the original tab preserved. Tablet checks used Chromium touch emulation only. Physical iPad and Android tablet results may vary.

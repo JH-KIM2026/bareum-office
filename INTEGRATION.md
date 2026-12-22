@@ -1,4 +1,4 @@
-# Bareum 5.2.0 source guide
+# Bareum 5.2.1 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -46,3 +46,13 @@ The Windows application starts its own GUI process with local browser controls i
 Use build/bundle.py with the 5.2.0 executable and matching manifest. The two navigator assets in Editor also match those in build. TestNavigatorWindows exercises WebView2 against a loopback fixture. For browser checks see qa/navigator520.py, qa/profiles520.py, qa/shortcuts520.py and qa/ai520.py. Older numbered tests document their respective releases.
 
 Reference flows include [Whale address bar](https://help.whale.naver.com/ko/desktop/addressbar/), [Whale sidebar](https://help.whale.naver.com/ko/desktop/sidebar/) and [ChatGPT Windows companion](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app). These links describe other products. Bareum is independent.
+
+## Face Cut 5.2.1
+
+The file entry point is office/bridge521.js in the packaged resources. It is loaded on the host and editable frames before any app-specific drag handlers. File recognition goes through the existing local importer. On PDF, the first dialog chooses between opening a file and working with PDF. A second dialog offers page actions. Conversion uses a separate HWP document or an isolated, temporary Office frame. A failed input is discarded before the current PDF's edit history changes. pdf521.js contains the packaged integration with the PDF module. touch521.css and the feature check in bridge521.js enable tablet controls in the web edition. qa/drop521.py exercises routing, visible sheets, PDF actions and malformed inputs. qa/tablet521.py emulates touch in Chromium. No native tablet binaries are supplied.
+
+The local Photo Editor imports office/face/ui.mjs in paint mode. The integration uses checkpoint and replace so that normal undo, redo, project recovery and transfer use the editor's existing raster path. The review dialog never writes to the source file. Manual changes to the mask are temporary until applied or exported.
+
+Run python build/bundle.py extract PROGRAM NEW_DIRECTORY on the matching 5.2.1 portable executable. This verifies all resources against build/manifest.json and provides Editor/office/face including the four model files, browser runtime and ready-to-run worker. The face directory here contains the editable modules. The packaged worker has SHA-256 values for all four models. face/convert_models.py describes weight conversion from the original uncompressed assets using ONNX and NumPy, with the npm runtime under lib/package/dist. Attribution and licenses are in notices/FaceCut.txt.
+
+qa/face521.py requires two local close-up WebP portraits in FACE_SAMPLES, a Linux x64 build in BAREUM_EXECUTABLE and CHROMIUM_PATH. Use photographs you can test privately. The release has no sample portraits. The three refinements cover rotation and jaw geometry, multi-scale hair and ear segmentation, and connected foreground plus local edge color cleanup. Fine flyaways and objects behind the subject can need manual correction.

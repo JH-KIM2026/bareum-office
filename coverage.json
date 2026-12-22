@@ -1,6 +1,6 @@
 {
- "version": "5.2.0",
- "editor": "b4c605985026d25052331c61b47e9c3fedfe9600d3c88166c72a67790db6b38b",
+ "version": "5.2.1",
+ "editor": "922a2697c78572c670bcf2beec9e42088774d828963158ab97f0de3c9bef3211",
  "scope": "Linux x64 Chromium with temporary profiles and controlled network responses for startup and AI tests. Simulated capture. Native Windows release checks are reported separately in GitHub Actions.",
  "commandCount": 161,
  "invocations": 162,
@@ -782,5 +782,76 @@
   "liveBanking": false,
   "signature": false,
   "liveInstitution": false
+ },
+ "menuRetest": {
+  "initialErrors": [
+   "pdf/read"
+  ],
+  "reason": "The original test did not choose Open document in the new PDF prompt. Repeated the complete PDF menu with an explicit choice.",
+  "finalErrors": []
+ },
+ "faceCut": {
+  "photos": 2,
+  "local": true,
+  "externalRequests": 0,
+  "checks": [
+   "blank input",
+   "cancel",
+   "two portraits",
+   "preview backgrounds",
+   "source",
+   "erase",
+   "restore",
+   "reset",
+   "undo",
+   "PNG alpha",
+   "trim",
+   "apply",
+   "redo",
+   "PDF transfer",
+   "English",
+   "quick PNG",
+   "two-face switching",
+   "source change protected",
+   "corrupt model blocked"
+  ],
+  "platform": "Linux x64 Chromium"
+ },
+ "fileDrop": {
+  "actions": [
+   "open",
+   "create PDF",
+   "append",
+   "insert",
+   "replace",
+   "cancel"
+  ],
+  "pdfInputs": [
+   "xlsx",
+   "pdf",
+   "csv",
+   "hwp",
+   "hwpx",
+   "docx",
+   "pptx",
+   "txt"
+  ],
+  "hiddenSheetsExcluded": true,
+  "originalWorkbookUnchanged": true
+ },
+ "tablets": {
+  "test": "Chromium touch emulation",
+  "viewports": [
+   [
+    820,
+    1180
+   ],
+   [
+    1280,
+    800
+   ]
+  ],
+  "physicalDevices": false,
+  "phoneUI": false
  }
 }

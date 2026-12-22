@@ -1,4 +1,4 @@
-# 바름글 · Bareum 5.2.0
+# 바름글 · Bareum 5.2.1
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
@@ -16,6 +16,22 @@
 | PDF | PDF | 페이지 정리와 주석 |
 
 [GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/workflows/windows-portable.yml)
+
+## 포토에디터의 얼굴 배경 제거
+
+사진을 포토에디터로 끌어놓고 ‘얼굴 배경 제거’를 누르세요. ‘사진 선택’으로 다른 파일을 가져올 수도 있습니다. 여러 얼굴이 감지되면 얼굴 번호를 바꿔 결과를 확인하세요. 사진은 이 기기에서 처리합니다. 웹판은 처음 사용할 때 처리용 파일을 받아야 하므로 인터넷 연결이 필요합니다.
+
+미리보기에서 흰색·어두운색·투명 격자 배경을 바꿔 잔머리와 귀, 턱을 확인하세요. 배경과 머리의 색이 비슷하거나 얼굴이 가려져 있으면 ‘복원’과 ‘지우기’로 경계를 손볼 수 있습니다. ‘PNG 저장’은 투명한 결과물만 내보냅니다. ‘작업에 반영’은 기존 레이어를 하나의 투명 이미지로 합칩니다. 반영 직후 Ctrl+Z 또는 실행 취소로 원래 레이어를 되살릴 수 있습니다. 원본 파일은 변경하지 않습니다. JPEG에는 투명도가 없습니다.
+
+파일 끌어놓기와 PDF 작업
+
+편집 화면에 파일을 끌어 놓으면 확장자와 실제 형식을 확인해 연결된 편집기를 엽니다. 여러 파일은 하나를 골라 열거나 모두 첨부 보관함에 넣을 수 있습니다. 다른 프로그램의 창, 바름브라우저의 외부 웹사이트와 대화 상자는 이 동작에서 제외됩니다.
+
+PDF 화면에서는 먼저 ‘문서 열기’와 ‘PDF 작업하기’ 중 선택하세요. 새 PDF 만들기, 마지막에 추가, 지정한 쪽 앞에 삽입, 한 쪽 교체가 가능합니다. PDF가 비어 있으면 새 PDF 만들기가 표시됩니다. 여러 파일은 선택한 순서로 처리됩니다. 기존 PDF를 편집한 후에는 별도 사본으로 저장하세요. 전자서명, 양식과 주석이 보존되지 않을 수 있습니다.
+
+일반 문서를 PDF로 만들면 페이지가 이미지로 들어갑니다. XLSX는 표시된 시트를 셀 단위로 나누며 원래 인쇄 범위와 다를 수 있습니다. 머리글, 차트, 특수 글꼴, 복잡한 서식은 미리보기로 확인하세요. 파일당 100MB, 한 번에 200MB, 변환 문서당 최대 150쪽이며 형식에 따라 더 작은 제한이 적용됩니다. 일부 옛 문서·외부 변환은 설치된 변환기가 필요합니다.
+
+태블릿에서는 웹판을 열어 상단 ‘파일 선택’ 또는 ‘입력’을 누르세요. 파일 앱에서 끌어놓기도 지원하는 환경에서 사용할 수 있습니다. 서식툴은 문서 끝에, 바름셀은 선택한 빈 칸부터, PRESEN은 글상자로 입력됩니다. 작업 저장 후 기기의 파일 앱에서 사본을 확인하세요. 태블릿 전용 설치 파일은 없습니다.
 
 ## 바름브라우저 5.2.0
 
@@ -82,6 +98,20 @@ Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 �
 
 ## Getting started
 
+### Face Cut in Photo Editor
+
+Drop a photo into Photo Editor and select Face Cut, or use Choose photo. If multiple faces are detected, switch between their numbers. Processing stays on this device. On the web, an internet connection is required to load the processing files.
+
+Check the hair, ears and chin against the grid, white and dark preview backgrounds. Similar colors, occlusions and small faces can need manual work. Use Restore and Erase to refine the edges. Save PNG exports the transparent cutout without applying it. Apply replaces the current layers with one transparent image. Undo or Ctrl+Z immediately restores the previous layers. Files are never overwritten automatically. JPEG does not preserve transparency.
+
+Drag and drop, PDF actions and tablet access
+
+Drop files onto an editor to open them in their matching tools. Multiple files can be selected individually or kept as a bundle. External websites, unrelated windows and active dialogs have their own handling.
+
+In PDF, choose Open document or Work with PDF first. Create a new PDF, append to the current PDF, insert before a page or replace one page. An empty workspace offers Create only. Save a copy and review signatures, form fields and annotations. Office documents become page images. Visible XLSX sheets are tiled by cell boundaries. Print areas, special fonts, charts and complex layouts may differ. Check the result before sharing. Limits include 100 MB per input, 200 MB per batch and 150 pages per converted document, with lower format-specific limits. Legacy formats may require a desktop converter.
+
+Use the web edition on tablets. Files opens the system picker. Type opens a touch keyboard input area. In Format Tool it appends text, in Bareum Cell it starts at an empty cell and in PRESEN it adds a text box. Check downloads in the device file manager. Device and browser support for dropping files varies.
+
 ### Bareum Browser 5.2.0
 
 Select ChatGPT, Claude, Gemini or Grok below PDF to sign in on its official site. No API key is required for web chat. This does not send a document or read answers automatically. Open Browser to enter a web address or search Naver. Search terms go to Naver.
@@ -117,7 +147,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.0 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.1 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -125,10 +155,10 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.0_lesson_ko.txt) · [English lesson](Bareum_5.2.0_lesson_en.txt) · [Español](Bareum_5.2.0_lesson_es.txt) · [Français](Bareum_5.2.0_lesson_fr.txt) · [Português](Bareum_5.2.0_lesson_pt.txt) · [Indonesia](Bareum_5.2.0_lesson_id.txt) · [Kiswahili](Bareum_5.2.0_lesson_sw.txt) · [हिन्दी](Bareum_5.2.0_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.1_lesson_ko.txt) · [English lesson](Bareum_5.2.1_lesson_en.txt) · [Español](Bareum_5.2.1_lesson_es.txt) · [Français](Bareum_5.2.1_lesson_fr.txt) · [Português](Bareum_5.2.1_lesson_pt.txt) · [Indonesia](Bareum_5.2.1_lesson_id.txt) · [Kiswahili](Bareum_5.2.1_lesson_sw.txt) · [हिन्दी](Bareum_5.2.1_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.0_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.1_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
