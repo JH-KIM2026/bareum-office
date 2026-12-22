@@ -1,7 +1,7 @@
 {
- "version": "5.1.1",
- "editor": "a0210ac41bda1c6d67b3658c0112d5ceb8fc715f20fd267cbe9843ebfd5af3ce",
- "scope": "One pass on Linux x64 in Chromium. Includes precondition messages. Eight-tab samples use selected XML parts, PNG exports and first-page PDF text. Values are byte lengths and SHA-256 prefixes.",
+ "version": "5.1.2",
+ "editor": "cc86c33d9079c00e99acbed132fdf86e1d5bb040c53e4725982f69213baec43b",
+ "scope": "Linux x64 Chromium with test inputs. Command invocations include precondition notices. The final timeout fix received a separate close-and-recover test. Other platforms received binary and package checks.",
  "commandCount": 161,
  "invocations": 162,
  "exceptions": [],
@@ -655,74 +655,6 @@
    "미리보기"
   ]
  ],
- "before": {
-  "hwp": [
-   3456,
-   "1e99c26cc0"
-  ],
-  "excel": [
-   3992,
-   "fc73f4d8b9"
-  ],
-  "ppt": [
-   4201,
-   "3fb9544241"
-  ],
-  "word": [
-   9580,
-   "b8ab6c7699"
-  ],
-  "photo": [
-   48178,
-   "3a960af46f"
-  ],
-  "paint": [
-   48896,
-   "cbe0422e23"
-  ],
-  "capture": [
-   48178,
-   "3a960af46f"
-  ],
-  "pdf": [
-   9,
-   "96d555949d"
-  ]
- },
- "after": {
-  "hwp": [
-   3456,
-   "1e99c26cc0"
-  ],
-  "excel": [
-   3992,
-   "fc73f4d8b9"
-  ],
-  "ppt": [
-   4201,
-   "3fb9544241"
-  ],
-  "word": [
-   9580,
-   "b8ab6c7699"
-  ],
-  "photo": [
-   48178,
-   "3a960af46f"
-  ],
-  "paint": [
-   48896,
-   "cbe0422e23"
-  ],
-  "capture": [
-   48178,
-   "3a960af46f"
-  ],
-  "pdf": [
-   9,
-   "96d555949d"
-  ]
- },
  "links": [
   "926131 in A2",
   "67298 appended in A3",
@@ -735,5 +667,21 @@
   "macintel",
   "linux64",
   "linuxarm"
- ]
+ ],
+ "win64": {
+  "subsystem": "Windows GUI (2)",
+  "binarySHA256": "48df2f75442d8696ce2a0e4de328123d81014a1c195e0cafc3289fa88f4d2d41",
+  "embeddedFiles": 449
+ },
+ "portable": {
+  "restoreFrom": "5.1.1",
+  "intervalSeconds": 60,
+  "closeTimesInSeconds": [
+   6.1,
+   6.11
+  ],
+  "restartTextVerified": true,
+  "activeWindowDuringClose": true,
+  "embeddedSoundBankRead": true
+ }
 }

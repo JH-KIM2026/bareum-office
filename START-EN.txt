@@ -1,6 +1,6 @@
-﻿Bareum 5.1.1  |  Portable edition  |  2026-12-22
+﻿Bareum 5.1.2  |  Portable edition  |  2026-12-22
 
-Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. Keep Editor and SoundBank beside the launchers. Choose one launcher for your system.
+Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
 Windows x64     Bareum-Windows.exe
 macOS arm64     Bareum-Mac-AppleSilicon
@@ -8,7 +8,7 @@ macOS x64       Bareum-Mac-Intel
 Linux x64       Bareum-Linux-x64
 Linux arm64     Bareum-Linux-arm64
 
-These launchers are unsigned. Follow your device policy. Keep the console open. If necessary visit the displayed local 127.0.0.1 address in an up-to-date Chrome or Edge browser. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
+These launchers are unsigned. Follow your device policy. On Windows, double-click Bareum-Windows.exe. It opens a standalone editor using the local Edge or Chrome engine, with your default browser as a fallback. You do not need a separate console or internet connection for ordinary editing. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
 
 Choose Auto in the top toolbar to set 30 seconds (default), 1 minute or 5 minutes. Turn off stays in effect until changed. After edits, recovery starts in about two seconds. A completed copy shows a check mark. Open the panel to check the last save time. You can also save a copy manually. Changes are kept in separate snapshots. Save your finished files separately. No changes are made to the original documents on disk.
 
@@ -16,7 +16,7 @@ Resume from a selected time in a fresh window. A dialog about a previous HWP dra
 
 If a local font prompt appears, choose whether to allow local font detection. You can continue with substitute fonts. Check layout and pagination before printing.
 
-The portable edition writes to Bareum-Recovery beside the new launcher. Move the complete folder to the other computer. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. Files are not encrypted. Each session retains two rapid recovery versions and three timed versions. Manual copies, other sessions and recording parts require manual cleanup. Close the tabs and console before safely ejecting USB storage.
+The portable edition writes to Bareum-Recovery beside the new launcher. Move the complete folder to the other computer. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. Files are not encrypted. Each session retains two rapid recovery versions and three timed versions. Manual copies, other sessions and recording parts require manual cleanup. Close all editing windows and wait a few seconds before safely ejecting your USB drive.
 
 The most recent keystrokes, active cell edits, transient dialog values, undo history and rendering progress may be missing. No new write can be made after power is lost. Background tabs, battery saving and slow drives may delay saves. Workspace file data is limited to 430 MB or 2,500 items. The PDF copy limit is 90 MiB. Source format limits still apply. Screen capture chunks are separate. An interrupted recording may be truncated or unplayable. If a warning appears or space runs low, save to a different drive.
 

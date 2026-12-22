@@ -1,4 +1,4 @@
-// Bareum 5.1.1 • local-only preview. Reuse the open tab's rendering engine.
+// Bareum 5.1.2 • local-only preview. Reuse the open tab's rendering engine.
 ;(()=>{
  const env=window.bareumStudio,$=id=>document.getElementById(id),en=()=>document.documentElement.lang==='en',L=(a,b)=>en()?b:a
  const btn=document.createElement('button')

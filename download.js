@@ -1,9 +1,9 @@
-const RELEASE={"win64":{"platform":"Windows","arch":"x64","name":"Bareum_v5.1.1_Local_Windows_x64.zip","size":81996835,"sha":"e27a6e75967ffa887f9363199e314f534d67ef87757edf557b0b18cdab31344c"},"macarm":{"platform":"macOS","arch":"Apple Silicon","name":"Bareum_v5.1.1_Local_macOS_Apple_Silicon.zip","size":81734544,"sha":"3b0d2ed0eefe6f558f9fbb8b5d79aef8c75703a8994e2976ba5129e5f19b7f1d"},"macintel":{"platform":"macOS","arch":"Intel","name":"Bareum_v5.1.1_Local_macOS_Intel.zip","size":81956029,"sha":"2a4487fb1c04fbf2859fe6afffd61a960f8756ee1ac919015f2ed74ec9e03501"},"linux64":{"platform":"Linux","arch":"x64","name":"Bareum_v5.1.1_Local_Linux_x64.zip","size":81934323,"sha":"6a07f87747d48bddf65be5ff20f8df9bc9e06aa104714b2a6fad257de76c979a"},"linuxarm":{"platform":"Linux","arch":"ARM64","name":"Bareum_v5.1.1_Local_Linux_ARM64.zip","size":81660758,"sha":"59f25007a50746fea54fa7f77eabf0a2cd9fb5def9c4a6233790f4e5e11eb4b6"}},TERMS={"ko":["누구나 바름글 5.1.1을 무료로 이용할 수 있습니다. 학교와 교육기관도 포함됩니다. 고지문과 이용 조건을 포함한 온전한 배포본은 무료로 공유할 수 있습니다.","바름애드컴이 권리를 보유하고 별도 허가로 제공하지 않은 자체 프로그램의 유료 판매와 재판매는 허용하지 않습니다.","동의하면 무료 다운로드를 선택하세요. 동의하지 않으면 취소하세요. 무료로 전달할 때도 이 안내를 포함해 주세요.","외부 구성 요소는 각 라이선스가 우선하며 그에 따른 복제·수정·배포·판매 권리는 유지됩니다. 이용자가 만든 문서나 작품에는 이 판매 제한이 적용되지 않습니다. 관련 책임은 해당 법령에 따릅니다."],"en":["Everyone, including teachers and schools, can use Bareum 5.1.1 for free. Share the complete distribution at no charge with its original notices and terms.","Paid sale or resale of proprietary Bareum software owned by Bareum Adcom and not separately licensed is prohibited.","Choose Agree and download for free to accept the terms or Cancel to decline. Include these terms when sharing a copy.","Component licenses take precedence for their respective materials, including the right to copy, modify, distribute or sell where permitted. The sales restriction does not apply to your work. Applicable law governs liability."]}
+const RELEASE={"win64":{"platform":"Windows","arch":"x64","name":"Bareum_v5.1.2_Local_Windows_x64.zip","size":86214319,"sha":"7f96d26c39c7a802be2b7ae355f73ad90711afabde6db8c3651b0659506f99a1"},"macarm":{"platform":"macOS","arch":"Apple Silicon","name":"Bareum_v5.1.2_Local_macOS_Apple_Silicon.zip","size":86266770,"sha":"4ff430d50add61d42b3a641268ec38b747865c95d63e373b14e2a9a91be2a4cf"},"macintel":{"platform":"macOS","arch":"Intel","name":"Bareum_v5.1.2_Local_macOS_Intel.zip","size":86114126,"sha":"e51c6b6492e9c43b934557e400becf6f937ce950580d119a97d4a5ec5bc6e4fd"},"linux64":{"platform":"Linux","arch":"x64","name":"Bareum_v5.1.2_Local_Linux_x64.zip","size":86005093,"sha":"b9e4c6d2c0df17a89d8dfc687fa65d12f92454ee6c1acc935a01da44434ccfcc"},"linuxarm":{"platform":"Linux","arch":"ARM64","name":"Bareum_v5.1.2_Local_Linux_ARM64.zip","size":85591403,"sha":"83dfd7a53dd7ef7927122bf33cdf63f6a923d5214beaae807c7084bbb035a76b"}},TERMS={"ko":["누구나 바름글 5.1.2을 무료로 이용할 수 있습니다. 학교와 교육기관도 포함됩니다. 고지문과 이용 조건을 포함한 온전한 배포본은 무료로 공유할 수 있습니다.","바름애드컴이 권리를 보유하고 별도 허가로 제공하지 않은 자체 프로그램의 유료 판매와 재판매는 허용하지 않습니다.","동의하면 무료 다운로드를 선택하세요. 동의하지 않으면 취소하세요. 무료로 전달할 때도 이 안내를 포함해 주세요.","외부 구성 요소는 각 라이선스가 우선하며 그에 따른 복제·수정·배포·판매 권리는 유지됩니다. 이용자가 만든 문서나 작품에는 이 판매 제한이 적용되지 않습니다. 관련 책임은 해당 법령에 따릅니다."],"en":["Everyone, including teachers and schools, can use Bareum 5.1.2 for free. Share the complete distribution at no charge with its original notices and terms.","Paid sale or resale of proprietary Bareum software owned by Bareum Adcom and not separately licensed is prohibited.","Choose Agree and download for free to accept the terms or Cancel to decline. Include these terms when sharing a copy.","Component licenses take precedence for their respective materials, including the right to copy, modify, distribute or sell where permitted. The sales restriction does not apply to your work. Applicable law governs liability."]}
 'use strict'
 const q=s=>document.querySelector(s), arg=new URLSearchParams(location.search).get('lang')
 const ko=arg==='ko'||(arg!=='en'&&navigator.language.startsWith('ko')),lang=ko?'ko':'en',t=(a,b)=>ko?a:b
 document.documentElement.lang=lang
-document.title=t('바름글 5.1.1 | 무료 문서 편집과 로컬 저장','Bareum 5.1.1 | Free document editor for schools')
+document.title=t('바름글 5.1.2 | 무료 문서 편집과 로컬 저장','Bareum 5.1.2 | Free document editor for schools')
 document.querySelectorAll('[data-ko]').forEach(n=>{if(ko)n.textContent=n.dataset.ko;const lines=n.textContent.split('|');if(lines.length>1)n.replaceChildren(lines[0],document.createElement('br'),lines[1])})
 q('#switch').textContent=t('English','한국어')
 q('#switch').onclick=()=>location.search='?lang='+t('en','ko')
@@ -17,7 +17,7 @@ function promptDownload(key){
  if(busy||dialog.open)return
  const item=RELEASE[key]
  selected=key
- q('#platform').textContent='BAREUM 5.1.1 · '+item.platform+' · '+item.arch
+ q('#platform').textContent='BAREUM 5.1.2 · '+item.platform+' · '+item.arch
  const [allowed,sale,choice,note]=TERMS[lang]
  q('#allowed').textContent=allowed;q('#prohibited').textContent=sale;q('#acceptance').textContent=choice;q('#exception').textContent=note
  dialog.showModal()
@@ -61,7 +61,7 @@ async function download(platform){
  info.textContent=t('다운로드 준비 중','Preparing download')
  bar.hidden=false;bar.value=0
  try{
-  const r=await fetch('/_release/'+platform,{method:'POST',headers:{'X-Bareum-Agreement':'5.1.1-20261222'},credentials:'omit',cache:'no-store'})
+  const r=await fetch('/_release/'+platform,{method:'POST',headers:{'X-Bareum-Agreement':'5.1.2-20261222'},credentials:'omit',cache:'no-store'})
   if(!r.ok)throw Error('HTTP '+r.status)
   const manifest=await r.json()
   if(manifest.sha!==item.sha||!Array.isArray(manifest.parts)||!manifest.parts.every(k=>/^[a-f0-9]{28}\.(gzpart|bin)$/.test(k)))throw Error('version')
