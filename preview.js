@@ -1,4 +1,4 @@
-// Bareum 5.1 • local-only preview. Reuse the open tab's rendering engine.
+// Bareum 5.1.1 • local-only preview. Reuse the open tab's rendering engine.
 ;(()=>{
  const env=window.bareumStudio,$=id=>document.getElementById(id),en=()=>document.documentElement.lang==='en',L=(a,b)=>en()?b:a
  const btn=document.createElement('button')
@@ -44,7 +44,7 @@
  async function source(page,k,index){
   if(k==='hwp'){
    const c=document.createElement('canvas');env.render(index,c,2)
-   if(c.width<100||c.height<100)throw Error(L('바름한글 쪽을 그리지 못했습니다.','Page rendering failed.'))
+   if(c.width<100||c.height<100)throw Error(L('바름글 쪽을 그리지 못했습니다.','Page rendering failed.'))
    return {bitmap:c,w:c.width/2,h:c.height/2}
   }
   if(page.render)return {bitmap:await page.render()}

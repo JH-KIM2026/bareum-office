@@ -1,0 +1,30 @@
+﻿Bareum 5.1.1  |  Portable edition  |  2026-12-22
+
+Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. Keep Editor and SoundBank beside the launchers. Choose one launcher for your system.
+
+Windows x64     Bareum-Windows.exe
+macOS arm64     Bareum-Mac-AppleSilicon
+macOS x64       Bareum-Mac-Intel
+Linux x64       Bareum-Linux-x64
+Linux arm64     Bareum-Linux-arm64
+
+These launchers are unsigned. Follow your device policy. Keep the console open. If necessary visit the displayed local 127.0.0.1 address in an up-to-date Chrome or Edge browser. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
+
+Choose Auto in the top toolbar to set 30 seconds (default), 1 minute or 5 minutes. Turn off stays in effect until changed. After edits, recovery starts in about two seconds. A completed copy shows a check mark. Open the panel to check the last save time. You can also save a copy manually. Changes are kept in separate snapshots. Save your finished files separately. No changes are made to the original documents on disk.
+
+Resume from a selected time in a fresh window. A dialog about a previous HWP draft may appear first. Choose Later to continue to the full workspace list. The list can include normal sessions as well as interrupted work. Failed integrity checks stop recovery. Try an earlier version. Exported .bareum copies open in the original edition with some elements as attachments. Use Restore in this version for editable media layers. Check linked data and layout after recovery.
+
+If a local font prompt appears, choose whether to allow local font detection. You can continue with substitute fonts. Check layout and pagination before printing.
+
+The portable edition writes to Bareum-Recovery beside the new launcher. Move the complete folder to the other computer. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. Files are not encrypted. Each session retains two rapid recovery versions and three timed versions. Manual copies, other sessions and recording parts require manual cleanup. Close the tabs and console before safely ejecting USB storage.
+
+The most recent keystrokes, active cell edits, transient dialog values, undo history and rendering progress may be missing. No new write can be made after power is lost. Background tabs, battery saving and slow drives may delay saves. Workspace file data is limited to 430 MB or 2,500 items. The PDF copy limit is 90 MiB. Source format limits still apply. Screen capture chunks are separate. An interrupted recording may be truncated or unplayable. If a warning appears or space runs low, save to a different drive.
+
+This is a standalone local editor. It contains no shared online workspace. To remove it, preserve your work and recovery copies before deleting the application folder. Prefer separate copies for USB transfers.
+
+Legacy conversions require a permitted local converter. A verified original 5.1 launcher placed beside this version takes precedence over a supported local LibreOffice installation. External programs may have separate licensing requirements. Check formatting in the originating application. The video editor lets you request WebM if supported by your browser.
+
+See Notices/NOTICES.md for license terms. See SoundBank for the author’s sample provenance disclosure. Check the rights to any media you publish.
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
+This product was developed with reference to Hancom’s published HWP document file specification (.hwp).

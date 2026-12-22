@@ -23,9 +23,9 @@ export function localWorkspace(){
   $('local-folder').textContent=t('저장 폴더 선택','Choose folder')
   $('local-folder').hidden=!folder
   $('local-active').hidden=!vault.dir
-  $('local-path').textContent=t('선택한 폴더 안의 Bareum-Versions에 변경된 작업을 새 사본으로 저장합니다. 30초 자동 저장은 이 창에서만 작동합니다.','Changed projects are saved as new copies under Bareum-Versions. The 30-second autosave runs in this window only.')
+  $('local-path').textContent=t('선택한 폴더 안의 Bareum-Versions에 변경된 작업을 새 사본으로 저장합니다.','Save changed work in Bareum-Versions in the selected folder.')
   $('local-snapshot').textContent=t('지금 사본 저장','Save a copy now')
-  $('local-auto').textContent=t('30초 자동 저장','30s autosave')+(vault.auto?' · ON':' · OFF')
+  $('local-auto').textContent=t('폴더에도 저장','Folder copies')+(vault.auto?' · ON':' · OFF')
   $('local-auto').setAttribute('aria-pressed',String(vault.auto))
   $('local-refresh').textContent=t('다시 읽기','Rescan')
   $('local-status').textContent=vault.error||(vault.last?t('저장 확인 · ','Verified · ')+vault.last:'')
@@ -48,7 +48,7 @@ export function localWorkspace(){
  btn.onclick=()=>{refresh();panel.showModal()}
  $('local-file').onclick=()=>{panel.close();$('usb-save').click()}
  $('local-folder').onclick=()=>use(()=>vault.select())
- $('local-auto').onclick=()=>{vault.auto=!vault.auto;vault.error='';refresh()}
+ $('local-auto').onclick=()=>{if(vault.allow&&!vault.allow()){panel.close();$('br-status')?.click();return}vault.auto=!vault.auto;vault.due=0;vault.error='';refresh()}
  $('local-snapshot').onclick=()=>use(()=>vault.write())
  $('local-refresh').onclick=()=>use(()=>vault.scan())
  window.addEventListener('bareum-locale',refresh)

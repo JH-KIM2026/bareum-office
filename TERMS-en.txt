@@ -1,10 +1,12 @@
-Bareum 5.1 Free Use Terms
-21 December 2026 · Bareum Adcom
+﻿Bareum 5.1.1 · Free use terms
+22 December 2026 · Bareum Adcom
 
-Everyone may use Bareum 5.1 free of charge, including schools and educational institutions. You may share the complete, unchanged distribution at no charge with these terms and the original notices included.
+Everyone, including teachers and schools, can use Bareum 5.1.1 for free. Share the complete distribution at no charge with its original notices and terms.
 
-Commercial sale of Bareum itself, including resale for a fee, is prohibited. Any seller who violates this restriction bears sole responsibility for all consequences arising from that sale.
+Paid sale or resale of proprietary Bareum software owned by Bareum Adcom and not separately licensed is prohibited.
 
-Do you agree to these terms? Clicking “Agree and download for free” constitutes your acceptance. If you do not agree, select Cancel. Please pass these terms on to anyone who receives a free copy.
+Choose Agree and download for free to accept the terms or Cancel to decline. Include these terms when sharing a copy.
 
-These terms do not apply to documents or creative work you make. Third-party components remain subject to their own licenses.
+Component licenses take precedence for their respective materials, including the right to copy, modify, distribute or sell where permitted. The sales restriction does not apply to your work. Applicable law governs liability.
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.

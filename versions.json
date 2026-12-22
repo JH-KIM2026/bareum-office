@@ -1,43 +1,43 @@
 {
-  "version": "5.1",
+  "version": "5.1.1",
   "edition": "local",
-  "terms": "5.1-20261221",
-  "editor": "fa9b5dee67fa8a4cf836c6fa8c6afdab1178d8515dfb5b135ef539eaa8b870a9",
+  "terms": "5.1.1-20261222",
+  "editor": "a0210ac41bda1c6d67b3658c0112d5ceb8fc715f20fd267cbe9843ebfd5af3ce",
   "downloads": {
     "win64": {
       "platform": "Windows",
       "arch": "x64",
-      "name": "Bareum_v5.1_Local_Windows_x64.zip",
-      "size": 82717728,
-      "sha": "c9558d628ac2d36cdefaf3fe94345b950d500ee81864278793be7ca2580a20cd"
+      "name": "Bareum_v5.1.1_Local_Windows_x64.zip",
+      "size": 81996835,
+      "sha": "e27a6e75967ffa887f9363199e314f534d67ef87757edf557b0b18cdab31344c"
     },
     "macarm": {
       "platform": "macOS",
       "arch": "Apple Silicon",
-      "name": "Bareum_v5.1_Local_macOS_Apple_Silicon.zip",
-      "size": 82801146,
-      "sha": "639a1990e5b23942542b3405a369d9400eb0c7bf572967e5b72c7572e148c2e6"
+      "name": "Bareum_v5.1.1_Local_macOS_Apple_Silicon.zip",
+      "size": 81734544,
+      "sha": "3b0d2ed0eefe6f558f9fbb8b5d79aef8c75703a8994e2976ba5129e5f19b7f1d"
     },
     "macintel": {
       "platform": "macOS",
       "arch": "Intel",
-      "name": "Bareum_v5.1_Local_macOS_Intel.zip",
-      "size": 82594224,
-      "sha": "6309981e1e35827dd949b7cf704d0364d6bc8fc3672e3690dbbfaf7f608ce29f"
+      "name": "Bareum_v5.1.1_Local_macOS_Intel.zip",
+      "size": 81956029,
+      "sha": "2a4487fb1c04fbf2859fe6afffd61a960f8756ee1ac919015f2ed74ec9e03501"
     },
     "linux64": {
       "platform": "Linux",
       "arch": "x64",
-      "name": "Bareum_v5.1_Local_Linux_x64.zip",
-      "size": 82500298,
-      "sha": "08aaa8a9bb840e90dea095470bb35a977bc493ea276d76a09116d0f82ea2a6c6"
+      "name": "Bareum_v5.1.1_Local_Linux_x64.zip",
+      "size": 81934323,
+      "sha": "6a07f87747d48bddf65be5ff20f8df9bc9e06aa104714b2a6fad257de76c979a"
     },
     "linuxarm": {
       "platform": "Linux",
       "arch": "ARM64",
-      "name": "Bareum_v5.1_Local_Linux_ARM64.zip",
-      "size": 82135764,
-      "sha": "f0dcd5c50d3c15491a6a17e598c24512ac8c96028b994eb829a3ab71094004ab"
+      "name": "Bareum_v5.1.1_Local_Linux_ARM64.zip",
+      "size": 81660758,
+      "sha": "59f25007a50746fea54fa7f77eabf0a2cd9fb5def9c4a6233790f4e5e11eb4b6"
     }
   }
 }

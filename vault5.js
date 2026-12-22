@@ -15,9 +15,9 @@ export class Vault{
   document.addEventListener('load',e=>{if(e.target?.classList?.contains('ba-frame'))watch(e.target.contentDocument)},true)
   window.addEventListener('bareum-handoff',()=>{this.auto=false;this.last='';this.counter++;this.saved=-1})
   setInterval(async()=>{
-   if(env.hubBusy||!this.auto||this.busy||this.counter===this.saved||document.querySelector('dialog[open],.modal-overlay')||window.baRendering)return
-   try{await this.write(true)}catch(e){this.auto=false;this.error=e.message;this.refresh();env.message(tr('USB 자동 저장 중지 · ','USB autosave stopped · ')+e.message)}
-  },30000)
+   if(env.hubBusy||!this.auto||this.busy||this.allow&&!this.allow()||Date.now()<(this.due||0)||this.counter===this.saved||document.querySelector('dialog[open],.modal-overlay')||window.baRendering)return
+   try{this.due=Date.now()+(this.delay?.()||30)*1000;await this.write(true)}catch(e){this.auto=false;this.error=e.message;this.refresh();env.message(tr('USB 자동 저장 중지 · ','USB autosave stopped · ')+e.message)}
+  },1000)
  }
  async select(){
   if(!window.showDirectoryPicker)throw Error(tr('폴더 접근을 지원하지 않습니다. USB 저장에서 작업 묶음을 다운로드하세요.','Folder access unavailable. Download a project using Save to USB.'))
