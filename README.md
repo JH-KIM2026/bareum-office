@@ -15,21 +15,25 @@
 | 포토에디터 | Photo Editor | 그리기와 레이어 |
 | PDF | PDF | 페이지 정리와 주석 |
 
+[GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/runs/50990527872)
+
 ## 학교와 개인 사용자를 위한 안내
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [Free portable download](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb)
 
-처음 사용하거나 5.1.2 이하에서 옮길 때는 위 링크에서 새 무설치판을 한 번 받으세요. 이전 프로그램을 닫고 `Bareum-Recovery` 폴더를 백업한 후 새 실행 파일 옆에 복사하면 저장한 작업을 이어갈 수 있습니다. 작업 파일도 함께 보관하세요.
+공식 사이트를 열 수 없는 경우 [GitHub 최신 릴리스](https://github.com/JH-KIM2026/bareum-office/releases/latest)의 **Assets**에서 이용 조건을 확인하고 운영체제에 맞는 ZIP을 고르세요. Windows는 파일명이 `Windows_x64.zip`으로 끝납니다. 소스 파일은 개발자용입니다.
+
+처음 사용하거나 5.1.2 이하에서 옮길 때는 새 무설치판을 한 번 받으세요. 이전 프로그램을 닫고 `Bareum-Recovery` 폴더를 백업한 후 새 실행 파일 옆에 복사하면 저장한 작업을 이어갈 수 있습니다. 작업 파일도 함께 보관하세요.
 
 ## 5.1.3부터 자동으로 확인하는 업데이트
 
 - 실행할 때 GitHub의 버전 정보를 확인합니다. 더 높은 버전이 있고 공식 서버 기록과 일치할 때만 **업데이트하시겠습니까?** 창이 열립니다. 복구 창이 먼저 뜨면 복구부터 마치세요.
 - **지금 업데이트**를 선택하면 변경 파일을 내려받고 검사한 뒤 현재 작업을 복구본으로 저장합니다. 새 버전에서 가장 최근의 복구본을 선택하세요. 이전 실행 파일은 같은 위치의 `Bareum-Backup-`으로 시작하는 폴더에 남습니다.
-- **나중에**를 선택하면 현재 버전을 계속 사용합니다. 인터넷이 없어도 기본 편집과 로컬 복구를 사용할 수 있습니다. 다음 실행 때 다시 확인합니다.
+- **나중에**를 선택하면 현재 버전을 계속 사용합니다. 인터넷이 없어도 기본 편집과 로컬 복구를 사용할 수 있습니다. 다음 실행 때 다시 확인합니다. 어느 한쪽에 접속할 수 없으면 기존 파일을 유지합니다.
 - 저장할 공간이 필요합니다. 녹화·내보내기와 다른 편집 창을 먼저 마치고 업데이트 중에는 USB를 분리하지 마세요. 기존 작업 문서는 업데이트 서버로 전송하지 않습니다.
 - 이 저장소의 `.bup` 파일은 바름글이 자동으로 읽는 업데이트 자료입니다. 개별 파일을 직접 실행할 필요가 없습니다. 기존 자료를 재사용하기 어려우면 공식 서버의 전체 파일을 받아 검증합니다. 프로그램 외부의 기존 수업 자료와 안내문은 그대로 남습니다.
 
-해당 무료 파일은 성능 개선을 위해 수시로 버전이 업데이트될 수 있습니다. 기능과 사용에는 영향이 없습니다.
+성능 개선과 오류 수정을 위해 새 버전이 수시로 배포될 수 있습니다. 최신 버전에서는 업데이트 안내가 나타나지 않습니다.
 
 ## 저장하고 이어서 작업하기
 
@@ -55,7 +59,7 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
 - [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.3_Editor_and_QA.zip)
 
-The official download page supplies the runnable builds. This repository provides selected sources, integration scripts, tests and distribution records. Third-party components retain their own licenses.
+The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 

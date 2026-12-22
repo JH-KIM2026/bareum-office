@@ -684,5 +684,33 @@
   "damaged program rejected",
   "rollback after failed start",
   "truncated save rejected"
- ]
+ ],
+ "windowsIntegration": {
+  "system": "Microsoft Windows Server 2025 x64",
+  "status": "success",
+  "workflow": "https://github.com/JH-KIM2026/bareum-office/actions/runs/50990527872",
+  "build": "5.1.3",
+  "distribution": "GitHub Releases",
+  "priorImage": "disposable test image",
+  "records": [
+   "GitHub main",
+   "official site"
+  ],
+  "resourcesVerified": 449,
+  "patchBytes": 7886047,
+  "checks": [
+   "archive and executable digests",
+   "GUI subsystem",
+   "one editor window",
+   "no console child in startup samples",
+   "loopback only",
+   "recovery directory",
+   "clean exit",
+   "five update file hashes",
+   "running test image replaced",
+   "installed hash",
+   "editor served after replacement",
+   "rollback on launch failure"
+  ]
+ }
 }

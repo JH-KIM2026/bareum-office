@@ -7,10 +7,18 @@ The archive is a source selection. The runnable ZIPs and the complete notices ar
 Use the matching USB download for the editor tree, component licenses and SoundBank when rebuilding the launcher. The bundled manifest describes the distributed Editor tree. Do not add personal recovery data to a source or distribution package.
 
 
-## Build 5.1.2
+## Historical build 5.1.2
 
 See build/README.md for exact extraction and compilation steps. Each executable contains its own read-only program assets. It uses the Bareum-Recovery directory alongside it, on a writable drive. A Windows build must use the Go linker flag `-H=windowsgui`. Use an empty folder for tests. Run `python qa/portable512.py /path/to/disposable-5.1.1/Bareum-Linux-x64 /path/to/5.1.2/Bareum-Linux-x64` with CHROMIUM_PATH set. The integration test creates sample documents only. Do not use a personal recovery folder.
 
 ## Release 5.1.3
 
 See build/README.md and build/release_patch.py for the updater and publishing contract. Bump the app version and editor strings together, regenerate the manifest and editor.pack, compile five executables, create the distribution archives and run the patch builder before publishing. All five updates must be registered in versions.json on both hosts. New releases need a higher version. If either host is stale the app waits for another startup. Never upload editor.pack, private files or recovery folders to this repository. For Windows installation tests use a clean runner and the BAREUM_CI_SHA value from a verified executable. Only test fixture builds emulate earlier versions. They are never distributed.
+
+## Publishing the next update
+
+1. Start from the latest tagged binaries and matching sources. Keep a working copy of the last release. Use only test fixtures for migration, recovery and update tests.
+2. Prepare all five ZIPs with the notices and terms included. Run the generator and verify the reconstructed programs. Compare the editor manifest and the hashes of every ZIP, executable and update. Test a change from the previous release before making the new records public.
+3. Keep the web build and the five archives staged while preparing GitHub. Update the five stable `Bareum_Update_*.bup` files and `versions.json` together in one commit, along with the guide, source snapshot, lessons, checksums and test report. Never replace an already published version with different binaries.
+4. Confirm the package check is green. Prepare the matching GitHub Release with tag `vMAJOR.MINOR.PATCH` and five ZIPs named exactly as in `versions.json`. Include usage terms, migration instructions and `SHA256SUMS.txt`. Keep the draft ready until the web edition and matching record are deployed. The client declines a mismatched version during the transition.
+5. Publish the release and check the Windows run. The public integration test requires a matching GitHub release ZIP, both live ledgers and the same current version on main. The manual workflow trigger can repeat the check on the current main branch. Link the passing run from QA.md. Use the stable /releases/latest link for new users. Keep earlier versions in Git history and GitHub Releases.
