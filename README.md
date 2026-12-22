@@ -1,4 +1,4 @@
-# 바름글 · Bareum 5.1.3
+# 바름글 · Bareum 5.1.4
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
@@ -15,7 +15,21 @@
 | 포토에디터 | Photo Editor | 그리기와 레이어 |
 | PDF | PDF | 페이지 정리와 주석 |
 
-[GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/runs/50990527872)
+[GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/workflows/windows-portable.yml)
+
+## 5.1.4의 바뀐 화면
+
+새 작업과 인쇄 미리보기는 100%에서 시작합니다. 확대해 두고 다른 탭을 다녀와도 배율이 유지됩니다. 미리보기의 오른쪽 위에서 한 쪽 맞춤, 너비 맞춤, 확대·축소, 창 최대화와 복원을 사용할 수 있습니다. 인쇄 배율과 화면 배율은 별개입니다. PRESEN은 하단에서 화면 맞춤을 선택할 수 있습니다. 발표를 시작하면 화면에 맞춰 표시합니다.
+
+### 아이콘과 바로가기
+
+압축을 모두 푼 뒤 실행하세요. 기존 버전에서 자동 업데이트했다면 작업을 저장하고 모든 창을 닫은 뒤 새 실행 파일을 한 번 다시 여세요. 바름글 로고를 누르거나 상단 ‘자동’에서 ‘바로가기 만들기’를 선택할 수 있습니다. 바로가기는 만든 컴퓨터에서만 사용할 수 있습니다.
+
+Windows — 바탕화면 또는 시작 메뉴에 추가할 수 있습니다. 작업표시줄의 바름글 아이콘을 우클릭해 ‘작업 표시줄에 고정’을 누르세요. 이전 브라우저 바로가기가 있다면 고정을 해제하고 바름글로 다시 고정하세요. WebView2가 없어 브라우저로 열린 경우 시작 메뉴에 추가한 뒤 시작에서 Bareum을 찾아 우클릭하고 ‘자세히’에서 작업표시줄에 고정하세요. 학교나 회사의 관리 정책에 따라 고정이 제한될 수 있습니다.
+macOS — Bareum.app을 Finder에서 열고 Dock으로 끌어 놓으세요. Finder에서 별칭을 만들거나 바름글 안에서 바탕화면 바로가기를 만들 수 있습니다. 기존 단독 실행 파일로 업데이트한 경우 바로가기를 만들 때 같은 위치에 앱도 생성됩니다. 이후에는 Bareum.app으로 실행하세요. 복구 폴더는 앱 바로 옆에 있습니다.
+Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 바로가기 만들기’를 선택하세요. 바탕화면을 지원하지 않는 환경에서는 앱 메뉴를 사용하세요. 신뢰 여부를 묻는 경우 직접 생성한 바로가기인지 확인하세요.
+
+프로그램을 옮기거나 USB 드라이브 문자가 바뀌면 기존 바로가기를 정리하고 새 위치에서 다시 만드세요. 같은 이름의 바로가기는 자동으로 덮어쓰지 않습니다. 바로가기를 만들어도 USB를 분리하면 프로그램을 열 수 없습니다.
 
 ## 학교와 개인 사용자를 위한 안내
 
@@ -38,7 +52,7 @@
 ## 저장하고 이어서 작업하기
 
 1. [다운로드 페이지](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb)에서 Windows x64, macOS Apple Silicon·Intel, Linux x64·ARM64 중 내 컴퓨터에 맞는 파일을 받습니다.
-2. USB나 쓰기 가능한 폴더에 압축을 모두 풉니다. Windows에서는 `Bareum-Windows.exe`를 실행합니다. 별도 명령 창을 열어 둘 필요가 없습니다. Edge나 Chrome이 설치되어 있으면 전용 편집 창을 엽니다. 두 프로그램을 찾지 못하면 기본 브라우저를 사용합니다. 실행 파일은 서명되지 않았으니 기기와 기관의 보안 정책을 따르세요.
+2. USB나 쓰기 가능한 폴더에 압축을 모두 풉니다. Windows에서는 `Bareum-Windows.exe`를 실행합니다. 별도 명령 창을 열어 둘 필요가 없습니다. WebView2가 설치되어 있으면 바름글 전용 창이 열립니다. 사용할 수 없으면 브라우저에서 열립니다. 실행 파일은 서명되지 않았으니 기기와 기관의 보안 정책을 따르세요.
 3. 상단 **자동 30초**에서 30초·1분·5분 중 하나를 선택합니다. 별도의 빠른 복구 사본은 변경 후 약 2초부터 작성합니다. 전원이 꺼지기 직전의 입력이나 녹화 마지막 부분은 누락될 수 있습니다.
 4. 다른 컴퓨터로 옮길 때는 완성 문서와 작업 묶음을 따로 저장하고 `Bareum-Recovery`가 포함된 폴더 전체를 가져갑니다. 모든 창을 닫고 USB를 안전하게 분리하세요. 새 기기에서 원하는 복구 시점을 선택합니다.
 
@@ -46,18 +60,30 @@
 
 ## Getting started
 
-**Coming from 5.1.2 or earlier?** Download 5.1.3 once. From this release, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+New workspaces and print preview start at 100%. Preview has a compact toolbar and separate zoom and paper settings. Fit a page, fit the width or maximize the preview. Changing the view does not resize the printed content. PRESEN also has a slide zoom selector. Presentation mode fits the screen.
 
-Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. It uses the installed Edge or Chrome engine to open an app window, with the default browser as a fallback. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
+### Icons, shortcuts and pinning
+
+Extract the complete archive. After updating from the old launcher, save your work, close all windows and reopen the updated program once. Select the Bareum logo or Auto and then Shortcuts.
+
+Windows — Create a desktop or Start menu shortcut. Right-click the running Bareum icon and choose Pin to taskbar. Unpin an old browser shortcut first. If WebView2 is unavailable, add Bareum to Start and pin it from Start. Managed computers may restrict pinning.
+macOS — Open Bareum.app in Finder, drag the app to the Dock or make an alias. The desktop shortcut action in the standalone legacy executable also creates the app beside it. From then on, launch the app. Bareum-Recovery stays next to the app.
+Linux — Choose Add to app menu or Create desktop shortcut. On desktops without desktop icons, use the app menu. Verify the shortcut before allowing launch if prompted.
+
+Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
+
+**Coming from 5.1.2 or earlier?** Download 5.1.4 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+
+Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
 Back up the old `Bareum-Recovery` folder and copy it beside the new program before launching. Use **Auto** to choose 30 seconds, 1 minute or 5 minutes. Take the full folder including `Bareum-Recovery` when moving a USB drive. Save finished work separately. Browser recovery stays in the same browser profile and site. Recovery copies are unencrypted. Recent edits and unfinished recordings may be lost. Legacy conversion can require an authorized local converter. Review complex layouts in the original application.
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.1.3_lesson_ko.txt) · [English lesson](Bareum_5.1.3_lesson_en.txt) · [Español](Bareum_5.1.3_lesson_es.txt) · [Français](Bareum_5.1.3_lesson_fr.txt) · [Português](Bareum_5.1.3_lesson_pt.txt) · [Indonesia](Bareum_5.1.3_lesson_id.txt) · [Kiswahili](Bareum_5.1.3_lesson_sw.txt) · [हिन्दी](Bareum_5.1.3_lesson_hi.txt)
+- [한국어 수업](Bareum_5.1.4_lesson_ko.txt) · [English lesson](Bareum_5.1.4_lesson_en.txt) · [Español](Bareum_5.1.4_lesson_es.txt) · [Français](Bareum_5.1.4_lesson_fr.txt) · [Português](Bareum_5.1.4_lesson_pt.txt) · [Indonesia](Bareum_5.1.4_lesson_id.txt) · [Kiswahili](Bareum_5.1.4_lesson_sw.txt) · [हिन्दी](Bareum_5.1.4_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.3_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.4_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 

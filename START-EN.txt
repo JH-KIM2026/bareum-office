@@ -1,14 +1,24 @@
-﻿Bareum 5.1.3  |  Portable edition  |  2026-12-22
+﻿Bareum 5.1.4  |  Portable edition  |  2026-12-22
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
 Windows x64     Bareum-Windows.exe
-macOS arm64     Bareum-Mac-AppleSilicon
-macOS x64       Bareum-Mac-Intel
+macOS arm64     Bareum.app
+macOS x64       Bareum.app
 Linux x64       Bareum-Linux-x64
 Linux arm64     Bareum-Linux-arm64
 
-These launchers are unsigned. Follow your device policy. On Windows, double-click Bareum-Windows.exe. It opens a standalone editor using the local Edge or Chrome engine, with your default browser as a fallback. You do not need a separate console or internet connection for ordinary editing. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
+These launchers are unsigned. Follow your device policy. On Windows, double-click Bareum-Windows.exe. It opens a native window with the installed WebView2 Runtime, falling back to Edge, Chrome or your default browser. You do not need a separate console or internet connection for ordinary editing. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
+
+Icons, shortcuts and pinning
+
+Extract the complete archive. After updating from the old launcher, save your work, close all windows and reopen the updated program once. Select the Bareum logo or Auto and then Shortcuts.
+
+Windows — Create a desktop or Start menu shortcut. Right-click the running Bareum icon and choose Pin to taskbar. Unpin an old browser shortcut first. If WebView2 is unavailable, add Bareum to Start and pin it from Start. Managed computers may restrict pinning.
+macOS — Open Bareum.app in Finder, drag the app to the Dock or make an alias. The desktop shortcut action in the standalone legacy executable also creates the app beside it. From then on, launch the app. Bareum-Recovery stays next to the app.
+Linux — Choose Add to app menu or Create desktop shortcut. On desktops without desktop icons, use the app menu. Verify the shortcut before allowing launch if prompted.
+
+Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
 Updating Bareum
 
