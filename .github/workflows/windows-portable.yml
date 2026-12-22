@@ -8,7 +8,45 @@ on:
     paths: ['.github/workflows/windows-portable.yml', 'versions.json', 'Bareum_Update_*.bup']
 permissions: {}
 jobs:
+  packages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check five update files before publishing the portable ZIPs
+        run: |
+          python3 - <<'PY'
+          import hashlib, io, json, os, re, urllib.request, zipfile
+          repo = "https://raw.githubusercontent.com/JH-KIM2026/bareum-office/" + os.environ["GITHUB_SHA"] + "/"
+          def fetch(name, limit):
+              with urllib.request.urlopen(repo + name, timeout=45) as response:
+                  data = response.read(limit+1)
+              if len(data) > limit:
+                  raise ValueError(name + " exceeds the updater limit")
+              return data
+          record = json.loads(fetch("versions.json", 65536))
+          version = record["version"]
+          if not re.fullmatch(r"(?:0|[1-9]\d{0,5})(?:\.(?:0|[1-9]\d{0,5})){2}", version):
+              raise ValueError("Invalid release version")
+          if not re.fullmatch(re.escape(version) + r"-\d{8}", record["terms"]):
+              raise ValueError("Terms do not match the release version")
+          if not re.fullmatch("[0-9a-f]{64}", record["editor"]):
+              raise ValueError("Missing editor hash")
+          for target in ("win64", "macarm", "macintel", "linux64", "linuxarm"):
+              item = record["downloads"][target]
+              package = fetch("Bareum_Update_" + target + ".bup", 32<<20)
+              if len(package) != item["patchSize"] or hashlib.sha256(package).hexdigest() != item["patchSha"]:
+                  raise ValueError("Package does not match the release record for " + target)
+              with zipfile.ZipFile(io.BytesIO(package)) as z:
+                  if sorted(z.namelist()) != ["payload.bin","recipe.json"] or z.getinfo("recipe.json").file_size > 262144:
+                      raise ValueError("Invalid update layout")
+                  plan = json.loads(z.read("recipe.json"))
+                  if plan["version"] != version or plan["platform"] != target:
+                      raise ValueError("Wrong version or platform")
+              print("Verified", version, target, len(package))
+          PY
   portable:
+    needs: packages
+    if: github.event_name != 'push'
     runs-on: windows-latest
     timeout-minutes: 10
     defaults:
