@@ -38,7 +38,7 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.1.1_lesson_ko.txt) · [English lesson](Bareum_5.1.1_lesson_en.txt) · [Español](Bareum_5.1.1_lesson_es.txt) · [Français](Bareum_5.1.1_lesson_fr.txt) · [Português](Bareum_5.1.1_lesson_pt.txt) · [Indonesia](Bareum_5.1.1_lesson_id.txt) · [Kiswahili](Bareum_5.1.1_lesson_sw.txt) · [हिन्दी](Bareum_5.1.1_lesson_hi.txt)
+- [한국어 수업](Bareum_5.1.2_lesson_ko.txt) · [English lesson](Bareum_5.1.2_lesson_en.txt) · [Español](Bareum_5.1.2_lesson_es.txt) · [Français](Bareum_5.1.2_lesson_fr.txt) · [Português](Bareum_5.1.2_lesson_pt.txt) · [Indonesia](Bareum_5.1.2_lesson_id.txt) · [Kiswahili](Bareum_5.1.2_lesson_sw.txt) · [हिन्दी](Bareum_5.1.2_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
 - [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.2_Editor_and_QA.zip)
