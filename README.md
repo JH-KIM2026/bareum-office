@@ -1,4 +1,4 @@
-# 바름글 · Bareum 5.1.2
+# 바름글 · Bareum 5.1.3
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
@@ -15,11 +15,21 @@
 | 포토에디터 | Photo Editor | 그리기와 레이어 |
 | PDF | PDF | 페이지 정리와 주석 |
 
-## 5.1.2에서 달라진 점
+## 학교와 개인 사용자를 위한 안내
 
-편집기와 음원 등 449개 항목을 실행 파일 안에 넣었습니다. USB판은 PC 내부에서만 사용하는 임시 주소로 화면과 복구 저장을 연결합니다. 별도 서버를 설치할 필요가 없습니다. 마지막 편집 창을 닫으면 저장 요청 처리가 끝난 뒤 몇 초 후에 종료됩니다.
+[무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [Free portable download](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb)
 
-**기존 작업 옮기기**  이전 버전을 닫고 `Bareum-Recovery` 폴더를 백업하세요. 새 버전을 처음 열기 전에 백업한 폴더를 새 실행 파일 옆에 복사하세요. 작업 중인 문서와 내보낸 파일도 함께 보관하세요.
+처음 사용하거나 5.1.2 이하에서 옮길 때는 위 링크에서 새 무설치판을 한 번 받으세요. 이전 프로그램을 닫고 `Bareum-Recovery` 폴더를 백업한 후 새 실행 파일 옆에 복사하면 저장한 작업을 이어갈 수 있습니다. 작업 파일도 함께 보관하세요.
+
+## 5.1.3부터 자동으로 확인하는 업데이트
+
+- 실행할 때 GitHub의 버전 정보를 확인합니다. 더 높은 버전이 있고 공식 서버 기록과 일치할 때만 **업데이트하시겠습니까?** 창이 열립니다. 복구 창이 먼저 뜨면 복구부터 마치세요.
+- **지금 업데이트**를 선택하면 변경 파일을 내려받고 검사한 뒤 현재 작업을 복구본으로 저장합니다. 새 버전에서 가장 최근의 복구본을 선택하세요. 이전 실행 파일은 같은 위치의 `Bareum-Backup-`으로 시작하는 폴더에 남습니다.
+- **나중에**를 선택하면 현재 버전을 계속 사용합니다. 인터넷이 없어도 기본 편집과 로컬 복구를 사용할 수 있습니다. 다음 실행 때 다시 확인합니다.
+- 저장할 공간이 필요합니다. 녹화·내보내기와 다른 편집 창을 먼저 마치고 업데이트 중에는 USB를 분리하지 마세요. 기존 작업 문서는 업데이트 서버로 전송하지 않습니다.
+- 이 저장소의 `.bup` 파일은 바름글이 자동으로 읽는 업데이트 자료입니다. 개별 파일을 직접 실행할 필요가 없습니다. 기존 자료를 재사용하기 어려우면 공식 서버의 전체 파일을 받아 검증합니다. 프로그램 외부의 기존 수업 자료와 안내문은 그대로 남습니다.
+
+해당 무료 파일은 성능 개선을 위해 수시로 버전이 업데이트될 수 있습니다. 기능과 사용에는 영향이 없습니다.
 
 ## 저장하고 이어서 작업하기
 
@@ -32,16 +42,18 @@
 
 ## Getting started
 
+**Coming from 5.1.2 or earlier?** Download 5.1.3 once. From this release, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. It uses the installed Edge or Chrome engine to open an app window, with the default browser as a fallback. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
 Back up the old `Bareum-Recovery` folder and copy it beside the new program before launching. Use **Auto** to choose 30 seconds, 1 minute or 5 minutes. Take the full folder including `Bareum-Recovery` when moving a USB drive. Save finished work separately. Browser recovery stays in the same browser profile and site. Recovery copies are unencrypted. Recent edits and unfinished recordings may be lost. Legacy conversion can require an authorized local converter. Review complex layouts in the original application.
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.1.2_lesson_ko.txt) · [English lesson](Bareum_5.1.2_lesson_en.txt) · [Español](Bareum_5.1.2_lesson_es.txt) · [Français](Bareum_5.1.2_lesson_fr.txt) · [Português](Bareum_5.1.2_lesson_pt.txt) · [Indonesia](Bareum_5.1.2_lesson_id.txt) · [Kiswahili](Bareum_5.1.2_lesson_sw.txt) · [हिन्दी](Bareum_5.1.2_lesson_hi.txt)
+- [한국어 수업](Bareum_5.1.3_lesson_ko.txt) · [English lesson](Bareum_5.1.3_lesson_en.txt) · [Español](Bareum_5.1.3_lesson_es.txt) · [Français](Bareum_5.1.3_lesson_fr.txt) · [Português](Bareum_5.1.3_lesson_pt.txt) · [Indonesia](Bareum_5.1.3_lesson_id.txt) · [Kiswahili](Bareum_5.1.3_lesson_sw.txt) · [हिन्दी](Bareum_5.1.3_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.2_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.3_Editor_and_QA.zip)
 
 The official download page supplies the runnable builds. This repository provides selected sources, integration scripts, tests and distribution records. Third-party components retain their own licenses.
 

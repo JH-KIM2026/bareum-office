@@ -1,7 +1,7 @@
 {
- "version": "5.1.2",
- "editor": "cc86c33d9079c00e99acbed132fdf86e1d5bb040c53e4725982f69213baec43b",
- "scope": "Linux x64 Chromium with test inputs. Command invocations include precondition notices. The final timeout fix received a separate close-and-recover test. Windows Server 2025 received a separate launch and exit test. Other platforms received binary and package checks.",
+ "version": "5.1.3",
+ "editor": "be8572185c9a89b9b803b866af9d914238891be7b121d7d02c084bbded94e1d3",
+ "scope": "Linux x64 Chromium. Startup checks use controlled responses and a disposable simulated earlier build. The target is the real release. Capture uses simulated input.",
  "commandCount": 161,
  "invocations": 162,
  "exceptions": [],
@@ -655,48 +655,34 @@
    "미리보기"
   ]
  ],
- "links": [
-  "926131 in A2",
-  "67298 appended in A3",
-  "A3 retained after refresh",
-  "A2 changed to 472310 in both documents"
+ "startupUpdateCases": [
+  "corrupt",
+  "full",
+  "mismatch",
+  "offline",
+  "postpone",
+  "readonly",
+  "same",
+  "savefail",
+  "slow",
+  "update"
  ],
- "platformArchiveChecks": [
+ "verifiedDiffOutput": [
   "win64",
   "macarm",
   "macintel",
   "linux64",
   "linuxarm"
  ],
- "win64": {
-  "subsystem": "Windows GUI (2)",
-  "binarySHA256": "48df2f75442d8696ce2a0e4de328123d81014a1c195e0cafc3289fa88f4d2d41",
-  "embeddedFiles": 449,
-  "hostedTest": {
-   "run": "https://github.com/JH-KIM2026/bareum-office/actions/runs/50985777289",
-   "system": "Windows Server 2025",
-   "result": "success",
-   "verified": [
-    "archive and executable SHA-256",
-    "GUI subsystem",
-    "editor window count = 1",
-    "no console child processes in startup samples",
-    "one IPv4 loopback listener",
-    "editor endpoint",
-    "recovery folder",
-    "clean exit after closing the window"
-   ]
-  }
- },
- "portable": {
-  "restoreFrom": "5.1.1",
-  "intervalSeconds": 60,
-  "closeTimesInSeconds": [
-   6.1,
-   6.11
-  ],
-  "restartTextVerified": true,
-  "activeWindowDuringClose": true,
-  "embeddedSoundBankRead": true
- }
+ "helpers": [
+  "version order",
+  "invalid version",
+  "wrong origin or session",
+  "unknown save",
+  "multiple windows",
+  "active conversion",
+  "damaged program rejected",
+  "rollback after failed start",
+  "truncated save rejected"
+ ]
 }

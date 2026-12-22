@@ -1,4 +1,4 @@
-﻿Bareum 5.1.2  |  Portable edition  |  2026-12-22
+﻿Bareum 5.1.3  |  Portable edition  |  2026-12-22
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -9,6 +9,10 @@ Linux x64       Bareum-Linux-x64
 Linux arm64     Bareum-Linux-arm64
 
 These launchers are unsigned. Follow your device policy. On Windows, double-click Bareum-Windows.exe. It opens a standalone editor using the local Edge or Chrome engine, with your default browser as a fallback. You do not need a separate console or internet connection for ordinary editing. Use the globe button or Ctrl+Alt+L to switch languages, Ctrl+Alt+M for the sidebar and Ctrl+Shift+K for commands.
+
+Updating Bareum
+
+At startup, Bareum checks GitHub for a newer release, compares the official download record and uses a compact update package. If resources cannot be reused the official full download is used. No work files are uploaded. Choose Later to continue, including offline. Resume prompts take priority. Finish recording, conversion and other editor windows first. Update now downloads and verifies the package, saves a local recovery copy, replaces the executable and opens the new version. Keep the drive attached. Choose your latest copy from the recovery list. The previous executable is retained in a Bareum-Backup folder beside the program. Verify your work before removing any backup.
 
 Choose Auto in the top toolbar to set 30 seconds (default), 1 minute or 5 minutes. Turn off stays in effect until changed. After edits, recovery starts in about two seconds. A completed copy shows a check mark. Open the panel to check the last save time. You can also save a copy manually. Changes are kept in separate snapshots. Save your finished files separately. No changes are made to the original documents on disk.
 
