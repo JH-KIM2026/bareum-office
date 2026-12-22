@@ -1,0 +1,71 @@
+name: Windows portable release check
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/windows-portable.yml']
+permissions: {}
+jobs:
+  portable:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - name: Verify the public 5.1.2 Windows archive and extract only the GUI executable
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $ProgressPreference = 'SilentlyContinue'
+          $site = 'https://bareum-global.pirstpark.chatgpt.site'
+          $digest = '7f96d26c39c7a802be2b7ae355f73ad90711afabde6db8c3651b0659506f99a1'
+          $headers = @{Origin=$site; 'X-Bareum-Agreement'='5.1.2-20261222'}
+          $release = Invoke-RestMethod -Method Post -Uri "$site/_release/win64" -Headers $headers
+          if ($release.sha -ne $digest -or $release.parts.Count -ne 63) { throw 'Unexpected release manifest' }
+          $client = [Net.Http.HttpClient]::new()
+          $file = [IO.File]::Create((Join-Path $PWD 'Windows.zip'))
+          try {
+            foreach ($part in $release.parts) {
+              if ($part -notmatch '^[a-f0-9]{28}[.](bin|gzpart)$') { throw 'Unexpected part' }
+              $data = $client.GetByteArrayAsync("$site/packages/$part").GetAwaiter().GetResult()
+              if ([Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($data)).Substring(0,28) -ne $part.Substring(0,28)) { throw 'Incorrect part hash' }
+              $stream = [IO.MemoryStream]::new($data)
+              if ($part.EndsWith('.gzpart')) { $stream = [IO.Compression.GZipStream]::new($stream,[IO.Compression.CompressionMode]::Decompress) }
+              try { $stream.CopyTo($file) } finally { $stream.Dispose() }
+            }
+          } finally { $file.Dispose(); $client.Dispose() }
+          if ((Get-FileHash Windows.zip).Hash -ne $digest) { throw 'Archive hash mismatch' }
+          $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD 'Windows.zip'))
+          $exe = Join-Path $PWD 'Bareum-Windows.exe'
+          try { [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Bareum-Windows.exe'),$exe) } finally { $zip.Dispose() }
+          if ((Get-FileHash $exe).Hash -ne '48df2f75442d8696ce2a0e4de328123d81014a1c195e0cafc3289fa88f4d2d41') { throw 'Executable hash mismatch' }
+          $pe = [IO.File]::ReadAllBytes($exe)
+          if ([BitConverter]::ToUInt16($pe,[BitConverter]::ToInt32($pe,60)+92) -ne 2) { throw 'Console binary' }
+          Write-Output 'ZIP, executable and PE GUI subsystem verified'
+      - name: Open the editor on Windows, check for consoles, close the app and verify exit
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $app = Start-Process -FilePath (Join-Path $PWD 'Bareum-Windows.exe') -PassThru
+          try {
+            $end = (Get-Date).AddSeconds(75)
+            do {
+              Start-Sleep -Seconds 1
+              if ($app.HasExited) { throw 'App exited before opening' }
+              $children = @(Get-CimInstance Win32_Process -Filter "ParentProcessId=$($app.Id)")
+              if ($children.Name -match '^(cmd|powershell|conhost|pwsh)[.]exe$') { throw 'Unexpected console' }
+              $windows = @(Get-Process -Name msedge,chrome -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'Bareum|바름글|[.]hwp' })
+            } until ($windows.Count -ge 1 -or (Get-Date) -gt $end)
+            if ($windows.Count -ne 1) { throw "Expected one editor window, found $($windows.Count)" }
+            $windows[0].MainWindowTitle
+            $listen = @(Get-NetTCPConnection -State Listen -OwningProcess $app.Id)
+            if ($listen.Count -ne 1 -or $listen[0].LocalAddress -ne '127.0.0.1') { throw 'Unexpected listener' }
+            $url = 'http://127.0.0.1:' + $listen[0].LocalPort
+            $page = Invoke-WebRequest $url
+            if ($page.StatusCode -ne 200 -or $page.Content -notmatch '5[.]1[.]2' -or !(Test-Path Bareum-Recovery)) { throw 'Missing editor or recovery folder' }
+            Start-Sleep -Seconds 6
+            if (!$windows[0].CloseMainWindow()) { throw 'Window did not accept close' }
+            if (!$app.WaitForExit(20000) -or $app.ExitCode -ne 0) { throw 'Launcher did not exit cleanly' }
+            Write-Output 'PASS one Windows app window, local editor, recovery directory and clean shutdown'
+          } finally {
+            if (!$app.HasExited) { $app.Kill() }
+          }
