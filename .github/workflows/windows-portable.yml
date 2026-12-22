@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['.github/workflows/windows-portable.yml']
+    paths: ['.github/workflows/windows-portable.yml', 'versions.json', 'Bareum_Update_*.bup']
 permissions: {}
 jobs:
   portable:
@@ -13,15 +13,26 @@ jobs:
       run:
         shell: pwsh
     steps:
-      - name: Verify the public 5.1.2 Windows archive and extract only the GUI executable
+      - name: Verify the public Windows archive and extract only the GUI executable
         run: |
           $ErrorActionPreference = 'Stop'
           $ProgressPreference = 'SilentlyContinue'
           $site = 'https://bareum-global.pirstpark.chatgpt.site'
-          $digest = '7f96d26c39c7a802be2b7ae355f73ad90711afabde6db8c3651b0659506f99a1'
-          $headers = @{Origin=$site; 'X-Bareum-Agreement'='5.1.2-20261222'}
+          $repo = 'https://raw.githubusercontent.com/JH-KIM2026/bareum-office'
+          $records = Invoke-RestMethod "$repo/$env:GITHUB_SHA/versions.json" -MaximumRetryCount 2
+          $published = Invoke-RestMethod "$site/versions.json" -MaximumRetryCount 2
+          if ($records.version -notmatch '^[0-9]+[.][0-9]+[.][0-9]+$' -or $records.version -ne $published.version -or $records.terms -ne $published.terms -or $records.editor -ne $published.editor) { throw 'Release records differ' }
+          foreach ($target in 'win64','macarm','macintel','linux64','linuxarm') {
+            foreach ($key in 'sha','size','exeSha','patchSha','patchSize') {
+              if (!$records.downloads.$target.$key -or $records.downloads.$target.$key -ne $published.downloads.$target.$key) { throw "Record mismatch for $target $key" }
+            }
+          }
+          $records | ConvertTo-Json -Depth 10 | Set-Content records.json
+          $digest = $records.downloads.win64.sha
+          Write-Output "Checking Bareum $($records.version)"
+          $headers = @{Origin=$site; 'X-Bareum-Agreement'=$records.terms}
           $release = Invoke-RestMethod -Method Post -Uri "$site/_release/win64" -Headers $headers
-          if ($release.sha -ne $digest -or $release.parts.Count -ne 63) { throw 'Unexpected release manifest' }
+          if ($release.sha -ne $digest -or $release.parts.Count -lt 1 -or $release.parts.Count -gt 256) { throw 'Unexpected release manifest' }
           $client = [Net.Http.HttpClient]::new()
           $file = [IO.File]::Create((Join-Path $PWD 'Windows.zip'))
           try {
@@ -38,13 +49,14 @@ jobs:
           $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD 'Windows.zip'))
           $exe = Join-Path $PWD 'Bareum-Windows.exe'
           try { [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Bareum-Windows.exe'),$exe) } finally { $zip.Dispose() }
-          if ((Get-FileHash $exe).Hash -ne '48df2f75442d8696ce2a0e4de328123d81014a1c195e0cafc3289fa88f4d2d41') { throw 'Executable hash mismatch' }
+          if ((Get-FileHash $exe).Hash -ne $records.downloads.win64.exeSha) { throw 'Executable hash mismatch' }
           $pe = [IO.File]::ReadAllBytes($exe)
           if ([BitConverter]::ToUInt16($pe,[BitConverter]::ToInt32($pe,60)+92) -ne 2) { throw 'Console binary' }
           Write-Output 'ZIP, executable and PE GUI subsystem verified'
       - name: Open the editor on Windows, check for consoles, close the app and verify exit
         run: |
           $ErrorActionPreference = 'Stop'
+          $records = Get-Content -Raw records.json | ConvertFrom-Json
           $app = Start-Process -FilePath (Join-Path $PWD 'Bareum-Windows.exe') -PassThru
           try {
             $end = (Get-Date).AddSeconds(75)
@@ -61,7 +73,7 @@ jobs:
             if ($listen.Count -ne 1 -or $listen[0].LocalAddress -ne '127.0.0.1') { throw 'Unexpected listener' }
             $url = 'http://127.0.0.1:' + $listen[0].LocalPort
             $page = Invoke-WebRequest $url
-            if ($page.StatusCode -ne 200 -or $page.Content -notmatch '5[.]1[.]2' -or !(Test-Path Bareum-Recovery)) { throw 'Missing editor or recovery folder' }
+            if ($page.StatusCode -ne 200 -or $page.Content -notmatch [regex]::Escape($records.version) -or !(Test-Path Bareum-Recovery)) { throw 'Missing editor or recovery folder' }
             Start-Sleep -Seconds 6
             if (!$windows[0].CloseMainWindow()) { throw 'Window did not accept close' }
             if (!$app.WaitForExit(20000) -or $app.ExitCode -ne 0) { throw 'Launcher did not exit cleanly' }
@@ -69,3 +81,24 @@ jobs:
           } finally {
             if (!$app.HasExited) { $app.Kill() }
           }
+      - name: Verify five GitHub packages and update a running Windows test copy
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $ProgressPreference = 'SilentlyContinue'
+          $repo = 'https://raw.githubusercontent.com/JH-KIM2026/bareum-office'
+          $records = Get-Content -Raw records.json | ConvertFrom-Json
+          foreach ($target in 'win64','macarm','macintel','linux64','linuxarm') {
+            $file = "Bareum_Update_$target.bup"
+            Invoke-WebRequest "$repo/$env:GITHUB_SHA/$file" -OutFile $file -MaximumRetryCount 2
+            if ((Get-Item $file).Length -ne $records.downloads.$target.patchSize -or (Get-FileHash $file).Hash -ne $records.downloads.$target.patchSha) { throw "Delta checksum mismatch for $target" }
+            Write-Output "Verified $target $((Get-FileHash $file).Hash)"
+          }
+          Expand-Archive -LiteralPath Windows.zip -DestinationPath verified
+          $env:BAREUM_CI_SHA = $records.downloads.win64.exeSha
+          Set-Location verified/build
+          python bundle.py extract ../Bareum-Windows.exe ../../embedded
+          if ($LASTEXITCODE -ne 0) { throw 'Resource verification failed' }
+          Copy-Item ../../embedded/editor.pack .
+          go version
+          go test -buildvcs=false -timeout 240s -count=1 -v .
+          if ($LASTEXITCODE -ne 0) { throw 'Updater tests failed' }
