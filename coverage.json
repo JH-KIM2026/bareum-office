@@ -1,7 +1,7 @@
 {
  "version": "5.1.2",
  "editor": "cc86c33d9079c00e99acbed132fdf86e1d5bb040c53e4725982f69213baec43b",
- "scope": "Linux x64 Chromium with test inputs. Command invocations include precondition notices. The final timeout fix received a separate close-and-recover test. Other platforms received binary and package checks.",
+ "scope": "Linux x64 Chromium with test inputs. Command invocations include precondition notices. The final timeout fix received a separate close-and-recover test. Windows Server 2025 received a separate launch and exit test. Other platforms received binary and package checks.",
  "commandCount": 161,
  "invocations": 162,
  "exceptions": [],
@@ -671,7 +671,22 @@
  "win64": {
   "subsystem": "Windows GUI (2)",
   "binarySHA256": "48df2f75442d8696ce2a0e4de328123d81014a1c195e0cafc3289fa88f4d2d41",
-  "embeddedFiles": 449
+  "embeddedFiles": 449,
+  "hostedTest": {
+   "run": "https://github.com/JH-KIM2026/bareum-office/actions/runs/50985777289",
+   "system": "Windows Server 2025",
+   "result": "success",
+   "verified": [
+    "archive and executable SHA-256",
+    "GUI subsystem",
+    "editor window count = 1",
+    "no console child processes in startup samples",
+    "one IPv4 loopback listener",
+    "editor endpoint",
+    "recovery folder",
+    "clean exit after closing the window"
+   ]
+  }
  },
  "portable": {
   "restoreFrom": "5.1.1",

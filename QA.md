@@ -1,10 +1,11 @@
 # 바름글 5.1.2 검사 기록
 
-2026년 12월 22일 · Linux x64 · Chromium · 시험용 파일
+2026년 12월 22일 · Windows Server 2025 · Linux x64 · Chromium · 시험용 파일
 
 | 검사 | 결과 |
 |---|---|
 | Windows x64 | 이전 콘솔 형식에서 Windows GUI 형식으로 변경했습니다. PE 헤더의 Subsystem 값 2와 내장 자료 449개의 해시를 확인했습니다. |
+| [윈도우 실행 검사](https://github.com/JH-KIM2026/bareum-office/actions/runs/50985777289) | GitHub의 Windows Server 2025에서 공식 배포본과 실행 파일의 SHA-256을 대조하고 실행 파일 하나만 추출했습니다. 바름글 창 1개, PC 내부 주소, 복구 폴더 생성과 정상 종료를 확인했습니다. 감시 중 별도 명령 창 프로세스가 발견되지 않았습니다. |
 | 실행과 종료 | 편집기 파일만 있는 새 폴더에서 시작했습니다. 창을 새로 고치거나 다른 창을 닫은 뒤에도 남은 창에서 내장 음원을 읽었습니다. 마지막 창 종료 후 6.10초와 6.11초에 프로세스가 끝났습니다. |
 | 저장과 복구 | 5.1.1에서 쓴 본문과 자동저장 1분 설정을 옮겼습니다. 복구 후 새 줄을 입력하고 새 프로세스로 재실행해 두 줄을 모두 확인했습니다. 잘린 저장본 거부와 복구본 덮어쓰기 방지도 확인했습니다. |
 | 탭과 메뉴 | 한국어와 영어 탭을 대조했습니다. 8개 탭의 명령 161종을 162회 호출했습니다. 녹화 일시 정지와 재개는 같은 명령입니다. 처리되지 않은 예외는 0건이었습니다. |
@@ -17,4 +18,4 @@
 
 ## Test scope
 
-The Linux x64 executable was tested with Chromium. The 161 command checks include precondition messages and simulated capture input. The lifecycle test was repeated after reducing the disconnect timeout. Windows, macOS and Linux ARM64 received binary and package checks. Native launches on those systems, physical power loss and document rendering in other vendors’ applications were outside this run.
+The Linux x64 executable was tested with Chromium. The 161 command checks include precondition messages and simulated capture input. The lifecycle test was repeated after reducing the disconnect timeout. A separate hosted Windows Server 2025 run verified the official download and launched the executable on its own. It found one editor window and no console child processes while sampling startup. It checked local-only listening, the recovery directory and a clean exit. Windows 10/11 desktop hardware, native macOS and Linux ARM64 launches, physical power loss and document rendering in other vendors’ applications were outside these tests.
