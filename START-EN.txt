@@ -1,4 +1,4 @@
-﻿Bareum 5.1.5  |  Portable edition  |  2026-12-22
+﻿Bareum 5.2.0  |  Portable edition  |  2026-12-22
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -45,10 +45,23 @@ This product was developed with reference to Hancom’s published HWP document f
 
 Working beside AI
 
-Choose ChatGPT, Claude, Gemini or Grok below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
+Select AI tools or Shift+click a provider below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
 
 - Copy prompt and open launches the official site. Sign in there and paste. Copy its answer, then choose Paste reply or paste into the result. The provider and browser control sessions and downloads. Allow pop-ups if blocked. Sessions do not travel on the USB. Sign out and clear the clipboard on shared devices.
 - Portable edition only. API key accepts an optional personal key and an available model ID. Never enter an account password. Sending in Direct chat transmits the prompt to the selected external provider. Optional history requires separate confirmation. API access, limits and fees can differ from web subscriptions. Editing is free without an API key.
 - Keys are session-only unless you opt into Windows Credential Manager on a private PC. The 12-character SHA-256 prefix identifies the key. Bareum does not save keys on the USB or in recovery files. Select API key → Forget key for the provider, close all open copies and revoke the key with its issuer if needed. This is independent of signing out of the website.
 - Expand to read and edit the result. Use plain text, tab or pipe tables, TXT, MD, TSV, PNG, JPG or WebP. Use the relevant editor's Open command for other formats. Check the destination before choosing Apply to workspace. Bareum Cell requires an empty area. PDF appends a page. Existing automatic links may propagate applied edits.
 - Conversation history and unapplied results clear on reload or exit. Apply and save anything you want to keep. Official chat history is separate. Check facts and permissions before use.
+
+
+Bareum Browser 5.2.0
+
+Select ChatGPT, Claude, Gemini or Grok below PDF to sign in on its official site. No API key is required for web chat. This does not send a document or read answers automatically. Open Browser to enter a web address or search Naver. Search terms go to Naver.
+
+Windows uses WebView2. Ctrl+L selects the address, Ctrl+T opens a tab, Ctrl+Tab cycles tabs and Ctrl+W closes a tab. ChatGPT companion is a narrow web window with an optional always-on-top pin. It is separate from the official OpenAI desktop app.
+
+A persistent profile on this OS account retains sessions only as long as each service allows. A hash of the local profile path names the folder. Bareum does not read or store site passwords. Browser cookies, history and site data may contain personal information. Hashes alone cannot restore logins. Web sign-ins do not follow the USB. On shared PCs, start with Guest window on the Windows browser home, sign out of all services and remove downloads afterwards. Temporary files may survive a crash.
+
+For restricted sign-ins such as Google, use Compatible from the original service homepage before signing in. Authentication addresses and sessions are not transferred. Government24, Hometax and KB Kookmin shortcuts launch a compatible window. Windows compatibility mode, macOS and Linux use separate profiles in a supported installed Chromium browser. The web edition uses the current browser. Certificates, pop-ups, e-signatures and security modules depend on the provider and OS. Verify the address and use an officially supported environment.
+
+To erase all browser profiles, close all associated windows and remove only Bareum/Navigator under %LOCALAPPDATA% on Windows, ~/Library/Application Support on macOS, or $XDG_CONFIG_HOME or ~/.config on Linux. This erases cookies and history for those profiles. Close Bareum Browser before updating.

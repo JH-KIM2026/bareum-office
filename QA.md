@@ -1,11 +1,14 @@
-# 바름글 5.1.5 검사 기록
+# 바름글 5.2.0 검사 기록
 
 2026년 12월 22일 · [자동 검사](https://github.com/JH-KIM2026/bareum-office/actions) · [검사 목록](coverage.json) · [배포 파일 검증값](SHA256SUMS.txt)
 
 | 검사 | 관찰 결과 |
 |---|---|
+| 브라우저 | 4개 AI와 홈, 보조 창의 명령을 확인했습니다. 한글 검색어, 공식 사이트, 금융·공공 서비스 바로가기는 외부 요청을 가로채 목적지만 확인했습니다. |
+| 화면과 탭 | 1366·565·390px에서 화면 너비와 헤더 높이를 검사했습니다. 새 탭·닫기·전환, 뒤로·앞으로·새로고침, 고정, 임시 창, 호환 창과 언어 전환은 모의 브리지로 검사했습니다. |
+| 로그인 유지 | Linux Chromium을 다시 시작한 뒤 가상 사이트의 시험용 지속 쿠키가 같은 프로필에만 남는지 확인했습니다. 개인 계정 로그인, 은행 거래, 정부기관 인증 및 전자서명은 미검증입니다. |
 | AI 작업창 | 네 서비스의 질문 분리, 전송 전 편집, 붙여넣기와 표 미리보기, 8개 작업 화면의 본문, 6개 화면의 이미지 반영을 검사했습니다. 기존 셀 덮어쓰기를 거부하고 수식처럼 보이는 텍스트를 값으로 처리했습니다. |
-| 상단 바로가기 | 넓은 화면에서 13개 항목을 눌러 연결 대상을 확인하고, 작은 화면에서 너비에 따라 줄어드는지 확인했습니다. |
+| 상단 바로가기 | 넓은 화면에서 15개 항목을 눌러 연결 대상을 확인하고, 작은 화면에서 너비에 따라 줄어드는지 확인했습니다. |
 | 연동 범위 | 공식 사이트 4곳의 주소와 질문의 클립보드 전달을 검사했습니다. API는 모의 응답으로 서비스별 요청 형식과 응답 처리, 외부 출처 차단, 전송 취소, 미완료 응답과 오류 처리를 확인했습니다. |
 | 시작 안내 | 새 버전이 있고 배포 기록이 일치하면 안내가 표시됩니다. 최신 버전, 오프라인, 배포 기록 불일치에서는 현재 편집 창이 유지됐습니다. 수동 버튼은 없습니다. |
 | 선택과 취소 | ‘나중에’는 업데이트 파일을 받지 않았습니다. 다운로드를 취소한 경우 기존 실행 파일이 유지됐습니다. |
@@ -21,9 +24,12 @@
 
 메뉴와 알림창 검사는 리눅스 x64와 Chromium에서 진행했습니다. 자동 업데이트 시험에서는 네트워크와 이전 버전 응답을 제어했습니다. 배포된 5.1.2 자체에는 업데이트 기능이 없습니다. 처음에는 새 실행 파일을 직접 받아야 합니다. 물리적인 전원 차단, 모든 장치에서의 실행과 원본 프로그램과의 서식 일치는 보장하지 않습니다.
 
-The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.1.5 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
+The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.2.0 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
 
 
 실사용 계정, 과금 API, 사이트의 로그인 지속 시간과 파일 저장 위치, 실제 Windows 자격 증명의 재시작 후 유지는 이번 자동 검사 범위에 포함되지 않습니다.
 
 The new AI checks cover four mocked providers, explicit paste and import, eight text destinations, six image destinations, table preview and occupied-cell protection. Live account sign-in, billed API calls, provider downloads and Windows credential persistence are outside the scope of the simulated tests. See [GitHub Actions](https://github.com/JH-KIM2026/bareum-office/actions) for native release checks.
+
+
+See [Actions](https://github.com/JH-KIM2026/bareum-office/actions) for the Windows run. TestNavigatorWindows uses WebView2 with a local fixture, toolbar clicks and tab switches. Desktop and hosted routes are separate. No certification for online banking or government services is implied. Machine-specific authentication and security modules must be checked on a supported device.

@@ -1,4 +1,4 @@
-# Bareum 5.1.5 source guide
+# Bareum 5.2.0 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -36,3 +36,13 @@ The UI files in this archive include preview.js, preview.css, and selected editi
 The web edition opens allowlisted official sites and accepts user-initiated pastes and imports. It has no API key entry or chat relay. The portable listener accepts authenticated same-origin POST requests on /_ai. Provider destinations are fixed. The client rejects redirects, suppresses provider error bodies and sends only after an explicit user action. The optional API key is session scoped by default. On Windows a user can opt into a generic, local machine-persistent credential named Bareum.Office/API/ plus the provider ID. Each API request uses the selected provider's HTTPS endpoint. History is off unless chosen and confirmed. The editor does not receive provider passwords, cookies or login confirmations.
 
 Use `go test ./...` in the reconstructed build directory and the Python tests in qa. TestAIConnectors uses in-memory storage and simulated replies. ai515.py uses the Linux portable build with a local fixture. web515.py takes a staged web client directory and intercepts external URLs for testing. Neither test needs a personal API key.
+
+## Release 5.2.0
+
+The portable editor calls POST /_browser on loopback with an origin check and the current editor capability. Only a service identifier, a mode and a language cross this boundary. Direct AI clicks open official websites. Shift+click and AI tools retain the optional workspace. No document transfer occurs on launch.
+
+The Windows application starts its own GUI process with local browser controls in build/navigator.html and build/navigator.js. Only the trusted local controls send browser commands. Separate WebView2 controllers for online pages have host objects and native web messaging disabled. Bareum does not inspect sign-in forms, import browser cookies or export sessions. Use the compatible window on a service's first screen if embedded sign-in is restricted. The site can require reauthentication. Companion uses the official ChatGPT web UI. The Windows compatibility window and macOS/Linux require a supported installed Chromium engine. The web edition uses the current browser.
+
+Use build/bundle.py with the 5.2.0 executable and matching manifest. The two navigator assets in Editor also match those in build. TestNavigatorWindows exercises WebView2 against a loopback fixture. For browser checks see qa/navigator520.py, qa/profiles520.py, qa/shortcuts520.py and qa/ai520.py. Older numbered tests document their respective releases.
+
+Reference flows include [Whale address bar](https://help.whale.naver.com/ko/desktop/addressbar/), [Whale sidebar](https://help.whale.naver.com/ko/desktop/sidebar/) and [ChatGPT Windows companion](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app). These links describe other products. Bareum is independent.

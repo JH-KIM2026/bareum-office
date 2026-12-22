@@ -1,6 +1,6 @@
 {
- "version": "5.1.5",
- "editor": "a41ab735bc75ac9328ad5647ab41c7f07a55d435ffdf7f19e47aa302b0d51a87",
+ "version": "5.2.0",
+ "editor": "b4c605985026d25052331c61b47e9c3fedfe9600d3c88166c72a67790db6b38b",
  "scope": "Linux x64 Chromium with temporary profiles and controlled network responses for startup and AI tests. Simulated capture. Native Windows release checks are reported separately in GitHub Actions.",
  "commandCount": 161,
  "invocations": 162,
@@ -756,6 +756,31 @@
   "liveAccounts": false,
   "liveBilledRequests": false,
   "windowsVault": "mocked storage, cross-compiled native implementation",
-  "menuShortcuts": 13
+  "menuShortcuts": 15
+ },
+ "browser": {
+  "fixture": "Synthetic cookie and intercepted requests. Real sessions were not accessed.",
+  "sources": [
+   "openai",
+   "anthropic",
+   "google",
+   "xai",
+   "home",
+   "desk"
+  ],
+  "portals": [
+   "www.gov.kr",
+   "www.hometax.go.kr",
+   "www.kbstar.com"
+  ],
+  "widths": [
+   1366,
+   565,
+   390
+  ],
+  "liveSignIn": false,
+  "liveBanking": false,
+  "signature": false,
+  "liveInstitution": false
  }
 }

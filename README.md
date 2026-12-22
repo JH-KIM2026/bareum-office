@@ -1,4 +1,4 @@
-# 바름글 · Bareum 5.1.5
+# 바름글 · Bareum 5.2.0
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
@@ -17,9 +17,21 @@
 
 [GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/workflows/windows-portable.yml)
 
-## 5.1.5 AI와 나란히 작업하기
+## 바름브라우저 5.2.0
 
-PDF 아래 ChatGPT, Claude, Gemini, Grok 중 하나를 선택하세요. 문서를 보면서 질문을 작성하고, ‘현재 내용 가져오기’로 질문에 필요한 부분을 추가하세요. 편집기에 따라 현재 문단, 표, 선택한 셀, 슬라이드의 글 또는 서식툴 본문을 가져옵니다. 보내기 전에 민감한 내용을 지우세요. 사진·PDF에서는 먼저 필요한 글을 직접 붙여넣으세요.
+PDF 아래 ChatGPT, Claude, Gemini 또는 Grok을 누르면 해당 공식 사이트가 열립니다. 개인 계정으로 사이트에서 직접 로그인하세요. 웹 대화에는 API 키가 필요 없습니다. 문서나 답변은 자동으로 전송되지 않습니다. ‘브라우저’에서 주소 또는 검색어를 입력하면 웹 주소로 이동하거나 네이버 검색 결과가 표시됩니다. 검색어는 네이버로 전송됩니다.
+
+Windows에서는 WebView2를 사용해 전용 창을 엽니다. Ctrl+L은 주소 선택, Ctrl+T는 새 탭, Ctrl+Tab은 탭 전환, Ctrl+W는 탭 닫기입니다. ‘ChatGPT 보조 창’은 문서 옆에 둘 수 있는 좁은 웹 창입니다. 압정으로 맨 위에 고정할 수 있습니다. OpenAI 공식 데스크톱 앱과 별개입니다.
+
+개인 PC에서는 로그인 상태를 사이트 허용 기간 동안 해당 OS 사용자 프로필에서 다시 사용할 수 있습니다. 프로필 폴더 이름에는 로컬 경로에서 만든 해시를 사용합니다. 계정 비밀번호를 바름글이 읽거나 저장하지 않습니다. 브라우저의 쿠키·방문 기록·사이트 데이터에는 개인정보가 포함될 수 있습니다. 해시만으로 로그인을 유지할 수 없습니다. 로그인은 USB를 따라 이동하지 않습니다. 공용 PC에서는 Windows 전용 브라우저 홈의 ‘공용 PC용 임시 창’을 먼저 열고, 사용 후 각 사이트에서 로그아웃하고 다운로드 파일을 정리하세요. 강제 종료 시 임시 파일이 남을 수 있습니다.
+
+Google 로그인 등 내장 창을 제한하는 서비스에서는 ‘호환 창’을 이용하세요. 로그인 전 원래 사이트 첫 화면에서 전환하세요. 인증 중인 주소나 세션은 전달되지 않습니다. 정부24·홈택스·KB국민은행 바로가기는 호환 창에서 시작합니다. Windows 호환 창과 macOS·Linux는 설치된 지원 Chromium 계열 브라우저의 별도 프로필을 사용합니다. 웹판은 사용 중인 브라우저의 탭이나 팝업을 사용합니다. OS·서비스에 따라 보안 프로그램, 인증서, 팝업 및 전자서명이 제한될 수 있습니다. 기관의 지원 환경에서 주소를 확인하고 이용하세요.
+
+브라우저 데이터 전체를 지우려면 먼저 관련 창을 모두 닫고 해당 사용자의 Bareum/Navigator 폴더만 삭제하세요. 이 작업은 모든 해당 프로필의 쿠키와 방문 기록도 삭제합니다. Windows는 %LOCALAPPDATA%, macOS는 ~/Library/Application Support, Linux는 $XDG_CONFIG_HOME 또는 ~/.config 아래에 있습니다. 업데이트 전에는 바름브라우저 창도 닫아 주세요.
+
+## AI와 나란히 작업하기
+
+‘AI 도우미’를 열거나 Shift 키를 누르고 AI 이름을 클릭하세요. 문서를 보면서 질문을 작성하고, ‘현재 내용 가져오기’로 질문에 필요한 부분을 추가하세요. 편집기에 따라 현재 문단, 표, 선택한 셀, 슬라이드의 글 또는 서식툴 본문을 가져옵니다. 보내기 전에 민감한 내용을 지우세요. 사진·PDF에서는 먼저 필요한 글을 직접 붙여넣으세요.
 
 - ‘질문 복사하고 열기’로 공식 사이트를 열어 직접 로그인하고 붙여넣으세요. 사이트에서 복사한 답변은 ‘답변 가져오기’ 또는 결과 칸에 붙여넣기로 가져옵니다. 파일 저장은 서비스와 브라우저 설정을 따릅니다. 팝업이 차단되면 허용해 주세요. 로그인 유지는 해당 사이트와 브라우저가 관리하며 다른 PC로 이전되지 않습니다. 공용 PC에서는 사이트에서 로그아웃하고 클립보드를 지우세요.
 - 무설치판에서는 ‘API 연결’에 해당 공급자의 개인 API 키와 사용 가능한 모델 ID를 지정할 수 있습니다. 웹 비밀번호는 입력하지 마세요. ‘직접 대화’에서 보내기를 누르면 질문이 해당 공급자 API로 전달됩니다. 최근 대화는 별도로 선택하고 확인해야 포함됩니다. 서비스 계정과 API 요금·사용 한도는 다를 수 있습니다. API 연결은 선택 사항이고, 무료 편집에는 필요 없습니다.
@@ -70,9 +82,21 @@ Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 �
 
 ## Getting started
 
+### Bareum Browser 5.2.0
+
+Select ChatGPT, Claude, Gemini or Grok below PDF to sign in on its official site. No API key is required for web chat. This does not send a document or read answers automatically. Open Browser to enter a web address or search Naver. Search terms go to Naver.
+
+Windows uses WebView2. Ctrl+L selects the address, Ctrl+T opens a tab, Ctrl+Tab cycles tabs and Ctrl+W closes a tab. ChatGPT companion is a narrow web window with an optional always-on-top pin. It is separate from the official OpenAI desktop app.
+
+A persistent profile on this OS account retains sessions only as long as each service allows. A hash of the local profile path names the folder. Bareum does not read or store site passwords. Browser cookies, history and site data may contain personal information. Hashes alone cannot restore logins. Web sign-ins do not follow the USB. On shared PCs, start with Guest window on the Windows browser home, sign out of all services and remove downloads afterwards. Temporary files may survive a crash.
+
+For restricted sign-ins such as Google, use Compatible from the original service homepage before signing in. Authentication addresses and sessions are not transferred. Government24, Hometax and KB Kookmin shortcuts launch a compatible window. Windows compatibility mode, macOS and Linux use separate profiles in a supported installed Chromium browser. The web edition uses the current browser. Certificates, pop-ups, e-signatures and security modules depend on the provider and OS. Verify the address and use an officially supported environment.
+
+To erase all browser profiles, close all associated windows and remove only Bareum/Navigator under %LOCALAPPDATA% on Windows, ~/Library/Application Support on macOS, or $XDG_CONFIG_HOME or ~/.config on Linux. This erases cookies and history for those profiles. Close Bareum Browser before updating.
+
 ### Working beside AI
 
-Choose ChatGPT, Claude, Gemini or Grok below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
+Select AI tools or Shift+click a provider below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
 
 - Copy prompt and open launches the official site. Sign in there and paste. Copy its answer, then choose Paste reply or paste into the result. The provider and browser control sessions and downloads. Allow pop-ups if blocked. Sessions do not travel on the USB. Sign out and clear the clipboard on shared devices.
 - Portable edition only. API key accepts an optional personal key and an available model ID. Never enter an account password. Sending in Direct chat transmits the prompt to the selected external provider. Optional history requires separate confirmation. API access, limits and fees can differ from web subscriptions. Editing is free without an API key.
@@ -93,7 +117,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.1.5 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.0 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -101,10 +125,10 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.1.5_lesson_ko.txt) · [English lesson](Bareum_5.1.5_lesson_en.txt) · [Español](Bareum_5.1.5_lesson_es.txt) · [Français](Bareum_5.1.5_lesson_fr.txt) · [Português](Bareum_5.1.5_lesson_pt.txt) · [Indonesia](Bareum_5.1.5_lesson_id.txt) · [Kiswahili](Bareum_5.1.5_lesson_sw.txt) · [हिन्दी](Bareum_5.1.5_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.0_lesson_ko.txt) · [English lesson](Bareum_5.2.0_lesson_en.txt) · [Español](Bareum_5.2.0_lesson_es.txt) · [Français](Bareum_5.2.0_lesson_fr.txt) · [Português](Bareum_5.2.0_lesson_pt.txt) · [Indonesia](Bareum_5.2.0_lesson_id.txt) · [Kiswahili](Bareum_5.2.0_lesson_sw.txt) · [हिन्दी](Bareum_5.2.0_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.5_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.0_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
