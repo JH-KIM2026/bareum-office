@@ -46,14 +46,13 @@ jobs:
           PY
   portable:
     needs: packages
-    if: github.event_name != 'push'
     runs-on: windows-latest
     timeout-minutes: 10
     defaults:
       run:
         shell: pwsh
     steps:
-      - name: Verify the public Windows archive and extract only the GUI executable
+      - name: Verify the Windows update or the published portable ZIP
         run: |
           $ErrorActionPreference = 'Stop'
           $ProgressPreference = 'SilentlyContinue'
@@ -64,15 +63,23 @@ jobs:
           $name = "Bareum_v$($version)_Local_Windows_x64.zip"
           if ($records.downloads.win64.name -ne $name) { throw 'Invalid archive name' }
           $records | ConvertTo-Json -Depth 10 | Set-Content records.json
-          $digest = $records.downloads.win64.sha
-          Write-Output "Checking Bareum $version"
-          $download = "https://github.com/JH-KIM2026/bareum-office/releases/download/v$version/$name"
-          Invoke-WebRequest $download -OutFile Windows.zip -MaximumRetryCount 2
-          if ((Get-Item Windows.zip).Length -ne $records.downloads.win64.size) { throw 'Archive length mismatch' }
-          if ((Get-FileHash Windows.zip).Hash -ne $digest) { throw 'Archive hash mismatch' }
-          $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD 'Windows.zip'))
+          if ($env:GITHUB_EVENT_NAME -eq 'push') {
+            Invoke-WebRequest "$repo/$env:GITHUB_SHA/Bareum_$($version)_Editor_and_QA.zip" -OutFile Sources.zip -MaximumRetryCount 2
+            Expand-Archive Sources.zip -DestinationPath verified
+            python verified/qa/desktop_upgrade.py
+            if ($LASTEXITCODE -ne 0) { throw 'Update reconstruction failed' }
+          } else {
+            $digest = $records.downloads.win64.sha
+            Write-Output "Checking Bareum $version"
+            $download = "https://github.com/JH-KIM2026/bareum-office/releases/download/v$version/$name"
+            Invoke-WebRequest $download -OutFile Windows.zip -MaximumRetryCount 2
+            if ((Get-Item Windows.zip).Length -ne $records.downloads.win64.size) { throw 'Archive length mismatch' }
+            if ((Get-FileHash Windows.zip).Hash -ne $digest) { throw 'Archive hash mismatch' }
+            $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD 'Windows.zip'))
+            $exe = Join-Path $PWD 'Bareum-Windows.exe'
+            try { [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Bareum-Windows.exe'),$exe) } finally { $zip.Dispose() }
+          }
           $exe = Join-Path $PWD 'Bareum-Windows.exe'
-          try { [IO.Compression.ZipFileExtensions]::ExtractToFile($zip.GetEntry('Bareum-Windows.exe'),$exe) } finally { $zip.Dispose() }
           if ((Get-FileHash $exe).Hash -ne $records.downloads.win64.exeSha) { throw 'Executable hash mismatch' }
           $pe = [IO.File]::ReadAllBytes($exe)
           if ([BitConverter]::ToUInt16($pe,[BitConverter]::ToInt32($pe,60)+92) -ne 2) { throw 'Console binary' }
@@ -81,6 +88,14 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $records = Get-Content -Raw records.json | ConvertFrom-Json
+          $runtime = 'C:\Program Files (x86)\Microsoft\EdgeWebView\Application\*\msedgewebview2.exe'
+          if (!(Test-Path $runtime) -and !(Test-Path "$env:LOCALAPPDATA\Microsoft\EdgeWebView\Application\*\msedgewebview2.exe")) {
+            Invoke-WebRequest 'https://go.microsoft.com/fwlink/p/?LinkId=2124703' -OutFile WebView2Setup.exe
+            $signature = Get-AuthenticodeSignature .\WebView2Setup.exe
+            if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'O=Microsoft Corporation,') { throw 'Invalid WebView2 publisher' }
+            $setup = Start-Process .\WebView2Setup.exe -ArgumentList '/silent','/install' -Wait -PassThru
+            Write-Output "Test runner WebView2 setup result $($setup.ExitCode)"
+          }
           $app = Start-Process -FilePath (Join-Path $PWD 'Bareum-Windows.exe') -PassThru
           try {
             $end = (Get-Date).AddSeconds(75)
@@ -89,7 +104,7 @@ jobs:
               if ($app.HasExited) { throw 'App exited before opening' }
               $children = @(Get-CimInstance Win32_Process -Filter "ParentProcessId=$($app.Id)")
               if ($children.Name -match '^(cmd|powershell|conhost|pwsh)[.]exe$') { throw 'Unexpected console' }
-              $windows = @(Get-Process -Name msedge,chrome -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'Bareum|바름글|[.]hwp' })
+              $windows = @(Get-Process -Id $app.Id -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'Bareum|바름글|[.]hwp' })
             } until ($windows.Count -ge 1 -or (Get-Date) -gt $end)
             if ($windows.Count -ne 1) { throw "Expected one editor window, found $($windows.Count)" }
             $windows[0].MainWindowTitle
@@ -105,7 +120,8 @@ jobs:
           } finally {
             if (!$app.HasExited) { $app.Kill() }
           }
-      - name: Verify five GitHub packages and update a running Windows test copy
+      - name: Verify the Windows icon, shortcut, taskbar identity and updater
+        if: always()
         run: |
           $ErrorActionPreference = 'Stop'
           $ProgressPreference = 'SilentlyContinue'
@@ -117,8 +133,12 @@ jobs:
             if ((Get-Item $file).Length -ne $records.downloads.$target.patchSize -or (Get-FileHash $file).Hash -ne $records.downloads.$target.patchSha) { throw "Delta checksum mismatch for $target" }
             Write-Output "Verified $target $((Get-FileHash $file).Hash)"
           }
-          Expand-Archive -LiteralPath Windows.zip -DestinationPath verified
-          $env:BAREUM_CI_SHA = $records.downloads.win64.exeSha
+          if ($env:GITHUB_EVENT_NAME -eq 'push') {
+            Copy-Item Bareum-Windows.exe verified/
+          } else {
+            Expand-Archive -LiteralPath Windows.zip -DestinationPath verified
+            $env:BAREUM_CI_SHA = $records.downloads.win64.exeSha
+          }
           Set-Location verified/build
           python bundle.py extract ../Bareum-Windows.exe ../../embedded
           if ($LASTEXITCODE -ne 0) { throw 'Resource verification failed' }
@@ -126,3 +146,46 @@ jobs:
           go version
           go test -buildvcs=false -timeout 240s -count=1 -v .
           if ($LASTEXITCODE -ne 0) { throw 'Updater tests failed' }
+  macos:
+    needs: packages
+    if: github.event_name != 'push'
+    runs-on: macos-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify both Finder bundles and launch the matching local editor
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, pathlib, platform, plistlib, subprocess, urllib.request, zipfile
+          def fetch(url):
+              with urllib.request.urlopen(url, timeout=80) as f:
+                  return f.read(150 << 20)
+          data = json.loads(fetch('https://raw.githubusercontent.com/JH-KIM2026/bareum-office/' + os.environ['GITHUB_SHA'] + '/versions.json'))
+          for key, arch in [('macarm','arm64'),('macintel','x86_64')]:
+              row = data['downloads'][key]
+              binary = fetch('https://github.com/JH-KIM2026/bareum-office/releases/download/v' + data['version'] + '/' + row['name'])
+              assert hashlib.sha256(binary).hexdigest()==row['sha']
+              work = pathlib.Path(key).resolve()
+              work.mkdir()
+              (work/'app.zip').write_bytes(binary)
+              subprocess.run(['ditto','-x','-k','app.zip','.'],cwd=work,check=True)
+              app = work/'Bareum.app'
+              contents = app/'Contents'
+              meta = plistlib.loads((contents/'Info.plist').read_bytes())
+              exe = contents/'MacOS'/meta['CFBundleExecutable']
+              icon = contents/'Resources'/meta['CFBundleIconFile']
+              assert icon.read_bytes()[:4]==b'icns' and meta['CFBundlePackageType']=='APPL'
+              assert os.access(exe, os.X_OK) and hashlib.sha256(exe.read_bytes()).hexdigest()==row['exeSha']
+              subprocess.run(['iconutil','-c','iconset',str(icon),'-o',str(work/'Bareum.iconset')],check=True)
+              (work/'Shortcut.app').symlink_to(app)
+              assert (work/'Shortcut.app').resolve()==app
+              print('PASS',key,meta['CFBundleIdentifier'],meta['CFBundleIconFile'])
+              if arch==platform.machine():
+                  proc = subprocess.Popen([str(exe)],cwd=work,stdout=subprocess.PIPE,env=dict(os.environ,BAREUM_TEST='1'))
+                  try:
+                      url = proc.stdout.readline().decode().strip()
+                      assert url.startswith('http://127.0.0.1:') and data['version'].encode() in fetch(url)
+                      print('PASS launched',arch)
+                  finally:
+                      proc.terminate()
+                      proc.wait(timeout=15)
+          PY
