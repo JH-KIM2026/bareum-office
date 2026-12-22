@@ -1,6 +1,8 @@
 name: Windows portable release check
 on:
   workflow_dispatch:
+  release:
+    types: [published]
   push:
     branches: [main]
     paths: ['.github/workflows/windows-portable.yml', 'versions.json', 'Bareum_Update_*.bup']
@@ -8,7 +10,7 @@ permissions: {}
 jobs:
   portable:
     runs-on: windows-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     defaults:
       run:
         shell: pwsh
@@ -17,34 +19,18 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           $ProgressPreference = 'SilentlyContinue'
-          $site = 'https://bareum-global.pirstpark.chatgpt.site'
           $repo = 'https://raw.githubusercontent.com/JH-KIM2026/bareum-office'
           $records = Invoke-RestMethod "$repo/$env:GITHUB_SHA/versions.json" -MaximumRetryCount 2
-          $published = Invoke-RestMethod "$site/versions.json" -MaximumRetryCount 2
-          if ($records.version -notmatch '^[0-9]+[.][0-9]+[.][0-9]+$' -or $records.version -ne $published.version -or $records.terms -ne $published.terms -or $records.editor -ne $published.editor) { throw 'Release records differ' }
-          foreach ($target in 'win64','macarm','macintel','linux64','linuxarm') {
-            foreach ($key in 'sha','size','exeSha','patchSha','patchSize') {
-              if (!$records.downloads.$target.$key -or $records.downloads.$target.$key -ne $published.downloads.$target.$key) { throw "Record mismatch for $target $key" }
-            }
-          }
+          $version = $records.version
+          if ($version -notmatch '^[0-9]+[.][0-9]+[.][0-9]+$') { throw 'Invalid version' }
+          $name = "Bareum_v$($version)_Local_Windows_x64.zip"
+          if ($records.downloads.win64.name -ne $name) { throw 'Invalid archive name' }
           $records | ConvertTo-Json -Depth 10 | Set-Content records.json
           $digest = $records.downloads.win64.sha
-          Write-Output "Checking Bareum $($records.version)"
-          $headers = @{Origin=$site; 'X-Bareum-Agreement'=$records.terms}
-          $release = Invoke-RestMethod -Method Post -Uri "$site/_release/win64" -Headers $headers
-          if ($release.sha -ne $digest -or $release.parts.Count -lt 1 -or $release.parts.Count -gt 256) { throw 'Unexpected release manifest' }
-          $client = [Net.Http.HttpClient]::new()
-          $file = [IO.File]::Create((Join-Path $PWD 'Windows.zip'))
-          try {
-            foreach ($part in $release.parts) {
-              if ($part -notmatch '^[a-f0-9]{28}[.](bin|gzpart)$') { throw 'Unexpected part' }
-              $data = $client.GetByteArrayAsync("$site/packages/$part").GetAwaiter().GetResult()
-              if ([Convert]::ToHexString([Security.Cryptography.SHA256]::HashData($data)).Substring(0,28) -ne $part.Substring(0,28)) { throw 'Incorrect part hash' }
-              $stream = [IO.MemoryStream]::new($data)
-              if ($part.EndsWith('.gzpart')) { $stream = [IO.Compression.GZipStream]::new($stream,[IO.Compression.CompressionMode]::Decompress) }
-              try { $stream.CopyTo($file) } finally { $stream.Dispose() }
-            }
-          } finally { $file.Dispose(); $client.Dispose() }
+          Write-Output "Checking Bareum $version"
+          $download = "https://github.com/JH-KIM2026/bareum-office/releases/download/v$version/$name"
+          Invoke-WebRequest $download -OutFile Windows.zip -MaximumRetryCount 2
+          if ((Get-Item Windows.zip).Length -ne $records.downloads.win64.size) { throw 'Archive length mismatch' }
           if ((Get-FileHash Windows.zip).Hash -ne $digest) { throw 'Archive hash mismatch' }
           $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD 'Windows.zip'))
           $exe = Join-Path $PWD 'Bareum-Windows.exe'
