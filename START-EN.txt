@@ -1,4 +1,4 @@
-﻿Bareum 5.1.4  |  Portable edition  |  2026-12-22
+﻿Bareum 5.1.5  |  Portable edition  |  2026-12-22
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -42,3 +42,13 @@ See Notices/NOTICES.md for license terms. See SoundBank for the author’s sampl
 
 본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 This product was developed with reference to Hancom’s published HWP document file specification (.hwp).
+
+Working beside AI
+
+Choose ChatGPT, Claude, Gemini or Grok below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
+
+- Copy prompt and open launches the official site. Sign in there and paste. Copy its answer, then choose Paste reply or paste into the result. The provider and browser control sessions and downloads. Allow pop-ups if blocked. Sessions do not travel on the USB. Sign out and clear the clipboard on shared devices.
+- Portable edition only. API key accepts an optional personal key and an available model ID. Never enter an account password. Sending in Direct chat transmits the prompt to the selected external provider. Optional history requires separate confirmation. API access, limits and fees can differ from web subscriptions. Editing is free without an API key.
+- Keys are session-only unless you opt into Windows Credential Manager on a private PC. The 12-character SHA-256 prefix identifies the key. Bareum does not save keys on the USB or in recovery files. Select API key → Forget key for the provider, close all open copies and revoke the key with its issuer if needed. This is independent of signing out of the website.
+- Expand to read and edit the result. Use plain text, tab or pipe tables, TXT, MD, TSV, PNG, JPG or WebP. Use the relevant editor's Open command for other formats. Check the destination before choosing Apply to workspace. Bareum Cell requires an empty area. PDF appends a page. Existing automatic links may propagate applied edits.
+- Conversation history and unapplied results clear on reload or exit. Apply and save anything you want to keep. Official chat history is separate. Check facts and permissions before use.

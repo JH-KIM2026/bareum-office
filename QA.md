@@ -1,9 +1,12 @@
-# 바름글 5.1.4 검사 기록
+# 바름글 5.1.5 검사 기록
 
 2026년 12월 22일 · [자동 검사](https://github.com/JH-KIM2026/bareum-office/actions) · [검사 목록](coverage.json) · [배포 파일 검증값](SHA256SUMS.txt)
 
 | 검사 | 관찰 결과 |
 |---|---|
+| AI 작업창 | 네 서비스의 질문 분리, 전송 전 편집, 붙여넣기와 표 미리보기, 8개 작업 화면의 본문, 6개 화면의 이미지 반영을 검사했습니다. 기존 셀 덮어쓰기를 거부하고 수식처럼 보이는 텍스트를 값으로 처리했습니다. |
+| 상단 바로가기 | 넓은 화면에서 13개 항목을 눌러 연결 대상을 확인하고, 작은 화면에서 너비에 따라 줄어드는지 확인했습니다. |
+| 연동 범위 | 공식 사이트 4곳의 주소와 질문의 클립보드 전달을 검사했습니다. API는 모의 응답으로 서비스별 요청 형식과 응답 처리, 외부 출처 차단, 전송 취소, 미완료 응답과 오류 처리를 확인했습니다. |
 | 시작 안내 | 새 버전이 있고 배포 기록이 일치하면 안내가 표시됩니다. 최신 버전, 오프라인, 배포 기록 불일치에서는 현재 편집 창이 유지됐습니다. 수동 버튼은 없습니다. |
 | 선택과 취소 | ‘나중에’는 업데이트 파일을 받지 않았습니다. 다운로드를 취소한 경우 기존 실행 파일이 유지됐습니다. |
 | 오류 | 손상된 변경 파일, 복구 공간 접근 불가, 저장 실패에서는 교체가 중단됐습니다. 보관한 시험 문서는 그대로였습니다. |
@@ -18,14 +21,9 @@
 
 메뉴와 알림창 검사는 리눅스 x64와 Chromium에서 진행했습니다. 자동 업데이트 시험에서는 네트워크와 이전 버전 응답을 제어했습니다. 배포된 5.1.2 자체에는 업데이트 기능이 없습니다. 처음에는 새 실행 파일을 직접 받아야 합니다. 물리적인 전원 차단, 모든 장치에서의 실행과 원본 프로그램과의 서식 일치는 보장하지 않습니다.
 
-The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.1.4 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
+The desktop UI tests used Chromium on Linux x64. Update inputs included a simulated prior build and controlled release responses. The target was the actual 5.1.5 release. Download hashes and reconstructed executable hashes were checked for all five packages. The optional hosted Windows integration test uses a disposable earlier program image, not personal data.
 
-## [Windows Server 2025 실행 기록](https://github.com/JH-KIM2026/bareum-office/actions/runs/50990527872)
 
-GitHub Releases의 Windows x64 ZIP을 내려받아 ZIP과 실행 파일의 SHA-256을 대조했습니다. 단독 실행에서 편집 창 1개와 복구 폴더 생성, PC 내부 주소와 정상 종료를 확인했습니다. 시작 과정을 관찰하는 동안 명령 창을 여는 자식 프로세스가 나타나지 않았습니다.
+실사용 계정, 과금 API, 사이트의 로그인 지속 시간과 파일 저장 위치, 실제 Windows 자격 증명의 재시작 후 유지는 이번 자동 검사 범위에 포함되지 않습니다.
 
-GitHub의 변경 파일 5개와 내장 자료 449개를 검증했습니다. 업데이트 시험에는 구버전 역할을 하는 임시 실행 파일을 사용했습니다. 앱의 실제 조회 코드가 GitHub와 공식 사이트의 버전 정보를 확인했고 7,886,047바이트의 Windows 업데이트 파일을 처리했습니다. 실행 중인 시험용 파일을 교체하고 새 실행 파일이 배포본과 일치하는지, 편집기가 응답한 뒤 종료되는지 확인했습니다. 파일 교체 실패 시 되돌리기와 저장 중단 검사도 통과했습니다.
-
-초기 검사에서 웹사이트가 검사 서버의 PowerShell 요청을 차단했습니다. 공개 ZIP을 받는 경로를 GitHub Releases로 바꾸고 프로그램 자체의 두 배포처 확인 절차는 그대로 시험했습니다. 두 곳 중 하나에 접속할 수 없으면 앱은 변경 없이 현재 버전을 유지합니다. Windows 10·11 개인 PC와 macOS 및 ARM64 실기기에서는 이번 검사를 진행하지 않았습니다.
-
-The Windows Server 2025 run checked the public GitHub ZIP, GUI startup, a single loopback listener, recovery directory and clean exit. It verified the five update packages and all 449 embedded resources. The updater checked the two live release records, installed the public Windows executable over a running disposable test image, verified its digest, contacted the editor and confirmed exit. A previous direct PowerShell request for the website record was blocked. Users on restricted networks may see no prompt.
+The new AI checks cover four mocked providers, explicit paste and import, eight text destinations, six image destinations, table preview and occupied-cell protection. Live account sign-in, billed API calls, provider downloads and Windows credential persistence are outside the scope of the simulated tests. See [GitHub Actions](https://github.com/JH-KIM2026/bareum-office/actions) for native release checks.

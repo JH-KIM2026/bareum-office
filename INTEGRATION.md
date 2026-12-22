@@ -1,4 +1,4 @@
-# Bareum 5.1.3 source guide
+# Bareum 5.1.5 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -28,3 +28,11 @@ See build/README.md and build/release_patch.py for the updater and publishing co
 Use the verified bundle from an official 5.1.4 ZIP with build/bundle.py and the included Go modules. Native assets include a prebuilt Windows resource object, its source, mac/Bareum.icns and the Finder bundle manifest. Build the Windows GUI using -H=windowsgui. Keep the bundle folder structure when packaging both macOS architectures.
 
 The UI files in this archive include preview.js, preview.css, and selected editing engine sources. For all exact bundled files use the extraction instructions. On the document-swapped event, the main window dispatches view:zoom-100 once after layout. The preview uses an independent scale and leaves page printing unchanged. Changed resources must be shipped inside the patch payload. Verify reconstruction before publication. qa/desktop_upgrade.py uses the published Windows 5.1.3 ZIP to rebuild and hash the new executable. Pass directories containing the previous release and the new patches to run it offline. For subsequent releases update the reference release, digest and changed resources together.
+
+## Release 5.1.5
+
+`ai.js`, `ai-inner.css` and `ai.css` implement the optional workspace. The inner CSS replaces the AI_INNER comment when the script is appended to the studio bundle. The suite adapter forwards HWP images and protects linked cells before insertion. Use the matching portable archive to obtain all exact build inputs via build/bundle.py.
+
+The web edition opens allowlisted official sites and accepts user-initiated pastes and imports. It has no API key entry or chat relay. The portable listener accepts authenticated same-origin POST requests on /_ai. Provider destinations are fixed. The client rejects redirects, suppresses provider error bodies and sends only after an explicit user action. The optional API key is session scoped by default. On Windows a user can opt into a generic, local machine-persistent credential named Bareum.Office/API/ plus the provider ID. Each API request uses the selected provider's HTTPS endpoint. History is off unless chosen and confirmed. The editor does not receive provider passwords, cookies or login confirmations.
+
+Use `go test ./...` in the reconstructed build directory and the Python tests in qa. TestAIConnectors uses in-memory storage and simulated replies. ai515.py uses the Linux portable build with a local fixture. web515.py takes a staged web client directory and intercepts external URLs for testing. Neither test needs a personal API key.

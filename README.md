@@ -1,4 +1,4 @@
-# 바름글 · Bareum 5.1.4
+# 바름글 · Bareum 5.1.5
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
@@ -16,6 +16,16 @@
 | PDF | PDF | 페이지 정리와 주석 |
 
 [GitHub 최신 무설치판 · Latest portable downloads](https://github.com/JH-KIM2026/bareum-office/releases/latest) · [Windows 실행 및 교체 검사 · Verified Windows update](https://github.com/JH-KIM2026/bareum-office/actions/workflows/windows-portable.yml)
+
+## 5.1.5 AI와 나란히 작업하기
+
+PDF 아래 ChatGPT, Claude, Gemini, Grok 중 하나를 선택하세요. 문서를 보면서 질문을 작성하고, ‘현재 내용 가져오기’로 질문에 필요한 부분을 추가하세요. 편집기에 따라 현재 문단, 표, 선택한 셀, 슬라이드의 글 또는 서식툴 본문을 가져옵니다. 보내기 전에 민감한 내용을 지우세요. 사진·PDF에서는 먼저 필요한 글을 직접 붙여넣으세요.
+
+- ‘질문 복사하고 열기’로 공식 사이트를 열어 직접 로그인하고 붙여넣으세요. 사이트에서 복사한 답변은 ‘답변 가져오기’ 또는 결과 칸에 붙여넣기로 가져옵니다. 파일 저장은 서비스와 브라우저 설정을 따릅니다. 팝업이 차단되면 허용해 주세요. 로그인 유지는 해당 사이트와 브라우저가 관리하며 다른 PC로 이전되지 않습니다. 공용 PC에서는 사이트에서 로그아웃하고 클립보드를 지우세요.
+- 무설치판에서는 ‘API 연결’에 해당 공급자의 개인 API 키와 사용 가능한 모델 ID를 지정할 수 있습니다. 웹 비밀번호는 입력하지 마세요. ‘직접 대화’에서 보내기를 누르면 질문이 해당 공급자 API로 전달됩니다. 최근 대화는 별도로 선택하고 확인해야 포함됩니다. 서비스 계정과 API 요금·사용 한도는 다를 수 있습니다. API 연결은 선택 사항이고, 무료 편집에는 필요 없습니다.
+- API 키는 실행 중에만 사용합니다. Windows에서는 개인 PC에 한해 ‘내 Windows 자격 증명에 보관’을 선택할 수 있습니다. 표시되는 SHA-256 앞 12자리는 키 확인용입니다. USB나 복구 파일에는 키를 기록하지 않습니다. 키를 지우려면 해당 서비스의 ‘API 연결 → 키 삭제’를 선택하세요. 사용 중인 프로그램을 모두 닫고 필요하면 공급자에서 키를 폐기하세요. 사이트 로그아웃은 별도입니다.
+- ‘크게 보기’로 결과를 읽고 수정하세요. 본문, 탭이나 | 로 나눈 표, TXT·MD·TSV 또는 PNG·JPG·WebP를 지원합니다. 다른 파일은 해당 편집기의 ‘열기’를 사용하세요. 작업 탭과 반영 위치를 확인한 뒤 ‘작업에 반영’을 누르세요. 바름셀은 빈 영역에서 시작합니다. PDF에는 한 쪽을 추가합니다. 편집기의 기존 자동 연동을 켰다면 반영한 내용도 동기화될 수 있습니다.
+- 대화와 반영 전 결과는 창을 닫거나 다시 불러오면 사라집니다. 필요한 결과는 먼저 반영하고 저장하세요. 공식 사이트와의 대화 기록이 자동으로 들어오지는 않습니다. 생성 결과를 사용하기 전에 사실과 권리를 확인하세요.
 
 ## 5.1.4의 바뀐 화면
 
@@ -60,6 +70,17 @@ Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 �
 
 ## Getting started
 
+### Working beside AI
+
+Choose ChatGPT, Claude, Gemini or Grok below PDF. Add from workspace brings text into the draft. Depending on the editor this may include the current paragraph, a table, selected cells, slide text or the Format Tool document. Review and redact before sending. Paste text manually for image and PDF workspaces.
+
+- Copy prompt and open launches the official site. Sign in there and paste. Copy its answer, then choose Paste reply or paste into the result. The provider and browser control sessions and downloads. Allow pop-ups if blocked. Sessions do not travel on the USB. Sign out and clear the clipboard on shared devices.
+- Portable edition only. API key accepts an optional personal key and an available model ID. Never enter an account password. Sending in Direct chat transmits the prompt to the selected external provider. Optional history requires separate confirmation. API access, limits and fees can differ from web subscriptions. Editing is free without an API key.
+- Keys are session-only unless you opt into Windows Credential Manager on a private PC. The 12-character SHA-256 prefix identifies the key. Bareum does not save keys on the USB or in recovery files. Select API key → Forget key for the provider, close all open copies and revoke the key with its issuer if needed. This is independent of signing out of the website.
+- Expand to read and edit the result. Use plain text, tab or pipe tables, TXT, MD, TSV, PNG, JPG or WebP. Use the relevant editor's Open command for other formats. Check the destination before choosing Apply to workspace. Bareum Cell requires an empty area. PDF appends a page. Existing automatic links may propagate applied edits.
+- Conversation history and unapplied results clear on reload or exit. Apply and save anything you want to keep. Official chat history is separate. Check facts and permissions before use.
+
+
 New workspaces and print preview start at 100%. Preview has a compact toolbar and separate zoom and paper settings. Fit a page, fit the width or maximize the preview. Changing the view does not resize the printed content. PRESEN also has a slide zoom selector. Presentation mode fits the screen.
 
 ### Icons, shortcuts and pinning
@@ -72,7 +93,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.1.4 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.1.5 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -80,10 +101,10 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.1.4_lesson_ko.txt) · [English lesson](Bareum_5.1.4_lesson_en.txt) · [Español](Bareum_5.1.4_lesson_es.txt) · [Français](Bareum_5.1.4_lesson_fr.txt) · [Português](Bareum_5.1.4_lesson_pt.txt) · [Indonesia](Bareum_5.1.4_lesson_id.txt) · [Kiswahili](Bareum_5.1.4_lesson_sw.txt) · [हिन्दी](Bareum_5.1.4_lesson_hi.txt)
+- [한국어 수업](Bareum_5.1.5_lesson_ko.txt) · [English lesson](Bareum_5.1.5_lesson_en.txt) · [Español](Bareum_5.1.5_lesson_es.txt) · [Français](Bareum_5.1.5_lesson_fr.txt) · [Português](Bareum_5.1.5_lesson_pt.txt) · [Indonesia](Bareum_5.1.5_lesson_id.txt) · [Kiswahili](Bareum_5.1.5_lesson_sw.txt) · [हिन्दी](Bareum_5.1.5_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.4_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.1.5_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
