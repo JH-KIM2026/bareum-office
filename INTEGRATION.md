@@ -1,4 +1,4 @@
-# Bareum 5.2.3 source guide
+# Bareum 5.2.4 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -68,3 +68,7 @@ Autosave skips empty and untouched documents. Recovery starts about two seconds 
 ## 5.2.3
 
 Extract 5.2.2 using the matching 5.2.2 bundle.py. Run python build/upgrade523.py EXTRACTED_DIR once and rebuild with this release’s bundle.py. The hosted radio is separate. The launcher opens only the official HTTPS address. This archive includes the client, radio relay and SQL migration in radio/main. Keep the old editor and radio data separate. See radio/README.md for tests.
+
+## 5.2.4
+
+Use upgrade524.py once on a 5.2.3 export, then bundle and build with this release. The native startup check has a 30 second budget, below the 35 second browser cancellation. The original comparison and consent requirements still apply.
