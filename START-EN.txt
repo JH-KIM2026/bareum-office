@@ -1,4 +1,4 @@
-﻿Bareum 5.2.4  |  Portable edition  |  2026-12-24
+﻿Bareum 5.2.5  |  Portable edition  |  2026-12-24
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -69,7 +69,7 @@ For restricted sign-ins such as Google, use Compatible from the original service
 To erase all browser profiles, close all associated windows and remove only Bareum/Navigator under %LOCALAPPDATA% on Windows, ~/Library/Application Support on macOS, or $XDG_CONFIG_HOME or ~/.config on Linux. This erases cookies and history for those profiles. Close Bareum Browser before updating.
 
 
-== 5.2.4 ==
+== 5.2.5 ==
 Face Cut in Photo Editor
 
 Drop a photo into Photo Editor and select Face Cut, or use Choose photo. If multiple faces are detected, switch between their numbers. Processing stays on this device. On the web, an internet connection is required to load the processing files.

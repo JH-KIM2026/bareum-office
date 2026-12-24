@@ -1,4 +1,4 @@
-# Bareum 5.2.4 source guide
+# Bareum 5.2.5 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -72,3 +72,8 @@ Extract 5.2.2 using the matching 5.2.2 bundle.py. Run python build/upgrade523.py
 ## 5.2.4
 
 Use upgrade524.py once on a 5.2.3 export, then bundle and build with this release. The native startup check has a 30 second budget, below the 35 second browser cancellation. The original comparison and consent requirements still apply.
+
+
+## 5.2.5
+
+Apply build/upgrade525.py once to the matching 5.2.4 export after the previous upgrades. Bundle and build with the same procedure. The launcher's scan endpoint accepts only an authorized request from its own loopback origin. See shield.go and the platform providers. Run the relay migration 0002_shield.sql after 0001_walkie.sql before deploying the updated relay. The release uses a Go 1.27.5 toolchain.
