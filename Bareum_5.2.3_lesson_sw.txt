@@ -1,0 +1,35 @@
+﻿Bareum 5.2.3 · Fundisha kuhusu data kwa kutumia kompyuta moja
+
+Bareum Adcom  /  Nyenzo za bure kwa walimu na shule
+
+Somo la dakika 10  ·  Vitabu vilivyoazimwa maktabani
+
+Mfano huu unatumia data ya kubuni kuhusu vitabu vilivyoazimwa kwa siku tatu za masomo.
+
+Siku  |  Vitabu vilivyoazimwa
+Jumatatu  |  12
+Jumanne  |  18
+Jumatano  |  15
+
+Nakili jedwali ubaoni au kwenye lahajedwali. Waombe wanafunzi wajumlishe idadi ya vitabu, wabaini siku ambayo vitabu vingi zaidi viliazimiwa na waandike sentensi moja wakilinganisha idadi hiyo na ile ya siku ambayo vitabu vichache zaidi viliazimiwa.
+
+Jibu kwa mwalimu
+Jumla ni vitabu 45. Siku ya Jumanne viliazimiwa vitabu 18, yaani sita zaidi kuliko Jumatatu.
+
+Usiweke majina au namba za utambulisho za wanafunzi kwenye faili za mazoezi katika kompyuta inayotumiwa na watu wengi. Hakikisha faili limehifadhiwa kabla ya kumpa mwingine kompyuta.
+
+Walimu na shule wanaweza kutumia Bareum 5.2.3 bila malipo. Andaa somo fupi la kusoma jedwali na kuandika ripoti fupi. Faili zako zinahifadhiwa kwenye kifaa chako.
+
+Wakati intaneti haipatikani vizuri
+Ukiwa na intaneti, pakua toleo linaloweza kubebwa linalofaa kompyuta ya shule. Fungua faili za kifurushi. Kabla ya somo, zima intaneti, hifadhi faili la majaribio kisha ulifungue tena. Tumia folda kwenye kompyuta au kifaa cha USB kilichoidhinishwa na shule.
+
+Programu inapatikana kwa Kikorea na Kiingereza. Mwongozo huu unapatikana kwa lugha nane.
+
+Unaweza kutumia programu hii na kuisambaza bila malipo. Ni marufuku kuiuza au kuiuza tena. Muuzaji anawajibika kwa ukiukaji wa masharti haya. Soma na ukubali masharti kwenye ukurasa rasmi ili kupakua programu bila malipo.
+
+Programu hii ya bure inaweza kusasishwa mara kwa mara ili kuboresha utendaji wake. Masasisho haya hayaathiri vipengele vyake wala jinsi ya kuitumia.
+
+GitHub · Download for offline use
+https://github.com/JH-KIM2026/bareum-office#readme-ov-file
+
+https://bareum-adcom-market-news.pirstpark.chatgpt.site/sw/schools/
