@@ -1,8 +1,22 @@
-# 바름글 · Bareum 5.2.2
+# 바름글 · Bareum 5.2.3
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
+
+## 5.2.3 · [바름 워키토키](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
+
+왼쪽 ‘문서 전체 서식’ 위의 **바름워키토키**를 누르세요. 이름과 내 언어를 고른 뒤 접속합니다. 공개로 접속하면 다른 참여자에게 이름·언어·가상 채널·식별번호가 보입니다. 가족끼리 연결한 뒤 ‘연락처만’을 선택할 수 있습니다. 상대가 대화시도를 수락한 뒤 교신을 누르세요. 그룹에서는 방장이 수락된 연락처를 초대하고 최대 8명이 교신합니다.
+
+버튼이나 스페이스바를 누르고 TX가 켜진 뒤 말하세요. 손을 떼면 마이크가 꺼집니다. 실제 전파를 사용하지 않는 인터넷 무전기입니다. 브라우저 저장소를 지우면 기기 식별 키가 사라져 다시 수락해야 합니다. ‘내 정보 삭제’는 서버의 해당 기기 기록을 삭제합니다. 공개 이름으로 상대의 신원을 보증하지 않습니다.
+
+음성 자막은 말하는 쪽에서 ‘내 음성 자막 보내기’를 켜야 합니다. 브라우저 음성 인식 서비스가 음성을 처리할 수 있습니다. 받는 쪽의 브라우저에서 지원하는 언어로 번역하며 필요 시 언어 팩 설치 버튼을 표시합니다. 지원되지 않으면 기본 교신 문구 외에는 원문이 표시됩니다.
+
+작업 화면 하단에서 배율을 직접 입력하거나 슬라이더, 버튼, 목록을 이용하세요. 화면 전용 10~500%이고 새 문서는 100%입니다.
+
+Choose Walkie Talkie above Whole document. Join with a display name and language. Public stations share the alias, channel, language and short ID. Accept contacts on this device. Group owners can invite approved contacts for up to eight stations. Press and hold PTT or Space. Speak after TX lights up. Release to close the microphone. This optional feature uses the internet. Clear the station while connected before removing browser keys.
+
+Speakers may enable browser speech recognition, which can process audio remotely. Captions use on-device browser translation if available, and show the original or common translated phrases otherwise. The eight workspaces have independent bottom zoom controls with presets, a slider and custom percentages from 10 to 500.
 
 ## 5.2.2 변경 사항
 
@@ -157,7 +171,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.2 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.3 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -165,10 +179,10 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.2_lesson_ko.txt) · [English lesson](Bareum_5.2.2_lesson_en.txt) · [Español](Bareum_5.2.2_lesson_es.txt) · [Français](Bareum_5.2.2_lesson_fr.txt) · [Português](Bareum_5.2.2_lesson_pt.txt) · [Indonesia](Bareum_5.2.2_lesson_id.txt) · [Kiswahili](Bareum_5.2.2_lesson_sw.txt) · [हिन्दी](Bareum_5.2.2_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.3_lesson_ko.txt) · [English lesson](Bareum_5.2.3_lesson_en.txt) · [Español](Bareum_5.2.3_lesson_es.txt) · [Français](Bareum_5.2.3_lesson_fr.txt) · [Português](Bareum_5.2.3_lesson_pt.txt) · [Indonesia](Bareum_5.2.3_lesson_id.txt) · [Kiswahili](Bareum_5.2.3_lesson_sw.txt) · [हिन्दी](Bareum_5.2.3_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.2_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.3_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 

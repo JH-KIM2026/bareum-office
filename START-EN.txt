@@ -1,4 +1,4 @@
-﻿Bareum 5.2.2  |  Portable edition  |  2026-12-24
+﻿Bareum 5.2.3  |  Portable edition  |  2026-12-24
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -69,7 +69,7 @@ For restricted sign-ins such as Google, use Compatible from the original service
 To erase all browser profiles, close all associated windows and remove only Bareum/Navigator under %LOCALAPPDATA% on Windows, ~/Library/Application Support on macOS, or $XDG_CONFIG_HOME or ~/.config on Linux. This erases cookies and history for those profiles. Close Bareum Browser before updating.
 
 
-== 5.2.2 ==
+== 5.2.3 ==
 Face Cut in Photo Editor
 
 Drop a photo into Photo Editor and select Face Cut, or use Choose photo. If multiple faces are detected, switch between their numbers. Processing stays on this device. On the web, an internet connection is required to load the processing files.
@@ -83,3 +83,8 @@ Drop files onto an editor to open them in their matching tools. Multiple files c
 In PDF, choose Open document or Work with PDF first. Create a new PDF, append to the current PDF, insert before a page or replace one page. An empty workspace offers Create only. Save a copy and review signatures, form fields and annotations. Office documents become page images. Visible XLSX sheets are tiled by cell boundaries. Print areas, special fonts, charts and complex layouts may differ. Check the result before sharing. Limits include 100 MB per input, 200 MB per batch and 150 pages per converted document, with lower format-specific limits. Legacy formats may require a desktop converter.
 
 Use the web edition on tablets. Files opens the system picker. Type opens a touch keyboard input area. In Format Tool it appends text, in Bareum Cell it starts at an empty cell and in PRESEN it adds a text box. Check downloads in the device file manager. Device and browser support for dropping files varies.
+
+
+Choose Walkie Talkie above Whole document. Join with a display name and language. Public stations share the alias, channel, language and short ID. Accept contacts on this device. Group owners can invite approved contacts for up to eight stations. Press and hold PTT or Space. Speak after TX lights up. Release to close the microphone. This optional feature uses the internet. Clear the station while connected before removing browser keys.
+
+Speakers may enable browser speech recognition, which can process audio remotely. Captions use on-device browser translation if available, and show the original or common translated phrases otherwise. The eight workspaces have independent bottom zoom controls with presets, a slider and custom percentages from 10 to 500.
