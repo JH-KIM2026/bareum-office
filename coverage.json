@@ -1,671 +1,49 @@
 {
- "version": "5.2.1",
- "editor": "922a2697c78572c670bcf2beec9e42088774d828963158ab97f0de3c9bef3211",
- "scope": "Linux x64 Chromium with temporary profiles and controlled network responses for startup and AI tests. Simulated capture. Native Windows release checks are reported separately in GitHub Actions.",
  "commandCount": 161,
  "invocations": 162,
  "exceptions": [],
- "commandSearch": [
-  [
-   "excel/sum",
-   "자동합계"
-  ],
-  [
-   "excel/avg",
-   "자동평균"
-  ],
-  [
-   "excel/filter",
-   "필터 적용"
-  ],
-  [
-   "excel/merge",
-   "셀 합치기"
-  ],
-  [
-   "excel/split",
-   "병합 풀기"
-  ],
-  [
-   "excel/header",
-   "제목 셀 꾸미기"
-  ],
-  [
-   "excel/freeze",
-   "첫 행 고정"
-  ],
-  [
-   "excel/thaw",
-   "틀 고정 해제"
-  ],
-  [
-   "excel/row",
-   "아래 행 추가"
-  ],
-  [
-   "excel/col",
-   "오른쪽 열 추가"
-  ],
-  [
-   "excel/above",
-   "위에 행 추가"
-  ],
-  [
-   "excel/beforecol",
-   "왼쪽 열 추가"
-  ],
-  [
-   "excel/font",
-   "전체글꼴바꾸기"
-  ],
-  [
-   "excel/size",
-   "전체크기바꾸기"
-  ],
-  [
-   "excel/black",
-   "전체 글자 검정"
-  ],
-  [
-   "excel/comma",
-   "천 단위 쉼표"
-  ],
-  [
-   "excel/won",
-   "원화 표시"
-  ],
-  [
-   "excel/border",
-   "모든 테두리"
-  ],
-  [
-   "excel/wrap",
-   "자동 줄바꿈"
-  ],
-  [
-   "excel/center",
-   "가운데 정렬"
-  ],
-  [
-   "excel/sheet",
-   "시트 추가"
-  ],
-  [
-   "excel/percent",
-   "백분율"
-  ],
-  [
-   "excel/decimalUp",
-   "소수점 늘리기"
-  ],
-  [
-   "excel/decimalDown",
-   "소수점 줄이기"
-  ],
-  [
-   "excel/dateFormat",
-   "날짜로 표시"
-  ],
-  [
-   "excel/yellow",
-   "노란 배경"
-  ],
-  [
-   "excel/outer",
-   "바깥 테두리"
-  ],
-  [
-   "excel/nowrap",
-   "줄바꿈 해제"
-  ],
-  [
-   "excel/left",
-   "왼쪽 정렬"
-  ],
-  [
-   "excel/right",
-   "오른쪽 정렬"
-  ],
-  [
-   "excel/bold",
-   "굵게"
-  ],
-  [
-   "excel/undo",
-   "되돌리기"
-  ],
-  [
-   "excel/redo",
-   "다시실행"
-  ],
-  [
-   "excel/preview",
-   "미리보기"
-  ],
-  [
-   "word/today",
-   "오늘 날짜"
-  ],
-  [
-   "word/center",
-   "문단 가운데"
-  ],
-  [
-   "word/page",
-   "쪽 나누기"
-  ],
-  [
-   "word/table",
-   "3×4 표 넣기"
-  ],
-  [
-   "word/row",
-   "아래 줄 추가"
-  ],
-  [
-   "word/col",
-   "오른쪽 칸 추가"
-  ],
-  [
-   "word/above",
-   "위에 줄 추가"
-  ],
-  [
-   "word/beforecol",
-   "왼쪽 칸 추가"
-  ],
-  [
-   "word/merge",
-   "셀 합치기"
-  ],
-  [
-   "word/split",
-   "두 칸 나누기"
-  ],
-  [
-   "word/grid5",
-   "5×5 표 넣기"
-  ],
-  [
-   "word/font",
-   "전체글꼴바꾸기"
-  ],
-  [
-   "word/size",
-   "전체크기바꾸기"
-  ],
-  [
-   "word/black",
-   "전체 글자 검정"
-  ],
-  [
-   "word/space",
-   "전체 줄간격 160%"
-  ],
-  [
-   "word/tables",
-   "표 글자 가운데"
-  ],
-  [
-   "word/title",
-   "제목 1로"
-  ],
-  [
-   "word/normal",
-   "본문으로"
-  ],
-  [
-   "word/left",
-   "문단 왼쪽"
-  ],
-  [
-   "word/right",
-   "문단 오른쪽"
-  ],
-  [
-   "word/justify",
-   "양쪽 정렬"
-  ],
-  [
-   "word/bullet",
-   "글머리표"
-  ],
-  [
-   "word/undo",
-   "되돌리기"
-  ],
-  [
-   "word/redo",
-   "다시실행"
-  ],
-  [
-   "word/preview",
-   "미리보기"
-  ],
-  [
-   "ppt/sample",
-   "보고 예시"
-  ],
-  [
-   "ppt/addSlide",
-   "새 슬라이드"
-  ],
-  [
-   "ppt/text",
-   "글상자"
-  ],
-  [
-   "ppt/box",
-   "강조 상자"
-  ],
-  [
-   "ppt/image",
-   "사진 넣기"
-  ],
-  [
-   "ppt/table",
-   "표 넣기"
-  ],
-  [
-   "ppt/duplicate",
-   "장 복제"
-  ],
-  [
-   "ppt/prev",
-   "이전 장"
-  ],
-  [
-   "ppt/next",
-   "다음 장"
-  ],
-  [
-   "ppt/refresh",
-   "바름셀 값 새로고침"
-  ],
-  [
-   "ppt/remove",
-   "개체 삭제"
-  ],
-  [
-   "ppt/show",
-   "발표 시작"
-  ],
-  [
-   "ppt/undo",
-   "되돌리기"
-  ],
-  [
-   "ppt/redo",
-   "다시실행"
-  ],
-  [
-   "ppt/preview",
-   "미리보기"
-  ],
-  [
-   "hwp/today",
-   "오늘 날짜"
-  ],
-  [
-   "hwp/center",
-   "문단 가운데"
-  ],
-  [
-   "hwp/page",
-   "쪽 나누기"
-  ],
-  [
-   "hwp/table",
-   "3×4 표 넣기"
-  ],
-  [
-   "hwp/row",
-   "아래 줄 추가"
-  ],
-  [
-   "hwp/col",
-   "오른쪽 칸 추가"
-  ],
-  [
-   "hwp/above",
-   "위에 줄 추가"
-  ],
-  [
-   "hwp/beforecol",
-   "왼쪽 칸 추가"
-  ],
-  [
-   "hwp/table:cell-width-equal",
-   "칸 너비 맞춤"
-  ],
-  [
-   "hwp/table:cell-height-equal",
-   "줄 높이 맞춤"
-  ],
-  [
-   "hwp/table:block-sum",
-   "표 합계"
-  ],
-  [
-   "hwp/table:block-avg",
-   "표 평균"
-  ],
-  [
-   "hwp/table:thousand-sep",
-   "천 단위 쉼표"
-  ],
-  [
-   "hwp/merge",
-   "셀 합치기"
-  ],
-  [
-   "hwp/split",
-   "두 칸 나누기"
-  ],
-  [
-   "hwp/grid5",
-   "5×5 표 넣기"
-  ],
-  [
-   "hwp/font",
-   "전체글꼴바꾸기"
-  ],
-  [
-   "hwp/size",
-   "전체크기바꾸기"
-  ],
-  [
-   "hwp/black",
-   "전체 글자 검정"
-  ],
-  [
-   "hwp/space",
-   "전체 줄간격 160%"
-  ],
-  [
-   "hwp/tables",
-   "표 글자 가운데"
-  ],
-  [
-   "hwp/left",
-   "문단 왼쪽"
-  ],
-  [
-   "hwp/right",
-   "문단 오른쪽"
-  ],
-  [
-   "hwp/justify",
-   "양쪽 정렬"
-  ],
-  [
-   "hwp/bullet",
-   "글머리표"
-  ],
-  [
-   "hwp/format:toggle-numbering",
-   "문단 번호"
-  ],
-  [
-   "hwp/format:font-size-increase",
-   "글자 키우기"
-  ],
-  [
-   "hwp/format:font-size-decrease",
-   "글자 줄이기"
-  ],
-  [
-   "hwp/format:char-spacing-decrease",
-   "자간 좁히기"
-  ],
-  [
-   "hwp/format:char-spacing-increase",
-   "자간 넓히기"
-  ],
-  [
-   "hwp/format:bold",
-   "굵게"
-  ],
-  [
-   "hwp/format:underline",
-   "밑줄"
-  ],
-  [
-   "hwp/undo",
-   "되돌리기"
-  ],
-  [
-   "hwp/redo",
-   "다시실행"
-  ],
-  [
-   "hwp/preview",
-   "미리보기"
-  ],
-  [
-   "photo/auto",
-   "자동 보정"
-  ],
-  [
-   "photo/crop",
-   "잘라내기"
-  ],
-  [
-   "photo/rotate",
-   "90도 회전"
-  ],
-  [
-   "photo/flip",
-   "좌우 반전"
-  ],
-  [
-   "photo/resize",
-   "크기 바꾸기"
-  ],
-  [
-   "photo/mosaic",
-   "모자이크"
-  ],
-  [
-   "photo/gray",
-   "흑백"
-  ],
-  [
-   "photo/combine",
-   "이어 붙이기"
-  ],
-  [
-   "photo/frame",
-   "테두리"
-  ],
-  [
-   "photo/ocr",
-   "글자 인식"
-  ],
-  [
-   "photo/undo",
-   "되돌리기"
-  ],
-  [
-   "photo/redo",
-   "다시실행"
-  ],
-  [
-   "photo/preview",
-   "미리보기"
-  ],
-  [
-   "paint/pen",
-   "펜"
-  ],
-  [
-   "paint/marker",
-   "형광펜"
-  ],
-  [
-   "paint/erase",
-   "지우개"
-  ],
-  [
-   "paint/line",
-   "직선"
-  ],
-  [
-   "paint/rect",
-   "사각형"
-  ],
-  [
-   "paint/ellipse",
-   "원"
-  ],
-  [
-   "paint/arrow",
-   "화살표"
-  ],
-  [
-   "paint/write",
-   "글자 넣기"
-  ],
-  [
-   "paint/fill",
-   "색 채우기"
-  ],
-  [
-   "paint/mosaic",
-   "모자이크"
-  ],
-  [
-   "paint/crop",
-   "잘라내기"
-  ],
-  [
-   "paint/addlayer",
-   "새 레이어"
-  ],
-  [
-   "paint/undo",
-   "되돌리기"
-  ],
-  [
-   "paint/redo",
-   "다시실행"
-  ],
-  [
-   "paint/preview",
-   "미리보기"
-  ],
-  [
-   "capture/snap",
-   "화면 캡처"
-  ],
-  [
-   "capture/crop",
-   "영역 자르기"
-  ],
-  [
-   "capture/ocr",
-   "글자 인식"
-  ],
-  [
-   "capture/record",
-   "녹화 시작"
-  ],
-  [
-   "capture/pause",
-   "일시 정지 / 계속"
-  ],
-  [
-   "capture/pause",
-   "일시 정지 / 계속"
-  ],
-  [
-   "capture/stop",
-   "녹화 종료"
-  ],
-  [
-   "capture/savevideo",
-   "영상 저장"
-  ],
-  [
-   "capture/framegrab",
-   "영상 한 장 추출"
-  ],
-  [
-   "capture/undo",
-   "되돌리기"
-  ],
-  [
-   "capture/redo",
-   "다시실행"
-  ],
-  [
-   "capture/preview",
-   "미리보기"
-  ],
-  [
-   "pdf/read",
-   "본문 읽기"
-  ],
-  [
-   "pdf/append",
-   "PDF 합치기"
-  ],
-  [
-   "pdf/nextPage",
-   "뒤로 옮기기"
-  ],
-  [
-   "pdf/prevPage",
-   "앞으로 옮기기"
-  ],
-  [
-   "pdf/rotate",
-   "쪽 회전"
-  ],
-  [
-   "pdf/extract",
-   "현재 쪽 추출"
-  ],
-  [
-   "pdf/savepng",
-   "PNG 추출"
-  ],
-  [
-   "pdf/ocr",
-   "글자 인식"
-  ],
-  [
-   "pdf/annotate",
-   "포토에디터에서 주석"
-  ],
-  [
-   "pdf/deletePage",
-   "쪽 삭제"
-  ],
-  [
-   "pdf/undo",
-   "되돌리기"
-  ],
-  [
-   "pdf/redo",
-   "다시실행"
-  ],
-  [
-   "pdf/preview",
-   "미리보기"
-  ]
+ "version": "5.2.2",
+ "editor": "3ce41546388f365f403b0ed77c0b692245f87d9df3ebdf3476e069477a205ee1",
+ "scope": "Linux x64 portable with disposable headless Chromium, simulated capture, fixture documents, in-memory folder adapter, native recovery directory and browser storage mode. Worker checks use local requests. Hardware and personal files are outside this run.",
+ "openRoutes": {
+  "direct": 10,
+  "drop": 10,
+  "cases": [
+   "XLSX default",
+   "XLSX inactive flags",
+   "XLSX locked sheet",
+   "XLSX locked structure",
+   "DOCX enforced",
+   "DOCX inactive",
+   "PPTX modify verifier",
+   "PPTX editable",
+   "XLSX editable and save",
+   "XLSX reopen"
+  ],
+  "readOnlySave": "byte-identical",
+  "editedCell": "B3 = 54271"
+ },
+ "autosave": [
+  "blank skip",
+  "open without changes",
+  "idle skip",
+  "whitespace skip",
+  "empty deletion retains last useful copy",
+  "one replacement",
+  "manual separate",
+  "restore and edit",
+  "folder mirror",
+  "stale and truncated write rejected"
  ],
- "startupUpdateCases": [
-  "corrupt",
-  "full",
-  "mismatch",
-  "offline",
-  "postpone",
-  "readonly",
-  "same",
-  "savefail",
-  "slow",
-  "update"
+ "fileDrop": [
+  "HWP",
+  "HWPX",
+  "CSV",
+  "DOCX",
+  "PPTX",
+  "XLSX",
+  "PDF",
+  "TXT"
  ],
  "verifiedDiffOutput": [
   "win64",
@@ -674,184 +52,865 @@
   "linux64",
   "linuxarm"
  ],
- "helpers": [
-  "version order",
-  "invalid version",
-  "wrong origin or session",
-  "unknown save",
-  "multiple windows",
-  "active conversion",
-  "damaged program rejected",
-  "rollback after failed start",
-  "truncated save rejected"
+ "windowsBaseline": [
+  "5.1.3",
+  "5.2.1"
  ],
- "interface": {
-  "preview": [
-   "hwp",
-   "excel",
-   "ppt",
-   "word",
-   "paint",
-   "photo",
-   "pdf",
-   "capture"
-  ],
-  "languages": [
-   "ko",
-   "en"
-  ],
-  "widths": [
-   1366,
-   1024,
-   768,
-   390,
-   360,
-   320
-  ],
-  "window": [
-   "100%",
-   "zoom +/-",
-   "maximize/restore",
-   "tab retention",
-   "fit page"
-  ],
-  "shortcuts": [
-   "Linux desktop and applications menu",
-   "localized paths",
-   "overwrite prevented"
-  ],
-  "spreadsheet": [
-   "whole row",
-   "whole column",
-   "scrollbar rendering",
-   "wheel",
-   "drag"
-  ]
- },
- "aiWorkspace": {
-  "text": [
-   "hwp",
-   "excel",
-   "word",
-   "ppt",
-   "paint",
-   "photo",
-   "pdf",
-   "capture"
-  ],
-  "images": [
-   "paint",
-   "hwp",
-   "ppt",
-   "word",
-   "excel",
-   "pdf"
-  ],
-  "providerFixtures": [
-   "openai",
-   "anthropic",
-   "google",
-   "xai"
-  ],
-  "liveAccounts": false,
-  "liveBilledRequests": false,
-  "windowsVault": "mocked storage, cross-compiled native implementation",
-  "menuShortcuts": 15
- },
- "browser": {
-  "fixture": "Synthetic cookie and intercepted requests. Real sessions were not accessed.",
-  "sources": [
-   "openai",
-   "anthropic",
-   "google",
-   "xai",
-   "home",
-   "desk"
-  ],
-  "portals": [
-   "www.gov.kr",
-   "www.hometax.go.kr",
-   "www.kbstar.com"
-  ],
-  "widths": [
-   1366,
-   565,
-   390
-  ],
-  "liveSignIn": false,
-  "liveBanking": false,
-  "signature": false,
-  "liveInstitution": false
- },
- "menuRetest": {
-  "initialErrors": [
-   "pdf/read"
-  ],
-  "reason": "The original test did not choose Open document in the new PDF prompt. Repeated the complete PDF menu with an explicit choice.",
-  "finalErrors": []
- },
- "faceCut": {
-  "photos": 2,
-  "local": true,
-  "externalRequests": 0,
-  "checks": [
-   "blank input",
-   "cancel",
-   "two portraits",
-   "preview backgrounds",
-   "source",
-   "erase",
-   "restore",
-   "reset",
-   "undo",
-   "PNG alpha",
-   "trim",
-   "apply",
-   "redo",
-   "PDF transfer",
-   "English",
-   "quick PNG",
-   "two-face switching",
-   "source change protected",
-   "corrupt model blocked"
-  ],
-  "platform": "Linux x64 Chromium"
- },
- "fileDrop": {
-  "actions": [
-   "open",
-   "create PDF",
-   "append",
-   "insert",
-   "replace",
-   "cancel"
-  ],
-  "pdfInputs": [
-   "xlsx",
-   "pdf",
-   "csv",
-   "hwp",
-   "hwpx",
-   "docx",
-   "pptx",
-   "txt"
-  ],
-  "hiddenSheetsExcluded": true,
-  "originalWorkbookUnchanged": true
- },
- "tablets": {
-  "test": "Chromium touch emulation",
-  "viewports": [
+ "priorRelease": {
+  "version": "5.2.1",
+  "editor": "922a2697c78572c670bcf2beec9e42088774d828963158ab97f0de3c9bef3211",
+  "scope": "Linux x64 Chromium with temporary profiles and controlled network responses for startup and AI tests. Simulated capture. Native Windows release checks are reported separately in GitHub Actions.",
+  "commandCount": 161,
+  "invocations": 162,
+  "exceptions": [],
+  "commandSearch": [
    [
-    820,
-    1180
+    "excel/sum",
+    "자동합계"
    ],
    [
-    1280,
-    800
+    "excel/avg",
+    "자동평균"
+   ],
+   [
+    "excel/filter",
+    "필터 적용"
+   ],
+   [
+    "excel/merge",
+    "셀 합치기"
+   ],
+   [
+    "excel/split",
+    "병합 풀기"
+   ],
+   [
+    "excel/header",
+    "제목 셀 꾸미기"
+   ],
+   [
+    "excel/freeze",
+    "첫 행 고정"
+   ],
+   [
+    "excel/thaw",
+    "틀 고정 해제"
+   ],
+   [
+    "excel/row",
+    "아래 행 추가"
+   ],
+   [
+    "excel/col",
+    "오른쪽 열 추가"
+   ],
+   [
+    "excel/above",
+    "위에 행 추가"
+   ],
+   [
+    "excel/beforecol",
+    "왼쪽 열 추가"
+   ],
+   [
+    "excel/font",
+    "전체글꼴바꾸기"
+   ],
+   [
+    "excel/size",
+    "전체크기바꾸기"
+   ],
+   [
+    "excel/black",
+    "전체 글자 검정"
+   ],
+   [
+    "excel/comma",
+    "천 단위 쉼표"
+   ],
+   [
+    "excel/won",
+    "원화 표시"
+   ],
+   [
+    "excel/border",
+    "모든 테두리"
+   ],
+   [
+    "excel/wrap",
+    "자동 줄바꿈"
+   ],
+   [
+    "excel/center",
+    "가운데 정렬"
+   ],
+   [
+    "excel/sheet",
+    "시트 추가"
+   ],
+   [
+    "excel/percent",
+    "백분율"
+   ],
+   [
+    "excel/decimalUp",
+    "소수점 늘리기"
+   ],
+   [
+    "excel/decimalDown",
+    "소수점 줄이기"
+   ],
+   [
+    "excel/dateFormat",
+    "날짜로 표시"
+   ],
+   [
+    "excel/yellow",
+    "노란 배경"
+   ],
+   [
+    "excel/outer",
+    "바깥 테두리"
+   ],
+   [
+    "excel/nowrap",
+    "줄바꿈 해제"
+   ],
+   [
+    "excel/left",
+    "왼쪽 정렬"
+   ],
+   [
+    "excel/right",
+    "오른쪽 정렬"
+   ],
+   [
+    "excel/bold",
+    "굵게"
+   ],
+   [
+    "excel/undo",
+    "되돌리기"
+   ],
+   [
+    "excel/redo",
+    "다시실행"
+   ],
+   [
+    "excel/preview",
+    "미리보기"
+   ],
+   [
+    "word/today",
+    "오늘 날짜"
+   ],
+   [
+    "word/center",
+    "문단 가운데"
+   ],
+   [
+    "word/page",
+    "쪽 나누기"
+   ],
+   [
+    "word/table",
+    "3×4 표 넣기"
+   ],
+   [
+    "word/row",
+    "아래 줄 추가"
+   ],
+   [
+    "word/col",
+    "오른쪽 칸 추가"
+   ],
+   [
+    "word/above",
+    "위에 줄 추가"
+   ],
+   [
+    "word/beforecol",
+    "왼쪽 칸 추가"
+   ],
+   [
+    "word/merge",
+    "셀 합치기"
+   ],
+   [
+    "word/split",
+    "두 칸 나누기"
+   ],
+   [
+    "word/grid5",
+    "5×5 표 넣기"
+   ],
+   [
+    "word/font",
+    "전체글꼴바꾸기"
+   ],
+   [
+    "word/size",
+    "전체크기바꾸기"
+   ],
+   [
+    "word/black",
+    "전체 글자 검정"
+   ],
+   [
+    "word/space",
+    "전체 줄간격 160%"
+   ],
+   [
+    "word/tables",
+    "표 글자 가운데"
+   ],
+   [
+    "word/title",
+    "제목 1로"
+   ],
+   [
+    "word/normal",
+    "본문으로"
+   ],
+   [
+    "word/left",
+    "문단 왼쪽"
+   ],
+   [
+    "word/right",
+    "문단 오른쪽"
+   ],
+   [
+    "word/justify",
+    "양쪽 정렬"
+   ],
+   [
+    "word/bullet",
+    "글머리표"
+   ],
+   [
+    "word/undo",
+    "되돌리기"
+   ],
+   [
+    "word/redo",
+    "다시실행"
+   ],
+   [
+    "word/preview",
+    "미리보기"
+   ],
+   [
+    "ppt/sample",
+    "보고 예시"
+   ],
+   [
+    "ppt/addSlide",
+    "새 슬라이드"
+   ],
+   [
+    "ppt/text",
+    "글상자"
+   ],
+   [
+    "ppt/box",
+    "강조 상자"
+   ],
+   [
+    "ppt/image",
+    "사진 넣기"
+   ],
+   [
+    "ppt/table",
+    "표 넣기"
+   ],
+   [
+    "ppt/duplicate",
+    "장 복제"
+   ],
+   [
+    "ppt/prev",
+    "이전 장"
+   ],
+   [
+    "ppt/next",
+    "다음 장"
+   ],
+   [
+    "ppt/refresh",
+    "바름셀 값 새로고침"
+   ],
+   [
+    "ppt/remove",
+    "개체 삭제"
+   ],
+   [
+    "ppt/show",
+    "발표 시작"
+   ],
+   [
+    "ppt/undo",
+    "되돌리기"
+   ],
+   [
+    "ppt/redo",
+    "다시실행"
+   ],
+   [
+    "ppt/preview",
+    "미리보기"
+   ],
+   [
+    "hwp/today",
+    "오늘 날짜"
+   ],
+   [
+    "hwp/center",
+    "문단 가운데"
+   ],
+   [
+    "hwp/page",
+    "쪽 나누기"
+   ],
+   [
+    "hwp/table",
+    "3×4 표 넣기"
+   ],
+   [
+    "hwp/row",
+    "아래 줄 추가"
+   ],
+   [
+    "hwp/col",
+    "오른쪽 칸 추가"
+   ],
+   [
+    "hwp/above",
+    "위에 줄 추가"
+   ],
+   [
+    "hwp/beforecol",
+    "왼쪽 칸 추가"
+   ],
+   [
+    "hwp/table:cell-width-equal",
+    "칸 너비 맞춤"
+   ],
+   [
+    "hwp/table:cell-height-equal",
+    "줄 높이 맞춤"
+   ],
+   [
+    "hwp/table:block-sum",
+    "표 합계"
+   ],
+   [
+    "hwp/table:block-avg",
+    "표 평균"
+   ],
+   [
+    "hwp/table:thousand-sep",
+    "천 단위 쉼표"
+   ],
+   [
+    "hwp/merge",
+    "셀 합치기"
+   ],
+   [
+    "hwp/split",
+    "두 칸 나누기"
+   ],
+   [
+    "hwp/grid5",
+    "5×5 표 넣기"
+   ],
+   [
+    "hwp/font",
+    "전체글꼴바꾸기"
+   ],
+   [
+    "hwp/size",
+    "전체크기바꾸기"
+   ],
+   [
+    "hwp/black",
+    "전체 글자 검정"
+   ],
+   [
+    "hwp/space",
+    "전체 줄간격 160%"
+   ],
+   [
+    "hwp/tables",
+    "표 글자 가운데"
+   ],
+   [
+    "hwp/left",
+    "문단 왼쪽"
+   ],
+   [
+    "hwp/right",
+    "문단 오른쪽"
+   ],
+   [
+    "hwp/justify",
+    "양쪽 정렬"
+   ],
+   [
+    "hwp/bullet",
+    "글머리표"
+   ],
+   [
+    "hwp/format:toggle-numbering",
+    "문단 번호"
+   ],
+   [
+    "hwp/format:font-size-increase",
+    "글자 키우기"
+   ],
+   [
+    "hwp/format:font-size-decrease",
+    "글자 줄이기"
+   ],
+   [
+    "hwp/format:char-spacing-decrease",
+    "자간 좁히기"
+   ],
+   [
+    "hwp/format:char-spacing-increase",
+    "자간 넓히기"
+   ],
+   [
+    "hwp/format:bold",
+    "굵게"
+   ],
+   [
+    "hwp/format:underline",
+    "밑줄"
+   ],
+   [
+    "hwp/undo",
+    "되돌리기"
+   ],
+   [
+    "hwp/redo",
+    "다시실행"
+   ],
+   [
+    "hwp/preview",
+    "미리보기"
+   ],
+   [
+    "photo/auto",
+    "자동 보정"
+   ],
+   [
+    "photo/crop",
+    "잘라내기"
+   ],
+   [
+    "photo/rotate",
+    "90도 회전"
+   ],
+   [
+    "photo/flip",
+    "좌우 반전"
+   ],
+   [
+    "photo/resize",
+    "크기 바꾸기"
+   ],
+   [
+    "photo/mosaic",
+    "모자이크"
+   ],
+   [
+    "photo/gray",
+    "흑백"
+   ],
+   [
+    "photo/combine",
+    "이어 붙이기"
+   ],
+   [
+    "photo/frame",
+    "테두리"
+   ],
+   [
+    "photo/ocr",
+    "글자 인식"
+   ],
+   [
+    "photo/undo",
+    "되돌리기"
+   ],
+   [
+    "photo/redo",
+    "다시실행"
+   ],
+   [
+    "photo/preview",
+    "미리보기"
+   ],
+   [
+    "paint/pen",
+    "펜"
+   ],
+   [
+    "paint/marker",
+    "형광펜"
+   ],
+   [
+    "paint/erase",
+    "지우개"
+   ],
+   [
+    "paint/line",
+    "직선"
+   ],
+   [
+    "paint/rect",
+    "사각형"
+   ],
+   [
+    "paint/ellipse",
+    "원"
+   ],
+   [
+    "paint/arrow",
+    "화살표"
+   ],
+   [
+    "paint/write",
+    "글자 넣기"
+   ],
+   [
+    "paint/fill",
+    "색 채우기"
+   ],
+   [
+    "paint/mosaic",
+    "모자이크"
+   ],
+   [
+    "paint/crop",
+    "잘라내기"
+   ],
+   [
+    "paint/addlayer",
+    "새 레이어"
+   ],
+   [
+    "paint/undo",
+    "되돌리기"
+   ],
+   [
+    "paint/redo",
+    "다시실행"
+   ],
+   [
+    "paint/preview",
+    "미리보기"
+   ],
+   [
+    "capture/snap",
+    "화면 캡처"
+   ],
+   [
+    "capture/crop",
+    "영역 자르기"
+   ],
+   [
+    "capture/ocr",
+    "글자 인식"
+   ],
+   [
+    "capture/record",
+    "녹화 시작"
+   ],
+   [
+    "capture/pause",
+    "일시 정지 / 계속"
+   ],
+   [
+    "capture/pause",
+    "일시 정지 / 계속"
+   ],
+   [
+    "capture/stop",
+    "녹화 종료"
+   ],
+   [
+    "capture/savevideo",
+    "영상 저장"
+   ],
+   [
+    "capture/framegrab",
+    "영상 한 장 추출"
+   ],
+   [
+    "capture/undo",
+    "되돌리기"
+   ],
+   [
+    "capture/redo",
+    "다시실행"
+   ],
+   [
+    "capture/preview",
+    "미리보기"
+   ],
+   [
+    "pdf/read",
+    "본문 읽기"
+   ],
+   [
+    "pdf/append",
+    "PDF 합치기"
+   ],
+   [
+    "pdf/nextPage",
+    "뒤로 옮기기"
+   ],
+   [
+    "pdf/prevPage",
+    "앞으로 옮기기"
+   ],
+   [
+    "pdf/rotate",
+    "쪽 회전"
+   ],
+   [
+    "pdf/extract",
+    "현재 쪽 추출"
+   ],
+   [
+    "pdf/savepng",
+    "PNG 추출"
+   ],
+   [
+    "pdf/ocr",
+    "글자 인식"
+   ],
+   [
+    "pdf/annotate",
+    "포토에디터에서 주석"
+   ],
+   [
+    "pdf/deletePage",
+    "쪽 삭제"
+   ],
+   [
+    "pdf/undo",
+    "되돌리기"
+   ],
+   [
+    "pdf/redo",
+    "다시실행"
+   ],
+   [
+    "pdf/preview",
+    "미리보기"
    ]
   ],
-  "physicalDevices": false,
-  "phoneUI": false
+  "startupUpdateCases": [
+   "corrupt",
+   "full",
+   "mismatch",
+   "offline",
+   "postpone",
+   "readonly",
+   "same",
+   "savefail",
+   "slow",
+   "update"
+  ],
+  "verifiedDiffOutput": [
+   "win64",
+   "macarm",
+   "macintel",
+   "linux64",
+   "linuxarm"
+  ],
+  "helpers": [
+   "version order",
+   "invalid version",
+   "wrong origin or session",
+   "unknown save",
+   "multiple windows",
+   "active conversion",
+   "damaged program rejected",
+   "rollback after failed start",
+   "truncated save rejected"
+  ],
+  "interface": {
+   "preview": [
+    "hwp",
+    "excel",
+    "ppt",
+    "word",
+    "paint",
+    "photo",
+    "pdf",
+    "capture"
+   ],
+   "languages": [
+    "ko",
+    "en"
+   ],
+   "widths": [
+    1366,
+    1024,
+    768,
+    390,
+    360,
+    320
+   ],
+   "window": [
+    "100%",
+    "zoom +/-",
+    "maximize/restore",
+    "tab retention",
+    "fit page"
+   ],
+   "shortcuts": [
+    "Linux desktop and applications menu",
+    "localized paths",
+    "overwrite prevented"
+   ],
+   "spreadsheet": [
+    "whole row",
+    "whole column",
+    "scrollbar rendering",
+    "wheel",
+    "drag"
+   ]
+  },
+  "aiWorkspace": {
+   "text": [
+    "hwp",
+    "excel",
+    "word",
+    "ppt",
+    "paint",
+    "photo",
+    "pdf",
+    "capture"
+   ],
+   "images": [
+    "paint",
+    "hwp",
+    "ppt",
+    "word",
+    "excel",
+    "pdf"
+   ],
+   "providerFixtures": [
+    "openai",
+    "anthropic",
+    "google",
+    "xai"
+   ],
+   "liveAccounts": false,
+   "liveBilledRequests": false,
+   "windowsVault": "mocked storage, cross-compiled native implementation",
+   "menuShortcuts": 15
+  },
+  "browser": {
+   "fixture": "Synthetic cookie and intercepted requests. Real sessions were not accessed.",
+   "sources": [
+    "openai",
+    "anthropic",
+    "google",
+    "xai",
+    "home",
+    "desk"
+   ],
+   "portals": [
+    "www.gov.kr",
+    "www.hometax.go.kr",
+    "www.kbstar.com"
+   ],
+   "widths": [
+    1366,
+    565,
+    390
+   ],
+   "liveSignIn": false,
+   "liveBanking": false,
+   "signature": false,
+   "liveInstitution": false
+  },
+  "menuRetest": {
+   "initialErrors": [
+    "pdf/read"
+   ],
+   "reason": "The original test did not choose Open document in the new PDF prompt. Repeated the complete PDF menu with an explicit choice.",
+   "finalErrors": []
+  },
+  "faceCut": {
+   "photos": 2,
+   "local": true,
+   "externalRequests": 0,
+   "checks": [
+    "blank input",
+    "cancel",
+    "two portraits",
+    "preview backgrounds",
+    "source",
+    "erase",
+    "restore",
+    "reset",
+    "undo",
+    "PNG alpha",
+    "trim",
+    "apply",
+    "redo",
+    "PDF transfer",
+    "English",
+    "quick PNG",
+    "two-face switching",
+    "source change protected",
+    "corrupt model blocked"
+   ],
+   "platform": "Linux x64 Chromium"
+  },
+  "fileDrop": {
+   "actions": [
+    "open",
+    "create PDF",
+    "append",
+    "insert",
+    "replace",
+    "cancel"
+   ],
+   "pdfInputs": [
+    "xlsx",
+    "pdf",
+    "csv",
+    "hwp",
+    "hwpx",
+    "docx",
+    "pptx",
+    "txt"
+   ],
+   "hiddenSheetsExcluded": true,
+   "originalWorkbookUnchanged": true
+  },
+  "tablets": {
+   "test": "Chromium touch emulation",
+   "viewports": [
+    [
+     820,
+     1180
+    ],
+    [
+     1280,
+     800
+    ]
+   ],
+   "physicalDevices": false,
+   "phoneUI": false
+  }
  }
 }

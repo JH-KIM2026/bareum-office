@@ -1,4 +1,4 @@
-﻿Bareum 5.2.1  |  Portable edition  |  2026-12-22
+﻿Bareum 5.2.2  |  Portable edition  |  2026-12-24
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume earlier work, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -24,13 +24,15 @@ Updating Bareum
 
 At startup, Bareum checks GitHub for a newer release, compares the official download record and uses a compact update package. If resources cannot be reused the official full download is used. No work files are uploaded. Choose Later to continue, including offline. Resume prompts take priority. Finish recording, conversion and other editor windows first. Update now downloads and verifies the package, saves a local recovery copy, replaces the executable and opens the new version. Keep the drive attached. Choose your latest copy from the recovery list. The previous executable is retained in a Bareum-Backup folder beside the program. Verify your work before removing any backup.
 
-Choose Auto in the top toolbar to set 30 seconds (default), 1 minute or 5 minutes. Turn off stays in effect until changed. After edits, recovery starts in about two seconds. A completed copy shows a check mark. Open the panel to check the last save time. You can also save a copy manually. Changes are kept in separate snapshots. Save your finished files separately. No changes are made to the original documents on disk.
+Choose Auto in the top toolbar to set 30 seconds (default), 1 minute or 5 minutes. Turn off stays in effect until changed. After edits, recovery starts in about two seconds. A completed copy shows a check mark. Open the panel to check the last save time. You can also save a copy manually. Autosave skips empty and untouched documents. Recovery starts about two seconds after an edit. Timed saves and quick recovery share one file per workspace. Save now creates a separate snapshot. Older copies and source documents stay intact. Save completed work in your preferred format.
+
+Open and drop both recognize inactive XLSX protection settings. Supported XLSX, DOCX and PPTX documents with active editing restrictions open in read-only mode. Save returns an unchanged copy. Encrypted, damaged, macro-enabled or signed files may be unsupported.
 
 Resume from a selected time in a fresh window. A dialog about a previous HWP draft may appear first. Choose Later to continue to the full workspace list. The list can include normal sessions as well as interrupted work. Failed integrity checks stop recovery. Try an earlier version. Exported .bareum copies open in the original edition with some elements as attachments. Use Restore in this version for editable media layers. Check linked data and layout after recovery.
 
 If a local font prompt appears, choose whether to allow local font detection. You can continue with substitute fonts. Check layout and pagination before printing.
 
-The portable edition writes to Bareum-Recovery beside the new launcher. Move the complete folder to the other computer. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. Files are not encrypted. Each session retains two rapid recovery versions and three timed versions. Manual copies, other sessions and recording parts require manual cleanup. Close all editing windows and wait a few seconds before safely ejecting your USB drive.
+The portable edition writes to Bareum-Recovery beside the new launcher. Move the complete folder to the other computer. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. Files are not encrypted. Each workspace updates one automatic copy. Manual copies, other sessions and recording parts require manual cleanup. Close all editing windows and wait a few seconds before safely ejecting your USB drive.
 
 The most recent keystrokes, active cell edits, transient dialog values, undo history and rendering progress may be missing. No new write can be made after power is lost. Background tabs, battery saving and slow drives may delay saves. Workspace file data is limited to 430 MB or 2,500 items. The PDF copy limit is 90 MiB. Source format limits still apply. Screen capture chunks are separate. An interrupted recording may be truncated or unplayable. If a warning appears or space runs low, save to a different drive.
 
@@ -67,7 +69,7 @@ For restricted sign-ins such as Google, use Compatible from the original service
 To erase all browser profiles, close all associated windows and remove only Bareum/Navigator under %LOCALAPPDATA% on Windows, ~/Library/Application Support on macOS, or $XDG_CONFIG_HOME or ~/.config on Linux. This erases cookies and history for those profiles. Close Bareum Browser before updating.
 
 
-== 5.2.1 ==
+== 5.2.2 ==
 Face Cut in Photo Editor
 
 Drop a photo into Photo Editor and select Face Cut, or use Choose photo. If multiple faces are detected, switch between their numbers. Processing stays on this device. On the web, an internet connection is required to load the processing files.
