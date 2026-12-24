@@ -1,4 +1,4 @@
-# Bareum 5.2.1 source guide
+# Bareum 5.2.2 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -53,6 +53,14 @@ The file entry point is office/bridge521.js in the packaged resources. It is loa
 
 The local Photo Editor imports office/face/ui.mjs in paint mode. The integration uses checkpoint and replace so that normal undo, redo, project recovery and transfer use the editor's existing raster path. The review dialog never writes to the source file. Manual changes to the mask are temporary until applied or exported.
 
-Run python build/bundle.py extract PROGRAM NEW_DIRECTORY on the matching 5.2.1 portable executable. This verifies all resources against build/manifest.json and provides Editor/office/face including the four model files, browser runtime and ready-to-run worker. The face directory here contains the editable modules. The packaged worker has SHA-256 values for all four models. face/convert_models.py describes weight conversion from the original uncompressed assets using ONNX and NumPy, with the npm runtime under lib/package/dist. Attribution and licenses are in notices/FaceCut.txt.
+Run python build/bundle.py extract PROGRAM NEW_DIRECTORY on the matching 5.2.2 portable executable. This verifies all resources against build/manifest.json and provides Editor/office/face including the four model files, browser runtime and ready-to-run worker. The face directory here contains the editable modules. The packaged worker has SHA-256 values for all four models. face/convert_models.py describes weight conversion from the original uncompressed assets using ONNX and NumPy, with the npm runtime under lib/package/dist. Attribution and licenses are in notices/FaceCut.txt.
 
 qa/face521.py requires two local close-up WebP portraits in FACE_SAMPLES, a Linux x64 build in BAREUM_EXECUTABLE and CHROMIUM_PATH. Use photographs you can test privately. The release has no sample portraits. The three refinements cover rotation and jaw geometry, multi-scale hair and ear segmentation, and connected foreground plus local edge color cleanup. Fine flyaways and objects behind the subject can need manual correction.
+
+## 5.2.2 maintenance
+
+The release assets are authoritative. The office, base and root adapter sources are historical integration inputs. In particular, do not deploy the original protection check from office/font.js or legacy vault logic on their own. build/upgrade522.py supplies the replacement using build/permissions.js and build/recovery.js. See build/README.md for reproduction.
+
+Open and drop both recognize inactive XLSX protection settings. Supported XLSX, DOCX and PPTX documents with active editing restrictions open in read-only mode. Save returns an unchanged copy. Encrypted, damaged, macro-enabled or signed files may be unsupported.
+
+Autosave skips empty and untouched documents. Recovery starts about two seconds after an edit. Timed saves and quick recovery share one file per workspace. Save now creates a separate snapshot. Older copies and source documents stay intact. Save completed work in your preferred format.

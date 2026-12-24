@@ -1,8 +1,18 @@
-# 바름글 · Bareum 5.2.1
+# 바름글 · Bareum 5.2.2
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
+
+## 5.2.2 변경 사항
+
+파일 선택과 끌어놓기 모두 XLSX의 꺼진 보호 설정을 구분합니다. 편집 제한이 적용된 XLSX·DOCX·PPTX는 읽기 전용으로 열리며, 저장하면 원본 내용 그대로 복사합니다. 암호화 파일, 손상 파일, 매크로나 전자서명이 있는 파일 등은 열리지 않을 수 있습니다.
+
+빈 문서와 열어 보기만 한 문서는 자동저장하지 않습니다. 내용을 작성하거나 수정하면 약 2초 후부터 작업 창별 자동 복구 파일 하나를 갱신합니다. 정기 저장에도 같은 파일을 사용합니다. ‘지금 저장’은 별도 사본을 만듭니다. 기존 복구본과 원본 문서는 유지됩니다. 완성한 문서는 원하는 형식으로 직접 저장하세요.
+
+Open and drop both recognize inactive XLSX protection settings. Supported XLSX, DOCX and PPTX documents with active editing restrictions open in read-only mode. Save returns an unchanged copy. Encrypted, damaged, macro-enabled or signed files may be unsupported.
+
+Autosave skips empty and untouched documents. Recovery starts about two seconds after an edit. Timed saves and quick recovery share one file per workspace. Save now creates a separate snapshot. Older copies and source documents stay intact. Save completed work in your preferred format.
 
 | 탭 | English | 용도 |
 |---|---|---|
@@ -91,7 +101,7 @@ Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 �
 
 1. [다운로드 페이지](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb)에서 Windows x64, macOS Apple Silicon·Intel, Linux x64·ARM64 중 내 컴퓨터에 맞는 파일을 받습니다.
 2. USB나 쓰기 가능한 폴더에 압축을 모두 풉니다. Windows에서는 `Bareum-Windows.exe`를 실행합니다. 별도 명령 창을 열어 둘 필요가 없습니다. WebView2가 설치되어 있으면 바름글 전용 창이 열립니다. 사용할 수 없으면 브라우저에서 열립니다. 실행 파일은 서명되지 않았으니 기기와 기관의 보안 정책을 따르세요.
-3. 상단 **자동 30초**에서 30초·1분·5분 중 하나를 선택합니다. 별도의 빠른 복구 사본은 변경 후 약 2초부터 작성합니다. 전원이 꺼지기 직전의 입력이나 녹화 마지막 부분은 누락될 수 있습니다.
+3. 상단 **자동 30초**에서 30초·1분·5분 중 하나를 선택합니다. 빠른 복구와 정기 저장은 같은 파일을 갱신합니다. 전원이 꺼지기 직전의 입력이나 녹화 마지막 부분은 누락될 수 있습니다.
 4. 다른 컴퓨터로 옮길 때는 완성 문서와 작업 묶음을 따로 저장하고 `Bareum-Recovery`가 포함된 폴더 전체를 가져갑니다. 모든 창을 닫고 USB를 안전하게 분리하세요. 새 기기에서 원하는 복구 시점을 선택합니다.
 
 웹의 복구본은 같은 기기의 해당 브라우저·프로필·사이트에 남습니다. 복구본은 암호화되지 않습니다. 공용 기기를 떠나기 전에 필요한 사본을 별도로 보관하고 남은 작업 기록을 정리하세요. 새 작업은 로컬 기기에 저장됩니다. 구형 파일의 변환에는 별도의 로컬 프로그램이 필요할 수 있습니다. 복잡한 문서의 글꼴과 인쇄 모양은 원본과 대조하세요.
@@ -147,7 +157,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.1 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.2 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -155,10 +165,10 @@ Back up the old `Bareum-Recovery` folder and copy it beside the new program befo
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.1_lesson_ko.txt) · [English lesson](Bareum_5.2.1_lesson_en.txt) · [Español](Bareum_5.2.1_lesson_es.txt) · [Français](Bareum_5.2.1_lesson_fr.txt) · [Português](Bareum_5.2.1_lesson_pt.txt) · [Indonesia](Bareum_5.2.1_lesson_id.txt) · [Kiswahili](Bareum_5.2.1_lesson_sw.txt) · [हिन्दी](Bareum_5.2.1_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.2_lesson_ko.txt) · [English lesson](Bareum_5.2.2_lesson_en.txt) · [Español](Bareum_5.2.2_lesson_es.txt) · [Français](Bareum_5.2.2_lesson_fr.txt) · [Português](Bareum_5.2.2_lesson_pt.txt) · [Indonesia](Bareum_5.2.2_lesson_id.txt) · [Kiswahili](Bareum_5.2.2_lesson_sw.txt) · [हिन्दी](Bareum_5.2.2_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.1_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.2_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 

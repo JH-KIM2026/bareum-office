@@ -1,3 +1,23 @@
+# 바름글 5.2.2 검사 기록
+
+2026년 12월 24일 · [배포 자동 검사](https://github.com/JH-KIM2026/bareum-office/actions) · [검사 목록](coverage.json) · [배포 파일 검증값](SHA256SUMS.txt)
+
+| 점검 | 확인한 결과 |
+|---|---|
+| 파일 열기 | 직접 선택 10회, 끌어놓기 10회. XLSX 일반 파일과 꺼진 보호 설정은 편집 가능. B3을 54271로 수정해 저장한 뒤 내부 XML과 다시 열기를 확인함 |
+| 편집 제한 | 시트 보호와 구조 보호가 적용된 XLSX, 편집 제한 DOCX, 수정 제한 PPTX의 표시와 편집 명령 차단을 확인함. 저장한 사본과 입력 파일의 전체 바이트가 일치함 |
+| 자동저장 | 빈 문서, 공백, 열람, 선택, 주기 변경, 유휴 상태와 탭 이동을 확인함. 글자·셀 수정 후 같은 작업의 파일 1개를 교체함. 글자를 모두 지우면 이전 유효 사본이 남음. ‘지금 저장’은 분리 보관함 |
+| 복구 | 무설치판과 브라우저 저장 방식에서 다시 열고 수정한 후 같은 키에 갱신됨. 선택한 폴더의 사본은 모의 파일 핸들로 검사함. 이전 저장본이 변경된 요청과 불완전한 쓰기를 거부함 |
+| 형식과 PDF | HWP·HWPX·CSV·DOCX·PPTX 등 화면 전환과 XLSX·TXT 등을 포함한 PDF 변환, 새 문서·추가·삽입·교체, 실행 취소, 손상 파일 처리 후 기존 쪽 유지 확인 |
+| 8개 탭 | 메뉴 162회 실행. 테스트에서 기록된 오류 0건. 캡처 입력은 모의 장치를 사용함 |
+| 업데이트 | 5.2.1의 다섯 운영체제·아키텍처와 Windows 5.1.3에서 업데이트 데이터로 새 실행 파일을 복원해 전체 파일을 비교함. 서버의 다섯 다운로드도 재조립해 전체 크기와 SHA-256을 확인함 |
+
+이번 시험은 Linux x64와 Chromium, 독립 생성한 예제 및 동봉 예제를 사용했습니다. 실제 사용자 파일과 상용 원본 프로그램에서의 서식 비교, 실제 물리적 전원 차단, 개별 기기별 검사는 포함하지 않았습니다. 배포 서버의 정식 검사 결과는 위 자동 검사에서 별도로 확인하세요. 문서 원본과 옛 버전의 복구본은 지우지 않습니다.
+
+Browser and Linux QA used disposable examples. The release keeps restricted documents read-only and updates one automatic recovery file per workspace. Earlier results below describe prior releases only.
+
+---
+
 # 바름글 5.2.1 검사 기록
 
 2026년 12월 22일 · [자동 검사](https://github.com/JH-KIM2026/bareum-office/actions) · [검사 목록](coverage.json) · [배포 파일 검증값](SHA256SUMS.txt)
