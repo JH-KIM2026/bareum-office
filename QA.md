@@ -1,23 +1,20 @@
-# 바름글 5.2.5 검사 기록
+# 바름글 5.2.6 검사 기록
 
-2026년 12월 24일 · [운영체제별 실행 기록](https://github.com/JH-KIM2026/bareum-office/actions)
+2026년 12월 30일 · [운영체제별 자동 검사](https://github.com/JH-KIM2026/bareum-office/actions)
 
-## 파일 보호
+## 시작 암호
 
-- 실행 형식, 잘못된 압축 경로와 매크로 표시를 빈 파일과 테스트 문서로 확인했습니다. 검사 중 사용 중인 문서와 복구 파일은 바뀌지 않았습니다.
-- 백신 차단, 사용 중, 검사 실패와 엔진 미설치 응답을 모의 시험했습니다. Windows AMSI의 실제 탐지율을 측정한 시험은 아닙니다.
-- ClamAV 1.4.6의 main 63과 daily 28221로 편집기 자원, 빌드, 웹판, 무설치 ZIP과 업데이트 묶음을 검사한 결과 탐지 0건입니다. 추가 bytecode 데이터베이스는 내려받지 못했습니다. 탐지되지 않은 위험이나 압축 내부의 검사 한도가 있을 수 있습니다.
-- 열기 전 검사는 지원되는 파일 경로에 적용됩니다. 전체 디스크 감시나 외부 웹사이트, 타사 확장 프로그램, 장치 전체의 보안을 보장하지 않습니다. 백신은 운영체제와 함께 최신 상태로 유지하세요.
-- Windows와 Mac 실행 파일에는 배포자 서명이 없습니다. 해시 대조는 배포자 서명을 대신하지 않습니다.
+- Linux x64 무설치판과 웹 빌드를 Chromium에서 각각 새 프로필로 열었습니다. 웹 빌드는 HTTPS 테스트 주소에서 배포 자산을 가로채 제공하고 같은 콘텐츠 보안 정책을 적용했습니다. 실제 사용자 자료와 암호는 사용하지 않았습니다.
+- 13~128자와 영문 대소문자·숫자·특수문자 조건, 24자리 난수 생성, 암호 확인 불일치, 한영 전환을 확인했습니다. 자동저장 후 다시 열어 오입력을 거부하고, 현재 암호로 암호를 변경하고, 기존 자료를 복원한 뒤 새 암호로 다시 열었습니다.
+- Go 검사에서 같은 암호에 다른 솔트가 부여됨을 확인했습니다. 5회 실패 뒤 대기, 재시작 시 대기 유지, 다른 경로에 복사한 잠금 자료 거부, 세션 도중 파일 누락 감지, 변조한 복구본 거부와 암호 변경 전후 복구본 바이트 보존을 검사했습니다.
+- 물리적인 USB 복사 방지, 분실 암호 복원, 운영체제별 실물 USB 교체, 영구적인 보안 보증은 검증 범위에 포함되지 않습니다. 기존 복구본, 외부 사본, 내보낸 문서는 별도로 보호해야 합니다.
 
-## 기능 확인
+## 기존 동작과 배포 파일
 
-- Linux x64에서 Chromium으로 메뉴를 162번 실행했습니다. 미처리 오류 0건이며 별도의 장치 또는 입력이 필요한 기능의 실제 결과는 범위에 포함되지 않습니다.
-- 일반 파일과 편집 제한 파일을 직접 열기 10회, 끌어놓기 10회로 확인했습니다. 별도로 HWP, HWPX, PDF, CSV 가져오기와 PDF 작업, 취소와 실행 취소를 확인했습니다.
-- 작업창 8개의 배율과 사진 픽셀 유지, 빈 문서 자동저장 생략, 동일 복구본 교체, 별도 수동 저장, 웹 및 USB 복구를 확인했습니다.
-- 워키토키는 모의 브라우저 3개와 격리한 서버로 송수신과 마이크 종료를 시험했습니다. 8명 그룹, 동의와 차단, 발언권, 호출 제한, 제한 해제와 나가기를 확인했습니다. 실제 장비 통화 품질과 전체 언어 번역은 별도 확인이 필요합니다.
-- 5.2.1부터 5.2.4까지 4개 버전과 5개 배포 대상의 조합 20개 및 Windows 5.1.3에서 업데이트 결과가 배포 실행 파일과 일치했습니다.
+- 메뉴 동작 162회에서 스크립트 오류 0건을 기록했습니다. 직접 열기와 끌어놓기 각 10건, 편집 권한과 저장 후 다시 열기, 빈 문서·공백·유휴 상태의 저장 생략과 같은 자동저장 파일 갱신, 바름셀의 입력값 보존, 수동 복구본을 검사했습니다.
+- 8개 작업 화면의 배율 변경, 워키토키 연결 요청과 중계 모의 검사, 압축 문서와 매크로 처리, 검사기 응답 모의를 확인했습니다. 실제 악성코드 탐지 성적이나 모든 메뉴의 모든 조합을 보증하지 않습니다.
+- 5.2.5에서 5종 변경 파일로 5.2.6을 재구성했습니다. 결과가 각 배포판의 실행 파일과 바이트 단위로 일치합니다. 서버의 배포 묶음과 전체 ZIP의 SHA-256 및 크기도 비교했습니다. Windows 및 macOS 실행 검사 결과는 상단 링크를 확인하세요.
 
 ## Test scope
 
-The UI suite ran on Linux x64 with Chromium and synthetic files. The device tests used simulated media. A clean scan is not a security guarantee. See the linked workflow for Windows and macOS runner results.
+Linux x64 portable and isolated web assets in Chromium. Checked password enrollment, language selection, generator, rejection, encrypted local recovery, password change and reopening. Go tests cover location checks, cooldown and integrity. The suite also exercised 162 menu actions, document open and drop routes, autosave and zoom. Five updates rebuilt the target binaries byte for byte from the 5.2.5 portable packages. No physical cross-computer USB test was performed. This is not a security certification.

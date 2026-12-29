@@ -1,101 +1,105 @@
 {
- "commandCount": 161,
- "invocations": 162,
- "exceptions": [],
- "openRoutes": {
-  "direct": 10,
-  "drop": 10,
-  "cases": [
-   "XLSX default",
-   "XLSX inactive flags",
-   "XLSX locked sheet",
-   "XLSX locked structure",
-   "DOCX enforced",
-   "DOCX inactive",
-   "PPTX modify verifier",
-   "PPTX editable",
-   "XLSX editable and save",
-   "XLSX reopen"
+  "commandCount": 161,
+  "invocations": 162,
+  "exceptions": [],
+  "openRoutes": {
+    "direct": 10,
+    "drop": 10,
+    "cases": [
+      "XLSX default",
+      "XLSX inactive flags",
+      "XLSX locked sheet",
+      "XLSX locked structure",
+      "DOCX enforced",
+      "DOCX inactive",
+      "PPTX modify verifier",
+      "PPTX editable",
+      "XLSX editable and save",
+      "XLSX reopen"
+    ],
+    "readOnlySave": "byte-identical",
+    "editedCell": "B3 = 54271"
+  },
+  "autosave": [
+    "blank skip",
+    "open without changes",
+    "idle skip",
+    "whitespace skip",
+    "empty deletion retains last useful copy",
+    "one replacement",
+    "manual separate",
+    "restore and edit",
+    "folder mirror",
+    "stale and truncated write rejected"
   ],
-  "readOnlySave": "byte-identical",
-  "editedCell": "B3 = 54271"
- },
- "autosave": [
-  "blank skip",
-  "open without changes",
-  "idle skip",
-  "whitespace skip",
-  "empty deletion retains last useful copy",
-  "one replacement",
-  "manual separate",
-  "restore and edit",
-  "folder mirror",
-  "stale and truncated write rejected"
- ],
- "fileDrop": [
-  "HWP",
-  "HWPX",
-  "CSV",
-  "DOCX",
-  "PPTX",
-  "XLSX",
-  "PDF",
-  "TXT"
- ],
- "verifiedDiffOutput": [
-  "win64",
-  "macarm",
-  "macintel",
-  "linux64",
-  "linuxarm"
- ],
- "zoom": {
-  "tabs": [
-   "hwp",
-   "excel",
-   "word",
-   "ppt",
-   "paint",
-   "capture",
-   "photo",
-   "pdf"
+  "fileDrop": [
+    "HWP",
+    "HWPX",
+    "CSV",
+    "DOCX",
+    "PPTX",
+    "XLSX",
+    "PDF",
+    "TXT"
   ],
-  "custom": [
-   135,
-   87
+  "verifiedDiffOutput": [
+    "win64",
+    "macarm",
+    "macintel",
+    "linux64",
+    "linuxarm"
   ],
-  "presets": [
-   250,
-   10,
-   500,
-   75,
-   100
+  "zoom": {
+    "tabs": [
+      "hwp",
+      "excel",
+      "word",
+      "ppt",
+      "paint",
+      "capture",
+      "photo",
+      "pdf"
+    ],
+    "custom": [
+      135,
+      87
+    ],
+    "presets": [
+      250,
+      10,
+      500,
+      75,
+      100
+    ],
+    "image": [
+      137,
+      45,
+      333
+    ]
+  },
+  "startup": "30 seconds and two agreeing publication records for a new version",
+  "version": "5.2.6",
+  "editor": "197f854b61babfe0a82b04440d88afb1a2f616f678fcd21d5f6ae294b0289715",
+  "scope": "Chromium on Linux x64. Synthetic documents, local portable application and intercepted web build under the candidate CSP. See QA.md for test scope.",
+  "guard": [
+    "drop and file input",
+    "archive and macro policy",
+    "scanner responses simulated",
+    "document and backup preservation",
+    "loopback and update checksum tests",
+    "relay cooldown"
   ],
-  "image": [
-   137,
-   45,
-   333
+  "windowsBaseline": [
+    "5.2.5"
+  ],
+  "portableBaseline": [
+    "5.2.5"
+  ],
+  "lock": [
+    "13 to 128 characters and four classes",
+    "random password",
+    "incorrect password and delay",
+    "storage identity, record removal and content integrity",
+    "encrypted internal autosave and password rotation on native and web"
   ]
- },
- "startup": "30 seconds and two agreeing publication records for a new version",
- "version": "5.2.5",
- "editor": "d9515bb572d1b7bbcba4da41932fae9c7a90d60bb6a36541d55f8f6470610c7f",
- "scope": "Linux portable x64 with Chromium. Simulated radio clients, local relay, synthetic documents. macOS and Windows built separately. See GitHub Actions for runner status.",
- "guard": [
-  "drop and file input",
-  "archive and macro policy",
-  "scanner responses simulated",
-  "document and backup preservation",
-  "loopback and update checksum tests",
-  "relay cooldown"
- ],
- "windowsBaseline": [
-  "5.1.3"
- ],
- "portableBaseline": [
-  "5.2.1",
-  "5.2.2",
-  "5.2.3",
-  "5.2.4"
- ]
 }

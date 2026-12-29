@@ -1,4 +1,4 @@
-# Bareum 5.2.5 source guide
+# Bareum 5.2.6 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -77,3 +77,10 @@ Use upgrade524.py once on a 5.2.3 export, then bundle and build with this releas
 ## 5.2.5
 
 Apply build/upgrade525.py once to the matching 5.2.4 export after the previous upgrades. Bundle and build with the same procedure. The launcher's scan endpoint accepts only an authorized request from its own loopback origin. See shield.go and the platform providers. Run the relay migration 0002_shield.sql after 0001_walkie.sql before deploying the updated relay. The release uses a Go 1.27.5 toolchain.
+
+
+## 5.2.6
+
+The desktop launcher checks a volume identity, relative path and two small local records. It uses Argon2id with a 16-byte random salt, 64 MiB, 3 iterations and 4 lanes. Separate halves of the derived material verify access and wrap a random workspace key. AES-256-GCM protects each new recovery payload with its name as additional authenticated data. Changing the password rewraps the workspace key. No password is sent to a remote service. The launcher uses a loopback service and a process-specific cookie. Web access uses Web Crypto PBKDF2-HMAC-SHA-256 with 1,200,000 rounds and a non-exportable browser key in IndexedDB. Keep the domain label in 526/web.js stable for compatibility. Preserve the old record format in future versions.
+
+Use bundle.py in the matching 5.2.5 release to export the old assets into an empty directory, then run upgrade526.py on that directory exactly once and bundle with this version. Keep the 526 directory beside the Go files. Verification uses disposable credentials and disposable directories. Never run tests on personal recovery folders. Password prompts do not protect an already unlocked session, exports, earlier plaintext snapshots or a compromised operating system. Files can still be moved or copied. Loss of the record, original storage identity, browser state or password may be permanent.
