@@ -1,8 +1,18 @@
-# 바름글 · Bareum 5.2.5
+# 바름글 · Bareum 5.2.6
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
+
+## 5.2.6 · 시작 암호와 복구본 보호
+
+처음 사용할 때 13~128자 암호를 설정하세요. 영문 대문자와 소문자, 숫자, 특수문자가 각각 하나 이상 필요합니다. ‘24자리 암호 만들기’를 이용할 수 있습니다. 만든 암호를 별도의 안전한 곳에 보관하세요. 다음 실행부터 같은 암호로 잠금을 풉니다. 변경하려면 시작 화면에서 ‘암호 변경’을 선택하고 현재 암호를 입력하세요. 암호 분실 시 새 내부 복구본을 되살릴 방법이 없습니다.
+
+새 내부 자동저장본과 복구본을 암호화합니다. 이전 복구본, 원본 문서, 내보낸 파일, 별도 폴더에 보관하는 사본은 자동으로 암호화하지 않습니다. 웹판은 해당 사이트와 브라우저 프로필에 연결됩니다. 사이트 데이터 삭제에 주의하세요. 무설치판의 Bareum-Recovery 폴더와 그 안의 숨김 파일은 처음 설정한 저장장치와 경로에 그대로 두세요. 다른 PC에서는 같은 USB와 같은 운영체제 계열에서 사용하세요. 저장장치 식별 방식에 따라 다시 열지 못할 수 있으므로 중요한 문서는 따로 저장하세요. 잠금은 운영체제의 파일 복사를 막지 않습니다.
+
+On first use set a password of 13–128 characters including English uppercase and lowercase letters, a digit and an ASCII symbol. You can generate 24 random characters. Save it securely before continuing. Enter it again on the next launch. Change password requires the current password. There is no password reset for encrypted recovery data.
+
+New internal recovery copies are encrypted. Older copies, source documents, exports and folder mirrors are unchanged. Keep the original browser profile and site data for web access. On USB, keep Bareum-Recovery and its hidden files on the original volume and path. Use the same OS family on another computer. Volume identifiers can vary. Export important work separately. The application cannot prevent copying at the operating system level.
 
 ## 5.2.5 · 파일 보호
 
@@ -107,7 +117,7 @@ Windows — 바탕화면 또는 시작 메뉴에 추가할 수 있습니다. 작
 macOS — Bareum.app을 Finder에서 열고 Dock으로 끌어 놓으세요. Finder에서 별칭을 만들거나 바름글 안에서 바탕화면 바로가기를 만들 수 있습니다. 기존 단독 실행 파일로 업데이트한 경우 바로가기를 만들 때 같은 위치에 앱도 생성됩니다. 이후에는 Bareum.app으로 실행하세요. 복구 폴더는 앱 바로 옆에 있습니다.
 Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 바로가기 만들기’를 선택하세요. 바탕화면을 지원하지 않는 환경에서는 앱 메뉴를 사용하세요. 신뢰 여부를 묻는 경우 직접 생성한 바로가기인지 확인하세요.
 
-프로그램을 옮기거나 USB 드라이브 문자가 바뀌면 기존 바로가기를 정리하고 새 위치에서 다시 만드세요. 같은 이름의 바로가기는 자동으로 덮어쓰지 않습니다. 바로가기를 만들어도 USB를 분리하면 프로그램을 열 수 없습니다.
+USB 드라이브 문자가 바뀌면 기존 바로가기를 정리하고 새 위치에서 다시 만드세요. 같은 이름의 바로가기는 자동으로 덮어쓰지 않습니다. 바로가기를 만들어도 USB를 분리하면 프로그램을 열 수 없습니다.
 
 ## 학교와 개인 사용자를 위한 안내
 
@@ -134,7 +144,7 @@ Linux — 첫 실행 후 ‘앱 메뉴에 추가’ 또는 ‘바탕화면에 �
 3. 상단 **자동 30초**에서 30초·1분·5분 중 하나를 선택합니다. 빠른 복구와 정기 저장은 같은 파일을 갱신합니다. 전원이 꺼지기 직전의 입력이나 녹화 마지막 부분은 누락될 수 있습니다.
 4. 다른 컴퓨터로 옮길 때는 완성 문서와 작업 묶음을 따로 저장하고 `Bareum-Recovery`가 포함된 폴더 전체를 가져갑니다. 모든 창을 닫고 USB를 안전하게 분리하세요. 새 기기에서 원하는 복구 시점을 선택합니다.
 
-웹의 복구본은 같은 기기의 해당 브라우저·프로필·사이트에 남습니다. 복구본은 암호화되지 않습니다. 공용 기기를 떠나기 전에 필요한 사본을 별도로 보관하고 남은 작업 기록을 정리하세요. 새 작업은 로컬 기기에 저장됩니다. 구형 파일의 변환에는 별도의 로컬 프로그램이 필요할 수 있습니다. 복잡한 문서의 글꼴과 인쇄 모양은 원본과 대조하세요.
+웹의 복구본은 같은 기기의 해당 브라우저·프로필·사이트에 남습니다. 새 내부 복구본은 암호화됩니다. 공용 기기를 떠나기 전에 필요한 사본을 별도로 보관하고 남은 작업 기록을 정리하세요. 새 작업은 로컬 기기에 저장됩니다. 구형 파일의 변환에는 별도의 로컬 프로그램이 필요할 수 있습니다. 복잡한 문서의 글꼴과 인쇄 모양은 원본과 대조하세요.
 
 ## Getting started
 
@@ -187,18 +197,18 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.5 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.6 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
-Back up the old `Bareum-Recovery` folder and copy it beside the new program before launching. Use **Auto** to choose 30 seconds, 1 minute or 5 minutes. Take the full folder including `Bareum-Recovery` when moving a USB drive. Save finished work separately. Browser recovery stays in the same browser profile and site. Recovery copies are unencrypted. Recent edits and unfinished recordings may be lost. Legacy conversion can require an authorized local converter. Review complex layouts in the original application.
+Only for unprotected copies from 5.2.5 or earlier, back up the old `Bareum-Recovery` folder and copy it beside the new program before launching. Use **Auto** to choose 30 seconds, 1 minute or 5 minutes. Use the original USB and path on the same OS family. Save finished work separately. Browser recovery stays in the same browser profile and site. New internal recovery copies are encrypted. Recent edits and unfinished recordings may be lost. Legacy conversion can require an authorized local converter. Review complex layouts in the original application.
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.5_lesson_ko.txt) · [English lesson](Bareum_5.2.5_lesson_en.txt) · [Español](Bareum_5.2.5_lesson_es.txt) · [Français](Bareum_5.2.5_lesson_fr.txt) · [Português](Bareum_5.2.5_lesson_pt.txt) · [Indonesia](Bareum_5.2.5_lesson_id.txt) · [Kiswahili](Bareum_5.2.5_lesson_sw.txt) · [हिन्दी](Bareum_5.2.5_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.6_lesson_ko.txt) · [English lesson](Bareum_5.2.6_lesson_en.txt) · [Español](Bareum_5.2.6_lesson_es.txt) · [Français](Bareum_5.2.6_lesson_fr.txt) · [Português](Bareum_5.2.6_lesson_pt.txt) · [Indonesia](Bareum_5.2.6_lesson_id.txt) · [Kiswahili](Bareum_5.2.6_lesson_sw.txt) · [हिन्दी](Bareum_5.2.6_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.5_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.6_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
