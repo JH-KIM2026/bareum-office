@@ -1,6 +1,12 @@
-﻿Bareum 5.2.6  |  Portable edition  |  2026-12-30
+﻿Bareum 5.2.7  |  Portable edition  |  2026-12-30
 
-On first use set a password of 13–128 characters including English uppercase and lowercase letters, a digit and an ASCII symbol. You can generate 24 random characters. Save it securely before continuing. Enter it again on the next launch. Change password requires the current password. There is no password reset for encrypted recovery data.
+Set your own password on first launch. To enable recovery, choose Add recovery email and enter the eight digits sent to your inbox before setting your password. Existing users verify their address and enter their current password. Replacing an address also requires the current password. Offline use without registration is supported, but a forgotten password cannot then be reset.
+
+Use Forgot password on the original drive and path or browser profile while online. Enter the one-time temporary password within ten minutes, then set a different password within five minutes. Only the most recent code is valid. Never share codes or passwords.
+
+Email recovery requires a verified sending domain and an enabled email service. Bareum and Resend process the requested delivery. If the service is unavailable or delivery fails, the new email is not registered. Export important documents separately.
+
+On first use set a password of 13–128 characters including English uppercase and lowercase letters, a digit and an ASCII symbol. You can generate 24 random characters. Save it securely before continuing. Enter it again on the next launch. Change password requires the current password. Password reset requires advance email verification and the original lock data.
 
 New internal recovery copies are encrypted. Older copies, source documents, exports and folder mirrors are unchanged. Keep the original browser profile and site data for web access. On USB, keep Bareum-Recovery and its hidden files on the original volume and path. Use the same OS family on another computer. Volume identifiers can vary. Export important work separately. The application cannot prevent copying at the operating system level.
 

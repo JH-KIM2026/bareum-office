@@ -78,8 +78,8 @@
     ]
   },
   "startup": "30 seconds and two agreeing publication records for a new version",
-  "version": "5.2.6",
-  "editor": "197f854b61babfe0a82b04440d88afb1a2f616f678fcd21d5f6ae294b0289715",
+  "version": "5.2.7",
+  "editor": "05b839cac2b26592ce1087ea155aa23e9f7524bd69356ccc27973bf042e16bd8",
   "scope": "Chromium on Linux x64. Synthetic documents, local portable application and intercepted web build under the candidate CSP. See QA.md for test scope.",
   "guard": [
     "drop and file input",
@@ -90,10 +90,10 @@
     "relay cooldown"
   ],
   "windowsBaseline": [
-    "5.2.5"
+    "5.2.6"
   ],
   "portableBaseline": [
-    "5.2.5"
+    "5.2.6"
   ],
   "lock": [
     "13 to 128 characters and four classes",
@@ -101,5 +101,20 @@
     "incorrect password and delay",
     "storage identity, record removal and content integrity",
     "encrypted internal autosave and password rotation on native and web"
-  ]
+  ],
+  "emailRecovery": {
+    "sender": "in-memory test only, live sender not configured",
+    "ttlSeconds": 600,
+    "attempts": 5,
+    "grantSeconds": 300,
+    "tests": [
+      "purpose binding",
+      "replay rejection",
+      "request limits",
+      "offline refusal",
+      "email change needs password",
+      "restore after reset",
+      "migration from 5.2.6"
+    ]
+  }
 }
