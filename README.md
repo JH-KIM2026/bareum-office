@@ -1,32 +1,32 @@
-# 바름글 · Bareum 5.2.7
+# 바름글 · Bareum 5.2.8
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
 
-## 5.2.7 · 본인 이메일로 암호 재설정
+## 5.2.8 · 오프라인 복구와 work 폴더 잠금
 
-처음 실행할 때 사용할 암호를 직접 정하세요. ‘복구 이메일 등록’에서 본인 메일로 온 8자리 번호를 확인한 뒤 암호를 설정하면 이 작업 공간에 이메일이 연결됩니다. 기존 사용자는 잠금 화면에서 이메일을 인증한 뒤 현재 암호를 입력하세요. 이메일을 변경할 때도 현재 암호가 필요합니다. 등록을 건너뛰면 오프라인에서도 사용할 수 있지만 암호 분실 시 복구할 수 없습니다.
+처음 실행할 때 본인 이메일과 프로그램 암호를 입력하세요. 프로그램 암호는 영문 대문자·소문자, 숫자, 특수문자를 모두 포함한 13~128자입니다. 이메일은 이 작업 공간에서만 사용합니다. 주소 소유권을 확인하거나 메일을 보내지 않습니다. 기존 사용자라면 잠금 화면에서 ‘복구 이메일 등록’을 선택하고 현재 암호로 등록하세요.
 
-등록 후 암호를 잊으면 원래 저장장치와 폴더 또는 원래 브라우저 프로필에서 인터넷에 연결하고 ‘암호를 잊으셨나요?’를 누르세요. 본인 이메일의 임시 비밀번호는 10분 안에 한 번만 사용할 수 있습니다. 입력 후 5분 안에 다른 새 암호를 설정해야 합니다. 재발송 시 앞 번호는 만료됩니다. 암호나 인증번호는 다른 사람에게 알려주지 마세요.
+40자리 인증번호를 복사해 이 장치와 다른 안전한 곳에 보관하세요. 암호를 잊으면 원래 작업 공간에서 ‘암호를 잊으셨나요?’를 누르고 등록한 이메일과 인증번호를 입력합니다. 이전과 같은 프로그램 암호도 가능합니다. 복구 후 새 인증번호를 보관하세요. 이전 번호는 만료됩니다. 암호를 아는 동안에는 ‘인증번호 재발급’으로 교체할 수 있습니다.
 
-메일 기능은 공식 서버의 발신 도메인 인증과 발송 서비스 연결이 필요합니다. 발송 요청은 바름글 서버와 Resend가 처리합니다. 서비스 미연결 또는 발송 실패 안내가 나오면 이메일 등록이 완료되지 않습니다. 원본 문서와 작업 묶음은 따로 보관하세요.
+첫 저장 때 work 폴더 암호를 정하세요. 숫자 4자리부터 사용할 수 있으며 더 긴 문구를 권합니다. 이후 실행 때는 프로그램 암호와 work 폴더 암호를 차례로 입력합니다. 폴더 암호는 실행 중에만 유지됩니다. 기존 자동저장본이 있으면 처음 열 때 암호를 정하고 이전합니다.
 
-Set your own password on first launch. To enable recovery, choose Add recovery email and enter the eight digits sent to your inbox before setting your password. Existing users verify their address and enter their current password. Replacing an address also requires the current password. Offline use without registration is supported, but a forgotten password cannot then be reset.
+무설치판은 실행 파일 옆 work 폴더에 작업을 암호화해 저장합니다. macOS는 Bareum.app 옆에 만듭니다. 바름글 안에서만 잠금이 풀리며 탐색기에는 암호화된 파일이 보입니다. work와 Bareum-Recovery를 원래 저장장치와 위치에 함께 유지하세요. 웹판은 현재 브라우저의 사이트 저장소를 사용합니다. 자동저장과 복구 메뉴의 work 버튼을 누르면 저장한 완성 파일을 다시 열거나 ‘외부로 저장’할 수 있습니다. 외부 사본에는 바름글의 잠금이 적용되지 않습니다.
 
-Use Forgot password on the original drive and path or browser profile while online. Enter the one-time temporary password within ten minutes, then set a different password within five minutes. Only the most recent code is valid. Never share codes or passwords.
+인증번호로 폴더 암호를 복구할 수 없습니다. 폴더 암호를 잃거나 프로그램 암호와 인증번호를 모두 잃으면 내부 작업을 복구할 수 없습니다. 초기화는 경고 확인 후 ‘초기화’를 입력하고 ‘모두 삭제하고 초기화’를 누르면 실행됩니다. 이 작업 공간의 설정·암호·자동저장본·보관 파일은 삭제됩니다. 원본, 외부로 따로 저장한 파일, 직접 복사한 파일과 다른 기기의 자료는 지우지 않습니다. 초기화는 물리적 저장장치의 완전 삭제를 보증하지 않습니다.
 
-Email recovery requires a verified sending domain and an enabled email service. Bareum and Resend process the requested delivery. If the service is unavailable or delivery fails, the new email is not registered. Export important documents separately.
+## Offline recovery and encrypted work
 
-## 5.2.6 · 시작 암호와 복구본 보호
+Enter your own email and a 13–128 character password with uppercase and lowercase English letters, a digit and a symbol. The address is a local identifier only. No email is sent or verified. Upgrading users can select Register recovery email with the current password.
 
-처음 사용할 때 13~128자 암호를 설정하세요. 영문 대문자와 소문자, 숫자, 특수문자가 각각 하나 이상 필요합니다. ‘24자리 암호 만들기’를 이용할 수 있습니다. 만든 암호를 별도의 안전한 곳에 보관하세요. 다음 실행부터 같은 암호로 잠금을 풉니다. 변경하려면 시작 화면에서 ‘암호 변경’을 선택하고 현재 암호를 입력하세요. 인증된 이메일과 원래 잠금 자료가 없으면 암호를 분실했을 때 복구할 수 없습니다.
+Copy the 40-digit recovery code and store it securely off the device. Use Forgot your password with your email and saved code in the original workspace. You can reuse your previous program password. Save the replacement code after recovery. The previous code expires. You can rotate the code while you still know the program password.
 
-새 내부 자동저장본과 복구본을 암호화합니다. 이전 복구본, 원본 문서, 내보낸 파일, 별도 폴더에 보관하는 사본은 자동으로 암호화하지 않습니다. 웹판은 해당 사이트와 브라우저 프로필에 연결됩니다. 사이트 데이터 삭제에 주의하세요. 무설치판의 Bareum-Recovery 폴더와 그 안의 숨김 파일은 처음 설정한 저장장치와 경로에 그대로 두세요. 다른 PC에서는 같은 USB와 같은 운영체제 계열에서 사용하세요. 저장장치 식별 방식에 따라 다시 열지 못할 수 있으므로 중요한 문서는 따로 저장하세요. 잠금은 운영체제의 파일 복사를 막지 않습니다.
+At first save, set a work folder password. The minimum is four characters, including numeric PINs. Prefer a longer passphrase. On future launches enter the program password first, then the folder password. The folder stays unlocked in Bareum until exit. If older drafts exist, set the folder password to migrate them on opening.
 
-On first use set a password of 13–128 characters including English uppercase and lowercase letters, a digit and an ASCII symbol. You can generate 24 random characters. Save it securely before continuing. Enter it again on the next launch. Change password requires the current password. Password reset requires advance email verification and the original lock data.
+The portable app encrypts work in the work folder next to the executable or Bareum.app. Keep both work and Bareum-Recovery at the original drive and path. The operating system can see the encrypted files. The web app uses browser site storage. Use Autosave and recovery → work to open saved files or export an unprotected external copy.
 
-New internal recovery copies are encrypted. Older copies, source documents, exports and folder mirrors are unchanged. Keep the original browser profile and site data for web access. On USB, keep Bareum-Recovery and its hidden files on the original volume and path. Use the same OS family on another computer. Volume identifiers can vary. Export important work separately. The application cannot prevent copying at the operating system level.
+The code only resets the program password. Losing the folder password, or both the program password and recovery code, prevents access to saved work. Reset requires a warning, a checkbox, typing RESET, and confirmation. It deletes local work, saved files, settings and credentials. External documents, manually copied files, exports and other devices remain. Reset does not promise physical erasure.
 
 ## 5.2.5 · 파일 보호
 
@@ -156,7 +156,7 @@ USB 드라이브 문자가 바뀌면 기존 바로가기를 정리하고 새 위
 1. [다운로드 페이지](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb)에서 Windows x64, macOS Apple Silicon·Intel, Linux x64·ARM64 중 내 컴퓨터에 맞는 파일을 받습니다.
 2. USB나 쓰기 가능한 폴더에 압축을 모두 풉니다. Windows에서는 `Bareum-Windows.exe`를 실행합니다. 별도 명령 창을 열어 둘 필요가 없습니다. WebView2가 설치되어 있으면 바름글 전용 창이 열립니다. 사용할 수 없으면 브라우저에서 열립니다. 실행 파일은 서명되지 않았으니 기기와 기관의 보안 정책을 따르세요.
 3. 상단 **자동 30초**에서 30초·1분·5분 중 하나를 선택합니다. 빠른 복구와 정기 저장은 같은 파일을 갱신합니다. 전원이 꺼지기 직전의 입력이나 녹화 마지막 부분은 누락될 수 있습니다.
-4. 다른 컴퓨터로 옮길 때는 완성 문서와 작업 묶음을 따로 저장하고 `Bareum-Recovery`가 포함된 폴더 전체를 가져갑니다. 모든 창을 닫고 USB를 안전하게 분리하세요. 새 기기에서 원하는 복구 시점을 선택합니다.
+4. 다른 컴퓨터로 옮길 때는 완성 문서와 작업 묶음을 따로 저장하고 `work`와 `Bareum-Recovery`가 포함된 폴더 전체를 가져갑니다. 모든 창을 닫고 USB를 안전하게 분리하세요. 새 기기에서 원하는 복구 시점을 선택합니다.
 
 웹의 복구본은 같은 기기의 해당 브라우저·프로필·사이트에 남습니다. 새 내부 복구본은 암호화됩니다. 공용 기기를 떠나기 전에 필요한 사본을 별도로 보관하고 남은 작업 기록을 정리하세요. 새 작업은 로컬 기기에 저장됩니다. 구형 파일의 변환에는 별도의 로컬 프로그램이 필요할 수 있습니다. 복잡한 문서의 글꼴과 인쇄 모양은 원본과 대조하세요.
 
@@ -211,7 +211,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.7 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.8 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -219,10 +219,10 @@ Only for unprotected copies from 5.2.5 or earlier, back up the old `Bareum-Recov
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.7_lesson_ko.txt) · [English lesson](Bareum_5.2.7_lesson_en.txt) · [Español](Bareum_5.2.7_lesson_es.txt) · [Français](Bareum_5.2.7_lesson_fr.txt) · [Português](Bareum_5.2.7_lesson_pt.txt) · [Indonesia](Bareum_5.2.7_lesson_id.txt) · [Kiswahili](Bareum_5.2.7_lesson_sw.txt) · [हिन्दी](Bareum_5.2.7_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.8_lesson_ko.txt) · [English lesson](Bareum_5.2.8_lesson_en.txt) · [Español](Bareum_5.2.8_lesson_es.txt) · [Français](Bareum_5.2.8_lesson_fr.txt) · [Português](Bareum_5.2.8_lesson_pt.txt) · [Indonesia](Bareum_5.2.8_lesson_id.txt) · [Kiswahili](Bareum_5.2.8_lesson_sw.txt) · [हिन्दी](Bareum_5.2.8_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.7_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.8_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 

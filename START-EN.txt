@@ -1,14 +1,14 @@
-﻿Bareum 5.2.7  |  Portable edition  |  2026-12-30
+﻿Bareum 5.2.8  |  Portable edition  |  2026-12-31
 
-Set your own password on first launch. To enable recovery, choose Add recovery email and enter the eight digits sent to your inbox before setting your password. Existing users verify their address and enter their current password. Replacing an address also requires the current password. Offline use without registration is supported, but a forgotten password cannot then be reset.
+Enter your own email and a 13–128 character password with uppercase and lowercase English letters, a digit and a symbol. The address is a local identifier only. No email is sent or verified. Upgrading users can select Register recovery email with the current password.
 
-Use Forgot password on the original drive and path or browser profile while online. Enter the one-time temporary password within ten minutes, then set a different password within five minutes. Only the most recent code is valid. Never share codes or passwords.
+Copy the 40-digit recovery code and store it securely off the device. Use Forgot your password with your email and saved code in the original workspace. You can reuse your previous program password. Save the replacement code after recovery. The previous code expires. You can rotate the code while you still know the program password.
 
-Email recovery requires a verified sending domain and an enabled email service. Bareum and Resend process the requested delivery. If the service is unavailable or delivery fails, the new email is not registered. Export important documents separately.
+At first save, set a work folder password. The minimum is four characters, including numeric PINs. Prefer a longer passphrase. On future launches enter the program password first, then the folder password. The folder stays unlocked in Bareum until exit. If older drafts exist, set the folder password to migrate them on opening.
 
-On first use set a password of 13–128 characters including English uppercase and lowercase letters, a digit and an ASCII symbol. You can generate 24 random characters. Save it securely before continuing. Enter it again on the next launch. Change password requires the current password. Password reset requires advance email verification and the original lock data.
+The portable app encrypts work in the work folder next to the executable or Bareum.app. Keep both work and Bareum-Recovery at the original drive and path. The operating system can see the encrypted files. The web app uses browser site storage. Use Autosave and recovery → work to open saved files or export an unprotected external copy.
 
-New internal recovery copies are encrypted. Older copies, source documents, exports and folder mirrors are unchanged. Keep the original browser profile and site data for web access. On USB, keep Bareum-Recovery and its hidden files on the original volume and path. Use the same OS family on another computer. Volume identifiers can vary. Export important work separately. The application cannot prevent copying at the operating system level.
+The code only resets the program password. Losing the folder password, or both the program password and recovery code, prevents access to saved work. Reset requires a warning, a checkbox, typing RESET, and confirmation. It deletes local work, saved files, settings and credentials. External documents, manually copied files, exports and other devices remain. Reset does not promise physical erasure.
 
 Save any current work. Extract the complete ZIP to a new writable folder on your computer or USB drive. The editor and sound bank are embedded. To resume unlocked work from 5.2.5 or earlier, close the old version, back up Bareum-Recovery and copy the folder next to the new executable before first launch.
 
@@ -42,7 +42,7 @@ Resume from a selected time in a fresh window. A dialog about a previous HWP dra
 
 If a local font prompt appears, choose whether to allow local font detection. You can continue with substitute fonts. Check layout and pagination before printing.
 
-The portable edition writes to Bareum-Recovery beside the new launcher. Take the original drive, keep the path unchanged and use the same OS family. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. New internal recovery copies are encrypted. Each workspace updates one automatic copy. Manual copies, other sessions and recording parts require manual cleanup. Close all editing windows and wait a few seconds before safely ejecting your USB drive.
+The portable edition writes to work beside the new launcher. Take the original drive, keep the path unchanged and use the same OS family. On a web deployment copies remain in this browser, profile and site only. Clearing data can erase them. Use your own trusted device. New internal recovery copies are encrypted. Each workspace updates one automatic copy. Manual copies, other sessions and recording parts require manual cleanup. Close all editing windows and wait a few seconds before safely ejecting your USB drive.
 
 The most recent keystrokes, active cell edits, transient dialog values, undo history and rendering progress may be missing. No new write can be made after power is lost. Background tabs, battery saving and slow drives may delay saves. Workspace file data is limited to 430 MB or 2,500 items. The PDF copy limit is 90 MiB. Source format limits still apply. Screen capture chunks are separate. An interrupted recording may be truncated or unplayable. If a warning appears or space runs low, save to a different drive.
 
