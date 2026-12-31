@@ -1,4 +1,4 @@
-# Bareum 5.2.8 source guide
+# Bareum 5.2.9 source guide
 
 The office and base folders contain selected upstream integration sources. The changes used by the packaged editor are in build, including the recovery extension and the version-specific transformation of 5.1 assets. Legacy verification code is retained for reference only. The public build does not launch automatic external verification. The local folder adapter is separate from the general recovery system.
 
@@ -86,8 +86,8 @@ The desktop launcher checks a volume identity, relative path and two small local
 Use bundle.py in the matching 5.2.5 release to export the old assets into an empty directory, then run upgrade526.py on that directory exactly once and bundle with this version. Keep the 526 directory beside the Go files. Verification uses disposable credentials and disposable directories. Never run tests on personal recovery folders. Password prompts do not protect an already unlocked session, exports, earlier plaintext snapshots or a compromised operating system. Files can still be moved or copied. Loss of the record, original storage identity, browser state or password may be permanent.
 
 
-## 5.2.8
+## 5.2.9
 
-Use bundle.py from 5.2.7 to export that release into a fresh directory. Run upgrade528.py once on that directory and bundle.py bundle with 5.2.8. The application uses separate program and work keys. Native wraps use Argon2id with independent salts and AES-256-GCM. Browser wraps use PBKDF2-SHA256 and AES-GCM with the prior device key. Only the program key is available from a saved recovery code. There is no delivery backend. A code is valid until it is replaced. A copy of a previous profile is outside this revocation boundary.
+Use bundle.py from 5.2.7 to export that release into a fresh directory. Run upgrade528.py once on that directory and bundle.py bundle with 5.2.9. The application uses separate program and work keys. Native wraps use Argon2id with independent salts and AES-256-GCM. Browser wraps use PBKDF2-SHA256 and AES-GCM with the prior device key. Only the program key is available from a saved recovery code. There is no delivery backend. A code is valid until it is replaced. A copy of a previous profile is outside this revocation boundary.
 
 The encrypted workspace is not a mounted volume. Folder names, file sizes and times can remain visible. Use a long independent folder passphrase. An attacker with a copy can try short PINs offline. Protect the machine and clipboard. Folder mirrors and explicit external exports are outside local reset. Keep backups of important work. If updating from 5.2.7, close other instances first. Preserve the two local folders and do not rename or move app-managed files. Never test resets on user data.

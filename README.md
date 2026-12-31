@@ -1,10 +1,14 @@
-# 바름글 · Bareum 5.2.8
+# 바름글 · Bareum 5.2.9
 
 [무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
 
-## 5.2.8 · 오프라인 복구와 work 폴더 잠금
+## 5.2.9 · 오프라인 복구와 work 폴더 잠금
+
+구버전에서 잠금 화면을 통과할 수 없다면 바름글을 종료하고 새 배포판을 별도 폴더에 압축 해제하세요. 기존 실행 파일만 새 버전으로 교체하세요. macOS에서는 Bareum.app을 교체합니다. 기존 Bareum-Recovery와 work는 삭제하거나 이동하지 마세요.
+
+구버전에서 복구 인증번호를 등록하기 전에 프로그램 암호를 잊었다면 잠금 화면의 ‘이전 암호 없이 새로 등록’을 누르세요. 새 이메일 등록과 암호 설정을 마치면 빈 작업 공간이 생깁니다. 이전 작업은 그대로 잠겨 있습니다. 예전 암호가 생각나면 시작 화면에서 ‘기존 작업 공간으로’를 선택하세요. 무설치판의 새 작업은 work/second에 저장합니다. 두 공간의 암호·인증번호·초기화는 서로 독립적입니다.
 
 처음 실행할 때 본인 이메일과 프로그램 암호를 입력하세요. 프로그램 암호는 영문 대문자·소문자, 숫자, 특수문자를 모두 포함한 13~128자입니다. 이메일은 이 작업 공간에서만 사용합니다. 주소 소유권을 확인하거나 메일을 보내지 않습니다. 기존 사용자라면 잠금 화면에서 ‘복구 이메일 등록’을 선택하고 현재 암호로 등록하세요.
 
@@ -17,6 +21,10 @@
 인증번호로 폴더 암호를 복구할 수 없습니다. 폴더 암호를 잃거나 프로그램 암호와 인증번호를 모두 잃으면 내부 작업을 복구할 수 없습니다. 초기화는 경고 확인 후 ‘초기화’를 입력하고 ‘모두 삭제하고 초기화’를 누르면 실행됩니다. 이 작업 공간의 설정·암호·자동저장본·보관 파일은 삭제됩니다. 원본, 외부로 따로 저장한 파일, 직접 복사한 파일과 다른 기기의 자료는 지우지 않습니다. 초기화는 물리적 저장장치의 완전 삭제를 보증하지 않습니다.
 
 ## Offline recovery and encrypted work
+
+Locked out of an older installation? Close Bareum, extract the latest edition separately and replace only the original executable or Bareum.app in place. Leave Bareum-Recovery and work untouched.
+
+If you forgot the old password before enrolling a recovery code, choose Register without the old password. Register an email and password for a separate empty workspace. Your original work stays locked. Select Go to original workspace if you remember the old password. Portable files for the new workspace use work/second. Passwords, recovery codes and resets are independent.
 
 Enter your own email and a 13–128 character password with uppercase and lowercase English letters, a digit and a symbol. The address is a local identifier only. No email is sent or verified. Upgrading users can select Register recovery email with the current password.
 
@@ -211,7 +219,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.8 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.9 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -219,10 +227,10 @@ Only for unprotected copies from 5.2.5 or earlier, back up the old `Bareum-Recov
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.8_lesson_ko.txt) · [English lesson](Bareum_5.2.8_lesson_en.txt) · [Español](Bareum_5.2.8_lesson_es.txt) · [Français](Bareum_5.2.8_lesson_fr.txt) · [Português](Bareum_5.2.8_lesson_pt.txt) · [Indonesia](Bareum_5.2.8_lesson_id.txt) · [Kiswahili](Bareum_5.2.8_lesson_sw.txt) · [हिन्दी](Bareum_5.2.8_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.9_lesson_ko.txt) · [English lesson](Bareum_5.2.9_lesson_en.txt) · [Español](Bareum_5.2.9_lesson_es.txt) · [Français](Bareum_5.2.9_lesson_fr.txt) · [Português](Bareum_5.2.9_lesson_pt.txt) · [Indonesia](Bareum_5.2.9_lesson_id.txt) · [Kiswahili](Bareum_5.2.9_lesson_sw.txt) · [हिन्दी](Bareum_5.2.9_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.8_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.9_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 

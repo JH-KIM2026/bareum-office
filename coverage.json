@@ -78,7 +78,7 @@
     ]
   },
   "startup": "30 seconds and two agreeing publication records for a new version",
-  "version": "5.2.8",
+  "version": "5.2.9",
   "editor": "05b839cac2b26592ce1087ea155aa23e9f7524bd69356ccc27973bf042e16bd8",
   "scope": "Chromium on Linux x64. Synthetic documents, local portable application and intercepted web build under the candidate CSP. See QA.md for test scope.",
   "guard": [
@@ -102,8 +102,8 @@
     "storage identity, record removal and content integrity",
     "encrypted internal autosave and password rotation on native and web"
   ],
-  "work528": {
-    "version": "5.2.8",
+  "work529": {
+    "version": "5.2.9",
     "offlineRecovery": [
       "email and local code",
       "same password",
@@ -120,6 +120,13 @@
       "5.2.7 Linux migration"
     ],
     "menuActions": 162,
-    "menuErrors": 0
+    "menuErrors": 0,
+    "legacyRegistration": [
+      "separate enrollment without old password",
+      "cancel and switch",
+      "independent credentials and autosaves",
+      "reset only selected workspace",
+      "original work reopened with original password"
+    ]
   }
 }

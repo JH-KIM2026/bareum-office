@@ -1,58 +1,58 @@
 {
-  "version": "5.2.8",
+  "version": "5.2.9",
   "edition": "local",
-  "terms": "5.2.8-20261231",
-  "editor": "bf5698b0ad1e8c48cd463afc7c3037d5fea1913d9da9e95290266f4edfec3d13",
+  "terms": "5.2.9-20261231",
+  "editor": "69a936aba42714330ffce2f78ce911b9e68bf802a8b36dca65e55e490a1bbb8a",
   "downloads": {
     "win64": {
       "platform": "Windows",
       "arch": "x64",
-      "name": "Bareum_v5.2.8_Local_Windows_x64.zip",
-      "size": 104619059,
-      "sha": "c8cf7d15f7b3ab7a227283c202b99695b5f4547e59e933d0e5dd2db2b98ababe",
-      "exeSha": "166d80c3f552ffa5bb7c90cacfcacf421e624eedd5108d1fbb1c84ca82d89279",
-      "patchSize": 23841983,
-      "patchSha": "83563bffc156f0e2ecc7816e646b99f8e39f7c97c58dae177258e28f1aec1419"
+      "name": "Bareum_v5.2.9_Local_Windows_x64.zip",
+      "size": 104633469,
+      "sha": "9e2249226c620ee36ee1c8c4b8b583982c582c65b71193c69ba8874c8b95af7b",
+      "exeSha": "de4e13490c6652e892505db9d78629118ae20b54b5fd39087e5d686d3922d9fc",
+      "patchSize": 23844650,
+      "patchSha": "2ba7fb2e97a979aaffcac3e93f00508f031caa0ca773e1ac4ac453e5655487c3"
     },
     "macarm": {
       "platform": "macOS",
       "arch": "Apple Silicon",
-      "name": "Bareum_v5.2.8_Local_macOS_Apple_Silicon.zip",
-      "size": 106289354,
-      "sha": "b933935269bba5a34a5ee81da316428230015e4e55a9f15ea5f9791a33d68f4c",
-      "exeSha": "3d3ee8ca31c838eda8a6a63d70a9826320726df6c3cc3001d5f7ecd13bb0da9d",
-      "patchSize": 25123377,
-      "patchSha": "496ae57dbbb2fb585c3bd855c4e1110752e2fe2c283705626bebc615645ed531"
+      "name": "Bareum_v5.2.9_Local_macOS_Apple_Silicon.zip",
+      "size": 106293140,
+      "sha": "280714967a89ba4120b5f9fd1ea36c7f8efb0db436443581a2ac8276add7c52d",
+      "exeSha": "ea67f1bf9014336eb7147148b6c6e24cadedb371088cc4c1333b1250d68d1f69",
+      "patchSize": 25126230,
+      "patchSha": "f22426bd26efb16fa5e454a3d9393791846575eb0253be88d5542461600a903e"
     },
     "macintel": {
       "platform": "macOS",
       "arch": "Intel",
-      "name": "Bareum_v5.2.8_Local_macOS_Intel.zip",
-      "size": 106234362,
-      "sha": "dbda9dcb4f93f9acba8f2e51d512bb0eb5dc526e49da2416861eab1618d8e2e7",
-      "exeSha": "978856385c8779d046560dd33e637db482b2b063eb11224f1d7e482cd28be342",
-      "patchSize": 24696961,
-      "patchSha": "edb9e4e12101b6fbe8eca21c260957c425a66d96b0574dfc1bcbcb32d291ab58"
+      "name": "Bareum_v5.2.9_Local_macOS_Intel.zip",
+      "size": 106242242,
+      "sha": "35d62748c2df2fa9d65130c92e99b31e37e824f0616c91789670fdb3622aa58e",
+      "exeSha": "146cc9e501377b69492a528eb38e50f8fa2f62e0a9d64d9f7508c60065f65ae4",
+      "patchSize": 24701835,
+      "patchSha": "cf509ba06347aa8afdb2462882eca80fd36f4bd70549e83737a30333c12cf3ab"
     },
     "linux64": {
       "platform": "Linux",
       "arch": "x64",
-      "name": "Bareum_v5.2.8_Local_Linux_x64.zip",
-      "size": 103895246,
-      "sha": "7f3c58d12c66b015120c2cd87195b8ac207b063c5906eac71924f4566b156878",
-      "exeSha": "1f7f9d564ed4d56b36cad980490b179d646ffaa300e38f175849909417b42652",
-      "patchSize": 23564458,
-      "patchSha": "a09275efdda760a4486559a52c8bff2aa92114dabf073dcb2521d3a79232b05e"
+      "name": "Bareum_v5.2.9_Local_Linux_x64.zip",
+      "size": 103907096,
+      "sha": "f58a14cf9f7e811b640c60b92fd36651d8bc7c4ab552319c1c38a27c1852f907",
+      "exeSha": "6f07c18b79d4517ac119a782368733685adff63aad05477eb56fbf2c601f03e4",
+      "patchSize": 23570650,
+      "patchSha": "7e00972efabf6647a7dde236c53b92c17031992d9c3fa7fd319bf94407643af5"
     },
     "linuxarm": {
       "platform": "Linux",
       "arch": "ARM64",
-      "name": "Bareum_v5.2.8_Local_Linux_ARM64.zip",
-      "size": 103248084,
-      "sha": "1358dd60dfecb6bd422ca4643ecc319792bacdd83920f00d1dd75905188adebd",
-      "exeSha": "c7149b4d4961d3e34a1f5afd95d903ad46cf2230d8edbe2a8ee4ae4141ae2137",
-      "patchSize": 23212065,
-      "patchSha": "500aca49556975ace0878723acb567d4892f7843b43466350af7e9031cd0042a"
+      "name": "Bareum_v5.2.9_Local_Linux_ARM64.zip",
+      "size": 103251742,
+      "sha": "61c02198823b08abdbc4338daeba9eecee075ced853b1f863e048adf4227eade",
+      "exeSha": "e861e9ed1e333a81ae4429eea767d6a703f4029bcb8f95df9163f0005e959253",
+      "patchSize": 23216955,
+      "patchSha": "f87937dc2923348e131672a6cd41709a5b8e35dfb20feb58f48f97d6d614f91a"
     }
   },
   "previous": "5.2.7"
