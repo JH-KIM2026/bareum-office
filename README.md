@@ -4,6 +4,16 @@
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
 
+## [바름 워키토키 WR–160 · 1.1](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
+
+웹판과 USB판에서 워키토키 창을 닫고 다시 열면 적용됩니다. 바름글 5.2.9 실행 파일은 그대로 사용하세요.
+
+- **혼자 확인할 때** ‘누르고 말하기’를 길게 누릅니다. 처음에 마이크 권한을 요청하면 허용하고 다시 누르세요. 민트색 **MIC**가 켜지면 입력 크기를 확인할 수 있습니다. 소리와 자막은 전송되지 않습니다.
+- **상대와 말할 때** 접속하고 같은 가상 채널의 연락처나 그룹을 선택합니다. 버튼 또는 스페이스바를 눌러 주황색 **TX**가 켜진 뒤 말하세요. 손을 떼면 마이크가 꺼집니다. 한 번에 최대 45초입니다.
+- 누를 때와 놓을 때 서로 다른 짧은 효과음이 들립니다. 무전기의 VOL과 음소거 설정을 따릅니다. 이 서비스의 채널은 인터넷 전용입니다.
+
+**[Walkie Talkie 1.1](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=en)** · Reopen the radio in either edition. Allow microphone access if asked, then hold again. Mint **MIC** checks your input locally. To talk, select an online contact or group on your virtual channel and wait for orange **TX**. Release to stop. Volume and mute also control both switch sounds.
+
 ## 5.2.9 · 오프라인 복구와 work 폴더 잠금
 
 구버전에서 잠금 화면을 통과할 수 없다면 바름글을 종료하고 새 배포판을 별도 폴더에 압축 해제하세요. 기존 실행 파일만 새 버전으로 교체하세요. macOS에서는 Bareum.app을 교체합니다. 기존 Bareum-Recovery와 work는 삭제하거나 이동하지 마세요.
