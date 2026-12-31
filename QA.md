@@ -1,4 +1,4 @@
-# 바름글 5.2.8 검사 기록
+# 바름글 5.2.9 검사 기록
 
 2026년 12월 31일 · [운영체제별 자동 검사](https://github.com/JH-KIM2026/bareum-office/actions)
 
@@ -13,6 +13,10 @@ Linux x64 무설치판과 배포용 웹 편집기에서 각각 임시 사용자�
 - 초기화 취소 후 자료가 유지됐습니다. 확인란과 지정 문구로 승인하자 내부 자료가 삭제되고 첫 설정으로 돌아갔습니다. 무설치판 work에 따로 넣어 둔 일반 파일은 유지됐습니다.
 - Linux에서 5.2.7로 만든 시험용 자동저장본을 새 버전에서 열고 새 폴더 암호로 이전했습니다.
 
+## 구버전 암호를 잊은 경우
+
+5.2.7에서 만든 시험용 계정에 복구 인증번호가 없는 상태로 시작했습니다. Linux x64와 격리한 웹판 모두에서 새 등록을 취소하고 원래 화면으로 돌아온 뒤, 이전 암호 없이 별도 공간을 만들었습니다. 기존 문서는 나타나지 않았습니다. 다른 암호로 새 문서를 저장하고 재실행 후 자동저장본이 분리됐는지 확인했습니다. 새 공간을 초기화해도 기존 공간에 예전 암호로 다시 들어가 원래 문서를 열 수 있었습니다. 검사 코드는 qa/register529.py에 있습니다.
+
 ## 편집기와 업데이트
 
 8개 도구의 메뉴를 162회 실행했습니다. 자동 검사 중 잡힌 예외는 0건입니다. Windows x64, macOS Apple Silicon과 Intel, Linux x64와 ARM64용 파일을 만들고 5.2.7에 업데이트를 적용해 재구성한 실행 파일을 각 배포 파일과 대조했습니다. 서버에서 제공할 파일도 조각을 합쳐 해시를 확인했습니다.
@@ -21,4 +25,4 @@ Linux x64 무설치판과 배포용 웹 편집기에서 각각 임시 사용자�
 
 ## Reproducing the checks
 
-Use disposable folders and profiles. The reset test erases its own test workspace. See qa/work528.py, qa/migrate528.py, qa/rebuild528.py and build/folder_test.go in the source selection. The menu run exercised 162 actions on eight tools. Checks covered Linux x64 and an isolated Chromium session with the web assets and site policy. All five patches were reconstructed and compared to their target binaries. Physical USB transfers, real power failures and full fidelity across file types were outside this run. Earlier regression records in coverage.json describe previous runs. See work528 for this release.
+Use disposable folders and profiles. The reset test erases its own test workspace. See qa/work528.py, qa/migrate528.py, qa/rebuild529.py and build/folder_test.go in the source selection. The menu run exercised 162 actions on eight tools. Checks covered Linux x64 and an isolated Chromium session with the web assets and site policy. All five patches were reconstructed and compared to their target binaries. Physical USB transfers, real power failures and full fidelity across file types were outside this run. Earlier regression records in coverage.json describe previous runs. See work529 for this release.

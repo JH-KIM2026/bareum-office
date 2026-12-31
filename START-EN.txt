@@ -1,4 +1,8 @@
-﻿Bareum 5.2.8  |  Portable edition  |  2026-12-31
+﻿Bareum 5.2.9  |  Portable edition  |  2026-12-31
+
+Locked out of an older installation? Close Bareum, extract the latest edition separately and replace only the original executable or Bareum.app in place. Leave Bareum-Recovery and work untouched.
+
+If you forgot the old password before enrolling a recovery code, choose Register without the old password. Register an email and password for a separate empty workspace. Your original work stays locked. Select Go to original workspace if you remember the old password. Portable files for the new workspace use work/second. Passwords, recovery codes and resets are independent.
 
 Enter your own email and a 13–128 character password with uppercase and lowercase English letters, a digit and a symbol. The address is a local identifier only. No email is sent or verified. Upgrading users can select Register recovery email with the current password.
 
