@@ -4,6 +4,32 @@
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
 
+## [바름 워키토키 WR–160 · 1.2](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
+
+바름글 5.2.9 웹판과 USB판이 같은 교신 화면을 사용합니다. 워키토키 창을 닫았다가 열면 새 메뉴가 보입니다.
+
+### WORLD · 인터넷 공개 채널
+
+이름과 언어를 설정하고 전체 공개로 접속하세요. **WORLD**에서 채널을 골라 **공개 채널 입장**을 누르세요. CH 001은 세계 만남, CH 002는 한국어, CH 003은 영어입니다. 다이얼 또는 CH 입력란에서 1~160을 선택할 수 있습니다.
+
+- 한 채널에 최대 8명이 함께합니다. 한 번에 한 명이 말합니다. 첫 참여자라면 다른 사람의 입장을 기다려 주세요.
+- 이름, 언어, 짧은 식별번호와 교신 내용은 채널 참여자에게 공개됩니다. 상대가 녹음하거나 복사할 수 있으니 개인정보는 공유하지 마세요.
+- 채널을 바꾸거나 다른 모드를 선택하면 공개 채널에서 나옵니다. 재접속할 때 직접 다시 입장하세요. 화면의 MHz는 가상 표시입니다.
+
+### FRN · PC용 시험판
+
+바름워키토키에서 FRN DE 공개 목록을 검색하고 중계 장비가 표시된 채널을 찾을 수 있습니다. 아래에서 운영체제에 맞는 바름 FRN을 받아 압축을 풀고 실행하세요. 설치 없이 기본 브라우저에 내 PC 전용 창이 열립니다. **FRN DE 목록**에서 채널을 고르거나 주소를 붙여넣으세요.
+
+[Windows x64](Bareum_FRN_1.2.0_Windows_x64.zip) · [macOS · Apple Silicon](Bareum_FRN_1.2.0_macOS_Apple_Silicon.zip) · [macOS · Intel](Bareum_FRN_1.2.0_macOS_Intel.zip) · [Linux x64](Bareum_FRN_1.2.0_Linux_x64.zip) · [Linux ARM64](Bareum_FRN_1.2.0_Linux_ARM64.zip) · [SHA-256](Bareum_FRN_1.2.0_SHA256SUMS.txt)
+
+- **별도 FRN 계정이 필요합니다.** [FRN 계정 안내](https://freeradionetwork.de/frn_client.html)를 확인하세요. 해당 시스템에서 발급한 FRN 전용 암호를 쓰세요. 바름글 암호는 사용하지 마세요.
+- [기존 FRN 접속 방식](https://freeradionetwork.de/important-security-note.html)은 접속 정보와 음성을 평문으로 전달할 수 있습니다. 신뢰하는 서버와 네트워크만 사용하세요. 바름글 서버는 FRN 로그인 정보를 받지 않습니다.
+- 수신 전용으로 시작합니다. GW는 중계 장비를 뜻합니다. 채널이 무전기에 연결되면 음성이 실제 전파로 나갈 수 있습니다. 해당 지역과 서버에서 송신이 허용된 경우에만 직접 송신을 켜세요. WORLD와 FRN은 서로 자동 중계되지 않습니다.
+- 코드 서명과 macOS 공증을 하지 않은 시험판으로 운영체제가 실행을 제한할 수 있습니다. 실제 FRN 계정 교신은 미검증 상태입니다. 비상 통신용으로 사용하지 마세요.
+- **HAM**은 [EchoLink Web](https://webapp.echolink.org/)으로 연결합니다. 개별 호출부호 인증과 교신은 공식 사이트에서 진행합니다.
+
+**[Walkie Talkie 1.2](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=en)** · Join WORLD explicitly for internet voice and text with up to eight participants on each of 160 channels. Switch channels to leave. The separate portable FRN test client opens on this computer and starts in receive-only mode. Classic FRN can send login details and audio unencrypted. Use a dedicated FRN credential on trusted networks and servers. Radio gateways can retransmit your voice. Transmit only where permitted. These unsigned builds have not been validated on live FRN accounts. HAM opens the external EchoLink Web service.
+
 ## [바름 워키토키 WR–160 · 1.1](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
 
 웹판과 USB판에서 워키토키 창을 닫고 다시 열면 적용됩니다. 바름글 5.2.9 실행 파일은 그대로 사용하세요.
