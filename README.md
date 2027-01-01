@@ -4,6 +4,18 @@
 
 가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
 
+## [바름글 AI 통합판 · BA SGPU Office 2.0.0](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#sgpu)
+
+**[Windows x64 · 기본 모델 포함 · 503 MB](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/Bareum_v5.2.9_SGPU_2.0.0_Windows_x64_CPU.zip)** · [모델 별도 5종](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [개발용 SDK](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/BA_SGPU_Office_v2.0.0_SDK.zip) · [SHA-256](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/BA_SGPU_2.0.0_SHA256SUMS.txt)
+
+1. 새 폴더에 ZIP 전체를 풀고 **Bareum-Windows.exe**를 실행하세요. USB에 옮길 때는 Qwen3-0.6B-Q4_K_M.gguf도 실행 파일과 함께 두세요. 기존 work와 Bareum-Recovery 폴더는 그대로 보관하세요.
+2. **AI 도우미**에서 **바름AI · 내 PC**를 선택하고 첫 질문을 보내세요. **새 글 쓰기**에서는 초안을 수정할 수 있습니다. **작업에 반영**을 누르면 바름글 문서 끝에 추가됩니다. 이름, 날짜, 금액과 사실관계를 확인한 후 저장하세요.
+3. 웹 편집기와 모델 별도판에서는 기본 모델을 한 번 받아 **모델 파일 열기**로 불러오세요. 문서 분석은 별도 모델 없이 사용할 수 있습니다.
+
+바름글 5.2.9의 선택형 배포본입니다. 기존 일반판과 자동 업데이트 대상을 유지합니다. AI 대화와 초안 생성은 wllama와 llama.cpp를 통해 사용자 PC의 CPU에서 실행합니다. 인터넷과 외부 AI API 키 없이 생성할 수 있습니다. 업데이트 확인, 워키토키, 외부 AI 선택 등은 별도 온라인 기능입니다. Windows 실기 실행 검증은 남아 있습니다.
+
+**[Bareum AI bundle for Windows x64](https://bareum-global.pirstpark.chatgpt.site/?lang=en#sgpu)** includes the Qwen3 0.6B model for offline CPU chat and writing. Extract all files into a new folder and open Bareum-Windows.exe. Choose AI tools and Bareum AI · CPU. Review generated facts before applying drafts. Web and smaller USB downloads use a separate GGUF file. [Test scope](QA.md).
+
 ## [바름 워키토키 WR–160 · 1.2](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
 
 바름글 5.2.9 웹판과 USB판이 같은 교신 화면을 사용합니다. 워키토키 창을 닫았다가 열면 새 메뉴가 보입니다.
