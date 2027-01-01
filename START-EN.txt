@@ -1,4 +1,8 @@
-﻿Bareum 5.2.9  |  Portable edition  |  2026-12-31
+﻿Bareum 5.2.10 · 2027-01-01
+Existing users can approve the startup update. The editor checks for an existing Qwen3 model and downloads it once if missing (397 MB, resumable). After setup, chats and drafting run locally. Review generated text.
+Open Learning tools below Walkie Talkie for Code Toolbox or Mind Map. Tool interiors are primarily in Korean. Run only trusted projects. Separate drafts and exports are stored in work. Keep the entire portable folder together.
+
+Bareum 5.2.10  |  Portable edition  |  2026-12-31
 
 Locked out of an older installation? Close Bareum, extract the latest edition separately and replace only the original executable or Bareum.app in place. Leave Bareum-Recovery and work untouched.
 

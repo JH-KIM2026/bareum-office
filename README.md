@@ -1,50 +1,25 @@
-# 바름글 · Bareum 5.2.9
+# 바름글 · Bareum 5.2.10
 
-[무료 USB판 받기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [웹에서 열기](https://bareum-global.pirstpark.chatgpt.site/?lang=ko) · [Download for offline use](https://bareum-global.pirstpark.chatgpt.site/?lang=en#usb) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/?lang=en)
+[웹 편집기](https://bareum-global.pirstpark.chatgpt.site/editor.html?lang=ko) · [USB판 5종](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [Release](https://github.com/JH-KIM2026/bareum-office/releases/tag/v5.2.10)
 
-가정과 학교에서 무료로 쓰는 한국어·영어 편집기입니다. 문서의 글자와 표를 연결하고 작업 묶음에 여러 종류의 파일을 보관하세요.
+## 기존 사용자의 업데이트
 
-## [바름글 AI 통합판 · BA SGPU Office 2.0.0](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#sgpu)
+온라인에서 바름글 5.2.9를 실행하고 잠금을 풀어 편집기를 여세요. 복구 등 다른 창을 닫고 잠시 기다린 뒤 **지금 업데이트**를 누르세요. 다음 실행 때 다시 확인하려면 **나중에**를 선택하세요. 새 실행 파일을 확인하고 이전 실행 파일과 복구본을 보관합니다. 업데이트 중에는 USB를 분리하지 마세요.
 
-**[Windows x64 · 기본 모델 포함 · 503 MB](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/Bareum_v5.2.9_SGPU_2.0.0_Windows_x64_CPU.zip)** · [모델 별도 5종](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [개발용 SDK](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/BA_SGPU_Office_v2.0.0_SDK.zip) · [SHA-256](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.9/BA_SGPU_2.0.0_SHA256SUMS.txt)
+- **바름AI · 내 PC**에서 대화와 글쓰기를 지원합니다. 휴대용 프로그램은 기본 Qwen3 0.6B 모델을 한 번 자동으로 준비합니다. 약 397 MB의 추가 공간과 인터넷 연결이 필요합니다. 기존 모델은 재사용하고, 다운로드가 끊기면 검증한 조각부터 이어받습니다. 웹은 첫 요청 때 모델을 가져오며 브라우저의 저장 여건에 따라 다시 받을 수 있습니다. 답변 내용과 숫자를 확인하세요.
+- **바름워키토키 → 바로 아래 교육활용자료**를 열면 코딩툴박스와 마인드맵이 나옵니다. 코드 실행 전 출처를 확인하세요. 코딩툴박스의 공통 허브에서 여러 값 시험을 하고 성공한 결과를 문서로 전달할 수 있습니다. 마인드맵에서 실행 보드와 오늘 할 일을 열거나, 지도 개요를 문서에 넣을 수 있습니다.
+- **work**에는 교육 도구별로 마지막 편집 상태와 명시적으로 저장한 파일이 보관됩니다. 이동 시 프로그램과 work, Bareum-Recovery, Bareum-AI 폴더를 함께 유지하세요. 암호를 잊거나 초기화하면 자료를 잃을 수 있습니다.
+- [Windows x64 모델 동봉판 · 504 MB](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.10/Bareum_v5.2.10_SGPU_2.0.0_Windows_x64_CPU.zip)으로 처음부터 오프라인으로 작업할 수도 있습니다.
 
-1. 새 폴더에 ZIP 전체를 풀고 **Bareum-Windows.exe**를 실행하세요. USB에 옮길 때는 Qwen3-0.6B-Q4_K_M.gguf도 실행 파일과 함께 두세요. 기존 work와 Bareum-Recovery 폴더는 그대로 보관하세요.
-2. **AI 도우미**에서 **바름AI · 내 PC**를 선택하고 첫 질문을 보내세요. **새 글 쓰기**에서는 초안을 수정할 수 있습니다. **작업에 반영**을 누르면 바름글 문서 끝에 추가됩니다. 이름, 날짜, 금액과 사실관계를 확인한 후 저장하세요.
-3. 웹 편집기와 모델 별도판에서는 기본 모델을 한 번 받아 **모델 파일 열기**로 불러오세요. 문서 분석은 별도 모델 없이 사용할 수 있습니다.
+## Existing users
 
-바름글 5.2.9의 선택형 배포본입니다. 기존 일반판과 자동 업데이트 대상을 유지합니다. AI 대화와 초안 생성은 wllama와 llama.cpp를 통해 사용자 PC의 CPU에서 실행합니다. 인터넷과 외부 AI API 키 없이 생성할 수 있습니다. 업데이트 확인, 워키토키, 외부 AI 선택 등은 별도 온라인 기능입니다. Windows 실기 실행 검증은 남아 있습니다.
+Launch 5.2.9 online, unlock the editor, dismiss any other dialogs and choose **Update now**. Choosing Later defers the offer until the next launch. All five portable builds include BA SGPU 2.0.0. They reuse verified weights or fetch the 397 MB Qwen3 0.6B model once. Model setup can resume after interruption. The web editor loads weights on first chat. Review generated output before applying it.
 
-**[Bareum AI bundle for Windows x64](https://bareum-global.pirstpark.chatgpt.site/?lang=en#sgpu)** includes the Qwen3 0.6B model for offline CPU chat and writing. Extract all files into a new folder and open Bareum-Windows.exe. Choose AI tools and Bareum AI · CPU. Review generated facts before applying drafts. Web and smaller USB downloads use a separate GGUF file. [Test scope](QA.md).
-
-## [바름 워키토키 WR–160 · 1.2](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
-
-바름글 5.2.9 웹판과 USB판이 같은 교신 화면을 사용합니다. 워키토키 창을 닫았다가 열면 새 메뉴가 보입니다.
-
-### WORLD · 인터넷 공개 채널
-
-이름과 언어를 설정하고 전체 공개로 접속하세요. **WORLD**에서 채널을 골라 **공개 채널 입장**을 누르세요. CH 001은 세계 만남, CH 002는 한국어, CH 003은 영어입니다. 다이얼 또는 CH 입력란에서 1~160을 선택할 수 있습니다.
-
-- 한 채널에 최대 8명이 함께합니다. 한 번에 한 명이 말합니다. 첫 참여자라면 다른 사람의 입장을 기다려 주세요.
-- 이름, 언어, 짧은 식별번호와 교신 내용은 채널 참여자에게 공개됩니다. 상대가 녹음하거나 복사할 수 있으니 개인정보는 공유하지 마세요.
-- 채널을 바꾸거나 다른 모드를 선택하면 공개 채널에서 나옵니다. 재접속할 때 직접 다시 입장하세요. 화면의 MHz는 가상 표시입니다.
-
-### FRN · PC용 시험판
-
-바름워키토키에서 FRN DE 공개 목록을 검색하고 중계 장비가 표시된 채널을 찾을 수 있습니다. 아래에서 운영체제에 맞는 바름 FRN을 받아 압축을 풀고 실행하세요. 설치 없이 기본 브라우저에 내 PC 전용 창이 열립니다. **FRN DE 목록**에서 채널을 고르거나 주소를 붙여넣으세요.
-
-[Windows x64](Bareum_FRN_1.2.0_Windows_x64.zip) · [macOS · Apple Silicon](Bareum_FRN_1.2.0_macOS_Apple_Silicon.zip) · [macOS · Intel](Bareum_FRN_1.2.0_macOS_Intel.zip) · [Linux x64](Bareum_FRN_1.2.0_Linux_x64.zip) · [Linux ARM64](Bareum_FRN_1.2.0_Linux_ARM64.zip) · [SHA-256](Bareum_FRN_1.2.0_SHA256SUMS.txt)
-
-- **별도 FRN 계정이 필요합니다.** [FRN 계정 안내](https://freeradionetwork.de/frn_client.html)를 확인하세요. 해당 시스템에서 발급한 FRN 전용 암호를 쓰세요. 바름글 암호는 사용하지 마세요.
-- [기존 FRN 접속 방식](https://freeradionetwork.de/important-security-note.html)은 접속 정보와 음성을 평문으로 전달할 수 있습니다. 신뢰하는 서버와 네트워크만 사용하세요. 바름글 서버는 FRN 로그인 정보를 받지 않습니다.
-- 수신 전용으로 시작합니다. GW는 중계 장비를 뜻합니다. 채널이 무전기에 연결되면 음성이 실제 전파로 나갈 수 있습니다. 해당 지역과 서버에서 송신이 허용된 경우에만 직접 송신을 켜세요. WORLD와 FRN은 서로 자동 중계되지 않습니다.
-- 코드 서명과 macOS 공증을 하지 않은 시험판으로 운영체제가 실행을 제한할 수 있습니다. 실제 FRN 계정 교신은 미검증 상태입니다. 비상 통신용으로 사용하지 마세요.
-- **HAM**은 [EchoLink Web](https://webapp.echolink.org/)으로 연결합니다. 개별 호출부호 인증과 교신은 공식 사이트에서 진행합니다.
-
-**[Walkie Talkie 1.2](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=en)** · Join WORLD explicitly for internet voice and text with up to eight participants on each of 160 channels. Switch channels to leave. The separate portable FRN test client opens on this computer and starts in receive-only mode. Classic FRN can send login details and audio unencrypted. Use a dedicated FRN credential on trusted networks and servers. Radio gateways can retransmit your voice. Transmit only where permitted. These unsigned builds have not been validated on live FRN accounts. HAM opens the external EchoLink Web service.
+Open **Learning tools** below Walkie Talkie. Code Toolbox supports batch checks and transfer to a document. Mind Map provides a task board, a daily view and outline insertion. Both tools currently use Korean for the main controls and store drafts in work. Run only trusted code. This integration uses local projects. It does not connect to a Branchly collaboration server.
 
 ## [바름 워키토키 WR–160 · 1.1](https://bareum-global.pirstpark.chatgpt.site/radio/walkie.html?lang=ko)
 
-웹판과 USB판에서 워키토키 창을 닫고 다시 열면 적용됩니다. 바름글 5.2.9 실행 파일은 그대로 사용하세요.
+웹판과 USB판에서 워키토키 창을 닫고 다시 열면 적용됩니다. 기존 실행 파일은 그대로 사용하세요.
 
 - **혼자 확인할 때** ‘누르고 말하기’를 길게 누릅니다. 처음에 마이크 권한을 요청하면 허용하고 다시 누르세요. 민트색 **MIC**가 켜지면 입력 크기를 확인할 수 있습니다. 소리와 자막은 전송되지 않습니다.
 - **상대와 말할 때** 접속하고 같은 가상 채널의 연락처나 그룹을 선택합니다. 버튼 또는 스페이스바를 눌러 주황색 **TX**가 켜진 뒤 말하세요. 손을 떼면 마이크가 꺼집니다. 한 번에 최대 45초입니다.
@@ -267,7 +242,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.9 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.10 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -275,10 +250,10 @@ Only for unprotected copies from 5.2.5 or earlier, back up the old `Bareum-Recov
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.9_lesson_ko.txt) · [English lesson](Bareum_5.2.9_lesson_en.txt) · [Español](Bareum_5.2.9_lesson_es.txt) · [Français](Bareum_5.2.9_lesson_fr.txt) · [Português](Bareum_5.2.9_lesson_pt.txt) · [Indonesia](Bareum_5.2.9_lesson_id.txt) · [Kiswahili](Bareum_5.2.9_lesson_sw.txt) · [हिन्दी](Bareum_5.2.9_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.10_lesson_ko.txt) · [English lesson](Bareum_5.2.10_lesson_en.txt) · [Español](Bareum_5.2.10_lesson_es.txt) · [Français](Bareum_5.2.10_lesson_fr.txt) · [Português](Bareum_5.2.10_lesson_pt.txt) · [Indonesia](Bareum_5.2.10_lesson_id.txt) · [Kiswahili](Bareum_5.2.10_lesson_sw.txt) · [हिन्दी](Bareum_5.2.10_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.9_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.10_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
 
