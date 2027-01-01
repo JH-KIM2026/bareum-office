@@ -1,19 +1,27 @@
-# 바름글 · Bareum 5.2.10
+# 바름글 · Bareum 5.2.11
 
-[웹 편집기](https://bareum-global.pirstpark.chatgpt.site/editor.html?lang=ko) · [USB판 5종](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [Release](https://github.com/JH-KIM2026/bareum-office/releases/tag/v5.2.10)
+[웹 편집기](https://bareum-global.pirstpark.chatgpt.site/editor.html?lang=ko) · [USB판 5종](https://bareum-global.pirstpark.chatgpt.site/?lang=ko#usb) · [Release](https://github.com/JH-KIM2026/bareum-office/releases/tag/v5.2.11)
+
+## 휴대폰으로 사용하기 · Bareum Mobile
+
+[**모바일판 바로 열기**](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=ko) · [**Open in English**](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=en) · [설치 및 저장 안내 · Mobile guide](MOBILE.md)
+
+Android는 브라우저 메뉴, iPhone은 Safari 공유 메뉴에서 홈 화면에 추가하세요. 하단 탭으로 편집기를 바꾸고 상단 폴더로 파일을 엽니다. 저장한 문서는 이 브라우저의 work에 보관됩니다. 기기 변경 전에는 **work 보관함 → 외부로 저장**을 이용하세요.
+
+Open the web app and add it to the home screen. Work stays local to this browser. Export important copies before you change device or clear data.
 
 ## 기존 사용자의 업데이트
 
-온라인에서 바름글 5.2.9를 실행하고 잠금을 풀어 편집기를 여세요. 복구 등 다른 창을 닫고 잠시 기다린 뒤 **지금 업데이트**를 누르세요. 다음 실행 때 다시 확인하려면 **나중에**를 선택하세요. 새 실행 파일을 확인하고 이전 실행 파일과 복구본을 보관합니다. 업데이트 중에는 USB를 분리하지 마세요.
+온라인에서 5.2.10 등 기존 버전을 실행하고 잠금을 풀어 편집기를 여세요. 복구 등 다른 창을 닫고 잠시 기다린 뒤 **지금 업데이트**를 누르세요. 다음 실행 때 다시 확인하려면 **나중에**를 선택하세요. 새 실행 파일을 확인하고 이전 실행 파일과 복구본을 보관합니다. 업데이트 중에는 USB를 분리하지 마세요.
 
 - **바름AI · 내 PC**에서 대화와 글쓰기를 지원합니다. 휴대용 프로그램은 기본 Qwen3 0.6B 모델을 한 번 자동으로 준비합니다. 약 397 MB의 추가 공간과 인터넷 연결이 필요합니다. 기존 모델은 재사용하고, 다운로드가 끊기면 검증한 조각부터 이어받습니다. 웹은 첫 요청 때 모델을 가져오며 브라우저의 저장 여건에 따라 다시 받을 수 있습니다. 답변 내용과 숫자를 확인하세요.
 - **바름워키토키 → 바로 아래 교육활용자료**를 열면 코딩툴박스와 마인드맵이 나옵니다. 코드 실행 전 출처를 확인하세요. 코딩툴박스의 공통 허브에서 여러 값 시험을 하고 성공한 결과를 문서로 전달할 수 있습니다. 마인드맵에서 실행 보드와 오늘 할 일을 열거나, 지도 개요를 문서에 넣을 수 있습니다.
 - **work**에는 교육 도구별로 마지막 편집 상태와 명시적으로 저장한 파일이 보관됩니다. 이동 시 프로그램과 work, Bareum-Recovery, Bareum-AI 폴더를 함께 유지하세요. 암호를 잊거나 초기화하면 자료를 잃을 수 있습니다.
-- [Windows x64 모델 동봉판 · 504 MB](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.10/Bareum_v5.2.10_SGPU_2.0.0_Windows_x64_CPU.zip)으로 처음부터 오프라인으로 작업할 수도 있습니다.
+- [Windows x64 모델 동봉판 · 504 MB](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.11/Bareum_v5.2.11_SGPU_2.0.0_Windows_x64_CPU.zip)으로 처음부터 오프라인으로 작업할 수도 있습니다.
 
 ## Existing users
 
-Launch 5.2.9 online, unlock the editor, dismiss any other dialogs and choose **Update now**. Choosing Later defers the offer until the next launch. All five portable builds include BA SGPU 2.0.0. They reuse verified weights or fetch the 397 MB Qwen3 0.6B model once. Model setup can resume after interruption. The web editor loads weights on first chat. Review generated output before applying it.
+Launch 5.2.10 or an earlier supported version online, unlock the editor, dismiss any other dialogs and choose **Update now**. Choosing Later defers the offer until the next launch. All five portable builds include BA SGPU 2.0.0. They reuse verified weights or fetch the 397 MB Qwen3 0.6B model once. Model setup can resume after interruption. The web editor loads weights on first chat. Review generated output before applying it.
 
 Open **Learning tools** below Walkie Talkie. Code Toolbox supports batch checks and transfer to a document. Mind Map provides a task board, a daily view and outline insertion. Both tools currently use Korean for the main controls and store drafts in work. Run only trusted code. This integration uses local projects. It does not connect to a Branchly collaboration server.
 
@@ -242,7 +250,7 @@ Linux — Choose Add to app menu or Create desktop shortcut. On desktops without
 
 Shortcuts belong to this computer. Recreate them when the folder or drive letter changes. Existing items are never overwritten. Keep the USB attached during use.
 
-**Coming from 5.1.2 or earlier?** Download 5.2.10 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
+**Coming from 5.1.2 or earlier?** Download 5.2.11 once. Since 5.1.3, the portable edition checks GitHub on launch. A newer matching release on the official site prompts you to choose **Update now** or **Later**. The application verifies a platform-specific package, saves a recovery copy, backs up the previous executable and opens the new version. Choose the newest recovery copy to resume. Keep the drive connected until completion. No manual update button or separate installer is needed. Editing works offline. The .bup files are intended for the app. Do not run them yourself.
 
 Download the ZIP for your platform and extract the entire folder to a writable drive. On Windows, double-click `Bareum-Windows.exe`. The native window uses the installed WebView2 Runtime. A browser opens if it is unavailable. No separate console is required. Switch languages with the globe button or Ctrl+Alt+L. Ctrl+Shift+K finds commands. Ctrl+P opens print preview.
 
@@ -250,14 +258,12 @@ Only for unprotected copies from 5.2.5 or earlier, back up the old `Bareum-Recov
 
 ## 자료와 이용 조건 · Resources
 
-- [한국어 수업](Bareum_5.2.10_lesson_ko.txt) · [English lesson](Bareum_5.2.10_lesson_en.txt) · [Español](Bareum_5.2.10_lesson_es.txt) · [Français](Bareum_5.2.10_lesson_fr.txt) · [Português](Bareum_5.2.10_lesson_pt.txt) · [Indonesia](Bareum_5.2.10_lesson_id.txt) · [Kiswahili](Bareum_5.2.10_lesson_sw.txt) · [हिन्दी](Bareum_5.2.10_lesson_hi.txt)
+- [한국어 수업](Bareum_5.2.11_lesson_ko.txt) · [English lesson](Bareum_5.2.11_lesson_en.txt) · [Español](Bareum_5.2.11_lesson_es.txt) · [Français](Bareum_5.2.11_lesson_fr.txt) · [Português](Bareum_5.2.11_lesson_pt.txt) · [Indonesia](Bareum_5.2.11_lesson_id.txt) · [Kiswahili](Bareum_5.2.11_lesson_sw.txt) · [हिन्दी](Bareum_5.2.11_lesson_hi.txt)
 - [무료 이용 조건](TERMS-ko.txt) · [Free use terms](TERMS-en.txt) · [구성 요소와 소스](https://bareum-global.pirstpark.chatgpt.site/notices.html#rights) · [Component notices](https://bareum-global.pirstpark.chatgpt.site/notices-en.html#rights)
 - [검사 범위와 결과](QA.md) · [Test details](coverage.json) · [SHA-256](SHA256SUMS.txt) · [Download metadata](versions.json)
-- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.10_Editor_and_QA.zip)
+- [선별 소스와 검사 코드 · Selected source and tests](Bareum_5.2.11_Editor_and_QA.zip)
 
 The official download page and [GitHub Releases](https://github.com/JH-KIM2026/bareum-office/releases/latest) provide the portable builds. Review the terms and select one platform ZIP under **Assets**. The source archives are for developers. Third-party components retain their own licenses.
-
-본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
 
 © 2026 Bareum Adcom
 

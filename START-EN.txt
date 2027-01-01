@@ -1,8 +1,8 @@
-﻿Bareum 5.2.10 · 2027-01-01
+﻿Bareum 5.2.11 · 2027-01-02
 Existing users can approve the startup update. The editor checks for an existing Qwen3 model and downloads it once if missing (397 MB, resumable). After setup, chats and drafting run locally. Review generated text.
 Open Learning tools below Walkie Talkie for Code Toolbox or Mind Map. Tool interiors are primarily in Korean. Run only trusted projects. Separate drafts and exports are stored in work. Keep the entire portable folder together.
 
-Bareum 5.2.10  |  Portable edition  |  2026-12-31
+Bareum 5.2.11  |  Portable edition  |  2026-12-31
 
 Locked out of an older installation? Close Bareum, extract the latest edition separately and replace only the original executable or Bareum.app in place. Leave Bareum-Recovery and work untouched.
 
@@ -60,8 +60,6 @@ Legacy conversions require a permitted local converter. A verified original 5.1 
 
 See Notices/NOTICES.md for license terms. See SoundBank for the author’s sample provenance disclosure. Check the rights to any media you publish.
 
-본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.
-This product was developed with reference to Hancom’s published HWP document file specification (.hwp).
 
 Working beside AI
 
@@ -106,3 +104,7 @@ Use the web edition on tablets. Files opens the system picker. Type opens a touc
 Choose Walkie Talkie above Whole document. Join with a display name and language. Public stations share the alias, channel, language and short ID. Accept contacts on this device. Group owners can invite approved contacts for up to eight stations. Press and hold PTT or Space. Speak after TX lights up. Release to close the microphone. This optional feature uses the internet. Clear the station while connected before removing browser keys.
 
 Speakers may enable browser speech recognition, which can process audio remotely. Captions use on-device browser translation if available, and show the original or common translated phrases otherwise. The eight workspaces have independent bottom zoom controls with presets, a slider and custom percentages from 10 to 500.
+
+Notices
+
+본 제품은 한컴의 HWP 문서 파일(.hwp) 공개 문서를 참고하여 개발하였습니다.

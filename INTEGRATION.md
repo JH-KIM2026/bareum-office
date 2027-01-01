@@ -45,8 +45,6 @@ The Windows application starts its own GUI process with local browser controls i
 
 Use build/bundle.py with the 5.2.0 executable and matching manifest. The two navigator assets in Editor also match those in build. TestNavigatorWindows exercises WebView2 against a loopback fixture. For browser checks see qa/navigator520.py, qa/profiles520.py, qa/shortcuts520.py and qa/ai520.py. Older numbered tests document their respective releases.
 
-Reference flows include [Whale address bar](https://help.whale.naver.com/ko/desktop/addressbar/), [Whale sidebar](https://help.whale.naver.com/ko/desktop/sidebar/) and [ChatGPT Windows companion](https://help.openai.com/en/articles/9982051-using-the-chatgpt-windows-app). These links describe other products. Bareum is independent.
-
 ## Face Cut 5.2.1
 
 The file entry point is office/bridge521.js in the packaged resources. It is loaded on the host and editable frames before any app-specific drag handlers. File recognition goes through the existing local importer. On PDF, the first dialog chooses between opening a file and working with PDF. A second dialog offers page actions. Conversion uses a separate HWP document or an isolated, temporary Office frame. A failed input is discarded before the current PDF's edit history changes. pdf521.js contains the packaged integration with the PDF module. touch521.css and the feature check in bridge521.js enable tablet controls in the web edition. qa/drop521.py exercises routing, visible sheets, PDF actions and malformed inputs. qa/tablet521.py emulates touch in Chromium. No native tablet binaries are supplied.
