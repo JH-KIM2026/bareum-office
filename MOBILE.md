@@ -1,8 +1,16 @@
 # 바름글 모바일 5.2.11 · Bareum Mobile
 
-[휴대폰으로 열기](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=ko) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=en) · [모바일 웹 파일](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.11/Bareum_v5.2.11_Mobile_Web.zip)
+[휴대폰으로 열기](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=ko) · [Open in English](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=en) · [모바일 웹 파일](https://github.com/JH-KIM2026/bareum-office/releases/download/v5.2.11/Bareum_v5.2.11_Mobile_Web_r2.zip)
 
 휴대폰에서 링크를 열면 바로 시작할 수 있습니다. Android는 브라우저 메뉴에서 **앱 설치** 또는 **홈 화면에 추가**, iPhone은 Safari의 공유 메뉴에서 **홈 화면에 추가**를 선택하세요. 홈 화면에 추가할 계획이라면 그 아이콘으로 처음 실행한 뒤 작업 공간을 등록하세요. 기기와 브라우저에 따라 일반 탭과 홈 화면의 저장소가 다를 수 있습니다.
+
+### 전체 메뉴 열고 닫기
+
+왼쪽 가장자리 가운데의 손잡이를 오른쪽으로 밀거나 왼쪽 위 ☰를 누르세요. 열린 메뉴를 왼쪽으로 밀거나, 메뉴 바깥이나 닫기 버튼을 누르면 문서로 돌아갑니다. 손잡이를 짧게 누르는 방법도 있습니다. 기기의 뒤로 가기 동작과 겹치면 ☰를 사용하세요. 슬라이드의 개체나 그림 위에서는 손잡이에서 밀기 시작하면 편집 중인 내용을 건드리지 않습니다.
+
+문서 이름을 누르면 **문서와 설정**이 열립니다. 전체 메뉴를 연 뒤 상단의 **문서와 설정**을 눌러도 됩니다. 메뉴를 위아래로 움직여 더 많은 도구를 확인하세요.
+
+### 시작과 보관
 
 1. 이메일과 프로그램 암호를 등록하고 인증번호를 기기와 다른 안전한 곳에 보관하세요. 최초로 작업을 저장할 때는 별도의 work 암호도 설정합니다. 인증번호로 work 암호를 복구할 수 없습니다.
 2. 하단에서 **바름글, 바름셀, PRESEN, 서식툴**을 선택하세요. 상단 폴더 아이콘으로 기존 문서를 열 수 있습니다. **더보기**에서 사진 편집, 포토에디터, PDF, 캡처·녹화, 교육활용자료, 워키토키와 AI 도우미로 이동합니다.
@@ -18,6 +26,8 @@
 
 ## English
 
+Swipe right from the grip at the left edge or tap the top-left menu button. Swipe the panel to the left, tap outside it or tap Close to return to your work. On a drawing or slide, start on the grip to keep objects in place. Use the menu button if the phone's back gesture takes priority. Tap the document title for **Files & settings**.
+
 Open the mobile link above. If you intend to add the web app to your home screen, do so before creating your workspace. In Android use your browser's Install app or Add to Home screen command. In Safari on iPhone use Share and Add to Home Screen.
 
 Use the folder icon to open a file and the bottom tabs to switch editors. Type inserts at the cursor, writes to an empty spreadsheet cell, adds a slide text box or appends to a text document. Save writes an encrypted copy to work. Choose **Files & settings → Open work → Export** for a device file without work encryption. Keep the recovery code, app password and work password safe. Browser data is local and may be cleared. Export files before moving to another device or clearing storage.
@@ -26,7 +36,7 @@ The first launch needs a connection. The basic document editor can reopen offlin
 
 ## Web distribution
 
-The Mobile Web archive contains the public web client and program assets. Host the contents of public at the root of a dedicated secure origin. Apply the listed security headers, serve /editor as editor.html and support .wasm, .mjs and .webmanifest MIME types. Preserve script restrictions, including the sandbox for education tools. The official site runs online services separately. The static archive excludes those servers, credentials, AI weights, PC installer parts and user data. To use the public service, follow the links above.
+Use the r2 archive for the sliding menu. The Mobile Web archive contains the public web client and program assets. Host the contents of public at the root of a dedicated secure origin. Apply the listed security headers, serve /editor as editor.html and support .wasm, .mjs and .webmanifest MIME types. Preserve script restrictions, including the sandbox for education tools. The official site runs online services separately. The static archive excludes those servers, credentials, AI weights, PC installer parts and user data. To use the public service, follow the links above.
 
 ## 고지 사항 · Notice
 

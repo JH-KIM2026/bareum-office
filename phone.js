@@ -77,9 +77,129 @@ function init(a){
   sheet.append(g)
  }
  function hint(kr,en){sheet.append(el('p',null,tr(kr,en)))}
- const detailed=()=>{html.classList.add('bn-detail');if(d.body.classList.contains('ba-focus'))hit('focus-exit')
- if(d.body.classList.contains('rail42'))hit('dock-handle');window.dispatchEvent(new Event('resize'))}
- const hide=()=>{html.classList.remove('bn-detail');if(d.body.classList.contains('drawer42'))hit('dock-shade')}
+ // Use the existing control tree. Never clone commands or move the editor.
+ const panel=$('ba-commands'),shade=$('dock-shade'),body=d.body
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)')
+ let phase='closed',motion=0,swipe=null,scroll=0,watchdog
+ // Keep one stable touch target clear of slide objects, selection handles and drawing surfaces.
+ const grip=key('grip',null,tr('전체 메뉴','All menus'),()=>{if(!blocked(d))detailed()})
+ grip.className='bn-ui';grip.setAttribute('aria-controls','ba-commands');body.append(grip)
+ const resetTimer=()=>{clearTimeout(watchdog);watchdog=setTimeout(()=>finish(true),3500)}
+ const openNow=()=>phase==='open'||phase==='opening'
+ const blocked=doc=>!!doc.querySelector('dialog[open],.modal-overlay:not([hidden]),[aria-modal=true]:not([hidden])')
+ const transform=p=>'translate3d('+((p-1)*100)+'%,0,0)'
+ function draw(p){
+  panel.style.transform=transform(p);shade.style.opacity=String(p)
+ }
+ function prepare(){
+  if(body.classList.contains('ba-focus'))hit('focus-exit')
+  if(!body.classList.contains('side42'))hit('dock-switch')
+  if(body.classList.contains('rail42'))hit('dock-handle')
+  html.classList.add('bn-detail')
+  $('dock-content').scrollTop=scroll
+ }
+ function settle(on,from=on?0:1,animate=true){
+  const current=++motion
+  phase=on?'opening':'closing'
+  const restore=panel.contains(d.activeElement)||d.activeElement===$('bn-exit')
+  if(on&&!html.classList.contains('bn-detail'))prepare()
+  html.classList.remove('bn-drag')
+  html.classList.toggle('bn-leaving',!on)
+  $('bn-all')?.setAttribute('aria-expanded',String(on))
+  if(!on)scroll=$('dock-content').scrollTop
+  const end=()=>{
+   if(motion!==current)return
+   phase=on?'open':'closed'
+   if(!on){
+    html.classList.remove('bn-detail','bn-leaving')
+    if(body.classList.contains('drawer42'))hit('dock-shade')
+    if(restore&&!blocked(d))$('bn-all')?.focus({preventScroll:true})
+   }
+   panel.style.removeProperty('transform');shade.style.removeProperty('opacity')
+  }
+  for(const node of [panel,shade])for(const a of node.getAnimations?.()||[])if(a.id==='bn-motion')a.cancel()
+  const to=Number(on)
+  draw(to)
+  if(!animate||reduced.matches||Math.abs(from-to)<0.015||!panel.animate)return end()
+  const timing={id:'bn-motion',duration:Math.round(110+105*Math.abs(from-to)),easing:'cubic-bezier(.2,.72,.23,1)'}
+  shade.animate([{opacity:from},{opacity:to}],timing)
+  panel.animate([{transform:transform(from)},{transform:transform(to)}],timing).finished.then(end,()=>{})
+ }
+ function detailed(){if(!openNow())settle(true)}
+ function hide(){if(phase!=='closed'){swipe=null;settle(false)}}
+ function finish(cancel){
+  clearTimeout(watchdog)
+  const g=swipe;swipe=null
+  if(!g?.drag)return
+  const distance=(g.on?1-g.progress:g.progress)*g.width
+  const flip=!cancel&&distance>=Math.min(78,g.width*.21)
+  settle(flip?!g.on:g.on,g.progress)
+ }
+ const wired=new WeakSet()
+ function wire(doc){
+  if(!doc||wired.has(doc))return
+  wired.add(doc)
+  doc.addEventListener('touchstart',e=>{
+   if(e.touches.length!==1||swipe){finish(true);return}
+   if(!['open','closed'].includes(phase)||window.visualViewport?.scale>1.01)return
+   const point=e.touches[0],target=e.target,on=phase==='open'
+   if(on){
+    if(doc!==d||!target.closest('#ba-commands,#dock-shade,#bn-top'))return
+   }else{
+    if(point.clientX>34||target.closest('#bn-nav,#bn-tools,#status-bar'))return
+    if(doc!==d&&(!doc.defaultView.frameElement?.classList.contains('ba-frame')||target.closest('.obj,#paper,canvas,[draggable=true]')))return
+   }
+   if(target.closest('input,textarea,select,[contenteditable=true],[role=slider],dialog,.modal-overlay')||blocked(d)||(d!==doc&&blocked(doc)))return
+   resetTimer()
+   swipe={doc,on,x:point.clientX,y:point.clientY,id:point.identifier,drag:false,progress:Number(on)}
+  },{capture:true,passive:true})
+  doc.addEventListener('touchmove',e=>{
+   const g=swipe
+   if(!g||g.doc!==doc)return
+   const p=e.touches[0]
+   if(!e.cancelable||e.touches.length!==1||p.identifier!==g.id)return finish(true)
+   const dx=p.clientX-g.x,dy=p.clientY-g.y
+   if(!g.drag){
+    if(Math.max(Math.abs(dx),Math.abs(dy))<6)return
+    if(Math.abs(dx)<Math.abs(dy)*1.35||(g.on?dx>=0:dx<=0)||blocked(d))return finish(true)
+    g.drag=true
+    if(!g.on)prepare()
+    g.width=panel.offsetWidth||innerWidth
+    html.classList.add('bn-drag')
+   }
+   resetTimer();e.preventDefault();e.stopPropagation()
+   g.progress=Math.max(0,Math.min(1,Number(g.on)+dx/g.width))
+   draw(g.progress)
+  },{capture:true,passive:false})
+  doc.addEventListener('touchend',e=>{
+   if(swipe?.doc!==doc)return
+   if(swipe.drag){if(e.cancelable)e.preventDefault();e.stopPropagation()}
+   finish(false)
+  },{capture:true,passive:false})
+  doc.addEventListener('pointerup',e=>{
+   const g=swipe
+   if(e.pointerType==='touch'&&g?.doc===doc)setTimeout(()=>{if(swipe===g)finish(false)},0)
+  },true)
+  doc.addEventListener('touchcancel',()=>finish(true),{capture:true,passive:true})
+ }
+ wire(d)
+ const bindFrame=f=>{if(f.matches?.('iframe.ba-frame'))wire(f.contentDocument)}
+ d.querySelectorAll('iframe.ba-frame').forEach(bindFrame)
+ d.addEventListener('load',e=>bindFrame(e.target),true)
+ addEventListener('blur',()=>finish(true))
+ addEventListener('resize',()=>finish(true))
+ shade.addEventListener('click',e=>{if(phase!=='closed'){e.stopImmediatePropagation();hide()}},true)
+ $('dock-end')?.addEventListener('click',e=>{e.stopImmediatePropagation();hide()},true)
+ addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&html.classList.contains('bn-detail')&&!blocked(d))hide()
+ },true)
+ new MutationObserver(()=>{
+  if(!html.classList.contains('bn-detail')||phase==='closing')return
+  if(body.classList.contains('rail42')||body.classList.contains('ba-focus')){
+   swipe=null;settle(false,1,false)
+  }
+ }).observe(body,{attributes:true,attributeFilter:['class']})
+
  const save=async()=>{
   const m=a.mode()
   if(a.busy(m))return a.message(tr('문서가 준비되면 다시 눌러 주세요.','Please wait for the document.'))
@@ -141,9 +261,19 @@ function init(a){
   stage.textContent=a.dirty(m)?tr('변경됨','Edited'):(ko()?a.names[m]:({hwp:'Bareum',excel:'Cells',word:'Writer',ppt:'PRESEN',pdf:'PDF',paint:'Paint',photo:'Photo',capture:'Capture'})[m]||'Bareum')
  }
  function sync(){
+  if(html.dataset.bnMode&&html.dataset.bnMode!==a.mode())scroll=0
   const m=a.mode(),doc=['hwp','excel','word','ppt'].includes(m)
-  nameSync();const titles=el('div','bn-doc');titles.append(name,stage)
-  top.replaceChildren(key('menu','menu',tr('문서와 설정','Files & settings'),menu),titles,key('browse','file',tr('파일 열기','Open file'),()=>hit('bd-browse')),key('preview','view',tr('미리보기','Preview'),()=>hit('bv-open')),key('save','save',tr('저장','Save'),save,true))
+  nameSync();const titles=el('span','bn-doc');titles.append(name,stage)
+  const gripLabel=tr('전체 메뉴','All menus')
+  grip.title=gripLabel;grip.setAttribute('aria-label',gripLabel)
+  const files=key('menu',null,tr('문서와 설정','Files & settings'),()=>{
+   if(openNow())settle(false,1,false)
+   menu()
+  })
+  files.firstChild.className='bn-label';files.prepend(titles)
+  const all=key('all','menu',tr('전체 메뉴','All menus'),()=>openNow()?hide():detailed(),true)
+  all.setAttribute('aria-controls','ba-commands');all.setAttribute('aria-expanded',String(openNow()))
+  top.replaceChildren(all,files,key('browse','file',tr('파일 열기','Open file'),()=>hit('bd-browse')),key('preview','view',tr('미리보기','Preview'),()=>hit('bv-open')),key('save','save',tr('저장','Save'),save,true))
   tools.replaceChildren()
   if(doc)tools.append(key('write','write',tr('입력','Type'),()=>hit('bd-write'),true))
   if(m==='hwp')tools.append(key('read','hwp',tr('본문 크게 읽기','Reading view'),readText),key('style','style',tr('서식','Format'),()=>format(!html.classList.contains('bn-format'))))
@@ -162,7 +292,6 @@ function init(a){
  new MutationObserver(sync).observe(d.body,{attributes:true,attributeFilter:['data-ba-mode']})
  for(const name of ['ba-name','ba-office-name'])if($(name))new MutationObserver(nameSync).observe($(name),{childList:true,subtree:true,characterData:true})
  addEventListener('bareum-locale',()=>setTimeout(sync,50))
- new MutationObserver(()=>{if(!d.body.classList.contains('drawer42')&&d.body.classList.contains('rail42'))html.classList.remove('bn-detail')}).observe(d.body,{attributes:true,attributeFilter:['class']})
  const exit=key('exit','close',tr('메뉴 닫기','Close menus'),hide);exit.className='bn-ui';d.body.append(exit)
  sync();window.dispatchEvent(new Event('resize'))
  setTimeout(()=>{if(a.mode()==='hwp')hit('fit-wide')},160)

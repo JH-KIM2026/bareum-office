@@ -6,9 +6,11 @@
 
 [**모바일판 바로 열기**](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=ko) · [**Open in English**](https://bareum-global.pirstpark.chatgpt.site/editor?phone=1&lang=en) · [설치 및 저장 안내 · Mobile guide](MOBILE.md)
 
+왼쪽 가운데 손잡이를 오른쪽으로 밀면 전체 메뉴가 열리고, 메뉴를 왼쪽으로 밀면 닫힙니다. 왼쪽 위 ☰를 눌러도 됩니다. 문서 이름을 누르면 문서와 설정이 열립니다.
+
 Android는 브라우저 메뉴, iPhone은 Safari 공유 메뉴에서 홈 화면에 추가하세요. 하단 탭으로 편집기를 바꾸고 상단 폴더로 파일을 엽니다. 저장한 문서는 이 브라우저의 work에 보관됩니다. 기기 변경 전에는 **work 보관함 → 외부로 저장**을 이용하세요.
 
-Open the web app and add it to the home screen. Work stays local to this browser. Export important copies before you change device or clear data.
+Swipe right from the handle on the left to open all menus and left to close. Tap the document name for Files & settings. Open the web app and add it to the home screen. Work stays local to this browser. Export important copies before you change device or clear data.
 
 ## 기존 사용자의 업데이트
 

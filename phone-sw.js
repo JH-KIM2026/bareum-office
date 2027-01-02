@@ -1,5 +1,5 @@
 // Only shared, public program assets. No work files, model requests or server APIs.
-const id='bareum-phone-5.2.11-r1'
+const id='bareum-phone-5.2.11-r2'
 const files=[
  "/assets/index-BOsPH-p8.js",
  "/assets/index-Bzu6MGL1.css",

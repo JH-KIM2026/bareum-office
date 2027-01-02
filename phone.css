@@ -88,3 +88,56 @@ button#bn-exit{display:none}
 #bn-tools #bn-write span,#bn-tools #bn-read{display:none}
 #bn-top #bn-browse{min-width:32px;padding:0}
 }
+
+/* Phone drawer · overlay the workspace without reflow. */
+@media screen{
+ html.bn-phone{overscroll-behavior-x:contain}
+ .bn-phone #bn-top #bn-menu{flex:1;min-width:0;gap:6px;justify-content:flex-start;text-align:left;padding:0 5px 0 0;overflow:hidden}
+ .bn-phone #bn-menu #bn-doc{display:grid;min-width:0}
+ .bn-phone #bn-menu #bn-doc>*{display:block}
+ .bn-phone #bn-menu:after{content:'';height:6px;width:6px;flex:none;border:solid #b0cada;border-width:0 1.6px 1.6px 0;transform:rotate(45deg);margin:-4px 4px 0 0}
+ .bn-phone #bn-menu .bn-label,.bn-phone:not(.bn-detail) #bn-all span{display:none}
+ .bn-phone #bn-all{touch-action:pan-y pinch-zoom}
+ .bn-phone #bn-all svg{color:#b5f5df}
+ html.bn-phone button#bn-grip{
+  position:fixed;top:calc(50% - 34px);left:0;right:auto;min-width:0;width:32px;height:68px;
+  z-index:460;display:flex;justify-content:flex-start;padding:0;margin:0;touch-action:pan-y pinch-zoom;
+  background:none;border:0;box-shadow:none;cursor:pointer;-webkit-user-select:none;user-select:none
+ }
+ #bn-grip span{display:none}
+ #bn-grip::before{content:'';display:block;width:12px;height:52px;box-shadow:0 1px 3px #12344c22;
+  border:1px solid #abc2d1;border-left:0;border-radius:0 8px 8px 0;background:#ebf5f8ea}
+ #bn-grip::after{content:'';position:absolute;left:2px;width:5px;height:5px;transform:rotate(-45deg);border:solid #126366;border-width:0 2px 2px 0}
+ html.bn-phone:is(.bn-detail,.bn-typing) #bn-grip,html.bn-phone body:has(.modal-overlay:not([hidden])) #bn-grip{visibility:hidden}
+ html.bn-phone.bn-detail body.side42{--panel42:min(calc(100vw - 28px),394px)!important}
+ html.bn-phone.bn-detail body.side42 #dock-shade{
+  z-index:770!important;position:fixed!important;width:auto;height:auto;margin:0;border:0;background:rgba(11,28,46,.42)!important;touch-action:none
+ }
+ html.bn-phone.bn-detail body.side42 #ba-commands{box-shadow:5px 0 24px #10253d30;touch-action:pan-y pinch-zoom;will-change:transform}
+ html.bn-phone.bn-detail body.side42 #dock-content{padding-bottom:max(18px,env(safe-area-inset-bottom));box-sizing:border-box}
+ html.bn-phone.bn-detail body.side42 .ba-tabs{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ html.bn-phone.bn-detail #dock-size{display:none!important}
+ html.bn-phone.bn-detail #bn-top{padding-right:calc(51px + var(--bn-side));gap:6px;touch-action:pan-y pinch-zoom}
+ html.bn-phone.bn-detail #bn-top #bn-all{visibility:visible;font-weight:650;font-size:16px;background:none;gap:9px;color:white;padding-inline:7px}
+ html.bn-phone.bn-detail #bn-top #bn-menu{visibility:visible;flex:0 1 auto;margin-left:auto;border:1px solid #4a647a;min-height:35px;padding:0 9px;gap:5px;font-size:14px}
+ html.bn-phone.bn-detail #bn-menu .bn-label{display:block}
+ html.bn-phone.bn-detail #bn-menu #bn-doc,html.bn-phone.bn-detail #bn-top button:is(#bn-browse,#bn-save,#bn-preview){display:none}
+ html.bn-phone.bn-detail #bn-exit{top:calc(env(safe-area-inset-top) + 3px);right:var(--bn-side);background:none}
+ html.bn-phone.bn-leaving #ba-commands,html.bn-phone.bn-drag #ba-commands{user-select:none;-webkit-user-select:none}
+ html.bn-phone.bn-leaving #ba-commands{pointer-events:none}
+ html.bn-phone.bn-detail body.side42 #ba-commands #dock-content button{min-height:38px}
+ html.bn-phone.bn-detail body.side42 #ba-commands #dock-content #ba-more button{font-size:13px}
+ html.bn-phone.bn-detail body.side42 #ba-commands #dock-content #bareum-education,html.bn-phone.bn-detail body.side42 #ba-commands #dock-content #bareum-walkie{min-height:40px;font-size:14px}
+ .bn-phone #bn-top button:focus-visible,.bn-phone #bn-exit:focus-visible{outline:2px solid #98ebd0;outline-offset:-2px}
+}
+@media screen and (max-width:370px){
+ html.bn-phone.bn-detail body.side42{--panel42:calc(100vw - 16px)!important;--rail:58px!important}
+ html.bn-phone.bn-detail body.side42 #dock-content{--pad:6px}
+ html.bn-phone.bn-detail body.side42 #ba-commands #dock-content .ba-main-row{grid-template-columns:minmax(0,1fr) 108px}
+ html.bn-phone.bn-detail body.side42 #ba-commands #dock-content .ba-main-row button{padding-inline:2px;font-size:12px}
+ html.bn-phone.bn-detail #bn-top #bn-all{font-size:14px;gap:5px}
+}
+@media screen and (orientation:landscape){
+ html.bn-phone.bn-detail body.side42 #ba-commands{padding-left:env(safe-area-inset-left)}
+ html.bn-phone.bn-detail body.side42{--panel42:min(calc(100vw - 30px),calc(394px + env(safe-area-inset-left)))!important}
+}
